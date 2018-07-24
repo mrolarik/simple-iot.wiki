@@ -1,3 +1,2 @@
-NodeMCU-LED Web-Server  
-ตัวอย่างโปรเจค IoT ที่เชื่อมต่อ จอ LED เข้ากับ NodeMCU และสามารถสั่งการได้ผ่าน Web Browser และโปรแกรม Blynk
+ตัวอย่างโปรเจค IoT ที่เชื่อมต่อ จอ LED เข้ากับ NodeMCU และสามารถสั่งการได้ผ่าน Web Browser และโปรแกรม Blynk  
 ![NodeMCU-LED](https://github.com/mrolarik/simple-iot/blob/master/img/iot-01.jpg)
