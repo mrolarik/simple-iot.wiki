@@ -8,6 +8,7 @@
 
 ![Pi](https://github.com/mrolarik/simple-iot/blob/master/img/pi-02.jpg)
 
+* เมื่อเสียบปลั๊กให้กับ Raspberry Pi ระบบจะทำการติดตั้ง Ubuntu Mate ให้ทำตามขั้นตอนจนเสร็จสิ้น
 ![Ubuntu Mate](https://github.com/mrolarik/simple-iot/blob/master/img/ubuntu-mate-01.jpg)
 
 ![Ubuntu Mate](https://github.com/mrolarik/simple-iot/blob/master/img/ubuntu-mate-02.jpg)
