@@ -10,3 +10,15 @@
 $ sudo apt-get install openssh-server
 ```
 ![openssh-server](https://github.com/mrolarik/simple-iot/blob/master/img/openssh-server.png)
+
+* เมื่อติดตั้งเสร็จเรียบร้อยให้ค้นหา ip address ของ Raspberry Pi โดยพิมพ์คำสั่ง
+```
+$ ifconfig
+```
+* เมื่อได้หมายเลข ip address สมมุติได้หมายเลข **10.152.14.1**
+* จากนั้นให้พิมพ์คำสั่ง
+```
+$ ssh <user>@10.152.14.1
+```
+* โดย <user> ให้เปลี่ยนตาม user ที่ใช้ในการ login เข้า Raspberry Pi
+* จากนั้นระบบจะให้กรอกรหัสผ่าน (password) หากก็ผ่านก็จะสามารถเข้าสู่ระบบของ Raspberry Pi ได้
