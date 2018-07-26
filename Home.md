@@ -11,7 +11,7 @@
 * [ติดตั้ง Ubuntu Mate ใน Raspberry Pi](https://github.com/mrolarik/simple-iot/wiki/Installing-Ubuntu-Mate-on-Raspberry-Pi)  
 
 ### Program
-* [ควบคุมการทำงานหลอด LED]()
+* [ควบคุมการทำงานหลอด LED](https://github.com/mrolarik/simple-iot/wiki/%E0%B8%84%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%94-LED)
 
 
   
