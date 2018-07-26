@@ -9,3 +9,4 @@
 ```
 $ sudo apt-get install openssh-server
 ```
+![openssh-server](https://github.com/mrolarik/simple-iot/blob/master/img/openssh-server.png)
