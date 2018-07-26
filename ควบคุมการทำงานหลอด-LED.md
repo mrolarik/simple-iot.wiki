@@ -21,7 +21,9 @@
 
 `
 import  
-gpio
+gpio  
+import  
+dd
 `
   
 **ดาวน์โหลดโปรแกรม:** 
