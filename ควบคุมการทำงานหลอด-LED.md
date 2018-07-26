@@ -12,9 +12,10 @@
   
 `import RPi.GPIO as GPIO`  
   
-**ตัวอย่างการเชื่อมต่อ:**  
+**ตัวอย่างการเชื่อมต่อ:**
+    
 ![Wire](https://embeddedcode.files.wordpress.com/2017/01/image2.png)  
-  
+ที่มา :   
 
 **ตัวอย่างโปรแกรม:** 
 * [pi-LED-01.py](https://github.com/mrolarik/simple-iot/blob/master/raspberry-pi-program/pi-LED-01.py)  
