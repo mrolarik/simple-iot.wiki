@@ -19,6 +19,8 @@
   
 **ตัวอย่างโปรแกรม:** 
 
+ตัวอย่างการใช้ไลบรารี่ gpiozero  
+  
 ```
 from gpiozero import LED
 from time import sleep
@@ -33,6 +35,9 @@ while True:
         print("OFF")
         sleep(2)
 ```
+  
+ตัวอย่างการใช้ไลบรารี่ RPi  
+  
 ```
 import RPi.GPIO as GPIO
 import time
