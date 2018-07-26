@@ -28,6 +28,8 @@ $ ssh <user>@10.152.14.1
 * จากตัวอย่างข้างต้น user ที่ใช้ Login คือ **cocobot**
   
 ## แก้ไขปัญหาในกรณีที่เกิด error 
+
+### connection refused
 ```
 ssh: connect to host x.x.x.x port 22: connection refused
 ```
@@ -40,4 +42,5 @@ $ sudo service ssh status
 ```
 $ sudo service ssh start
 ```
+ที่มา : https://ubuntuforums.org/showthread.php?t=2203457
 
