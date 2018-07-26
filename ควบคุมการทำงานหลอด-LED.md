@@ -1,4 +1,4 @@
-**Library ที่ใช้ในการควบคุม GPIO**
+**Library ที่ใช้ในการควบคุม GPIO**  
 มี Library ที่ใช้สำหรับการควบคุมพอร์ต GPIO มากมาย เช่น  
 * gpiozero
 * RPi
