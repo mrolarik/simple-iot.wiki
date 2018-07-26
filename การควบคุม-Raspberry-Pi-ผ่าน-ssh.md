@@ -21,7 +21,7 @@ $ ifconfig
 $ ssh <user>@10.152.14.1
 ```
 * โดย <user> ให้เปลี่ยนตาม user ที่ใช้ในการ login เข้า Raspberry Pi
-* จากนั้นระบบจะให้กรอกรหัสผ่าน (password) หากก็ผ่านก็จะสามารถเข้าสู่ระบบของ Raspberry Pi ได้
+* จากนั้นระบบจะให้กรอกรหัสผ่าน (password) หากผ่านก็จะสามารถเข้าสู่ระบบของ Raspberry Pi ได้
 * เมื่อ Login เข้าระบบได้ จะปรากฎหน้าจอดังตัวอย่างต่อไปนี้  
   
 ![ssh-raspberry-pi](https://github.com/mrolarik/simple-iot/blob/master/img/ssh-raspberry-pi.png)
