@@ -26,3 +26,5 @@ $ ssh <user>@10.152.14.1
   
 ![ssh-raspberry-pi](https://github.com/mrolarik/simple-iot/blob/master/img/ssh-raspberry-pi.png)
 * จากตัวอย่างข้างต้น user ที่ใช้ Login คือ **cocobot**
+  
+## แก้ไขปัญหาในกรณีที่เกิด error [port 22: connection refused]
