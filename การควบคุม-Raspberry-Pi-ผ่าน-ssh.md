@@ -27,4 +27,17 @@ $ ssh <user>@10.152.14.1
 ![ssh-raspberry-pi](https://github.com/mrolarik/simple-iot/blob/master/img/ssh-raspberry-pi.png)
 * จากตัวอย่างข้างต้น user ที่ใช้ Login คือ **cocobot**
   
-## แก้ไขปัญหาในกรณีที่เกิด error [port 22: connection refused]
+## แก้ไขปัญหาในกรณีที่เกิด error 
+```
+ssh: connect to host x.x.x.x port 22: connection refused
+```
+* อาจเนื่องจาก host ยังมีสถานะเป็น stop คือยังไม่ได้เปิดให้ทำงาน
+* สามารถแก้ไขปัญหาได้โดย ตรวจสอบสถานะของ host (เปิด Terminal ที่เครื่อง Raspberry Pi)
+```
+$ sudo service ssh status
+```
+* หากสถานะเป็น stop สามารถใช้คำสั่งต่อไปนี้เพื่อเปิดให้ ssh ทำงาน
+```
+$ sudo service ssh start
+```
+
