@@ -1,6 +1,6 @@
-**Library ที่ใช้ในการควบคุมพอร์ต GPIO**    
+## **Library ที่ใช้ในการควบคุมพอร์ต GPIO**    
 * gpiozero  
-* RPi  
+* RPi.GPIO  
   
 โดยไลบรารี่ **gpiozero** และ **RPi** ติดตั้งมาพร้อมกับ Ubuntu Mate เป็นที่เรียบร้อย  
   
@@ -13,6 +13,8 @@
 `import RPi.GPIO as GPIO`  
 
 ## Document
+* [gpiozero](https://gpiozero.readthedocs.io/en/stable/)
+* [RPi.GPIO](https://sourceforge.net/p/raspberry-gpio-python/wiki/Home/)
   
 **ตัวอย่างการเชื่อมต่อ:**
     
@@ -38,7 +40,7 @@ while True:
         sleep(2)
 ```
   
-ตัวอย่างการใช้ไลบรารี่ RPi  
+ตัวอย่างการใช้ไลบรารี่ RPi.GPIO  
   
 ```
 import RPi.GPIO as GPIO
