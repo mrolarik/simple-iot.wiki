@@ -19,7 +19,8 @@
   
 **ตัวอย่างโปรแกรม:** 
 
-`from gpiozero import LED
+`from gpiozero import LED`
+
 from time import sleep
 
 led = LED(17)
