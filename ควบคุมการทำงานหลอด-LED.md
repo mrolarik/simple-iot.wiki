@@ -19,32 +19,10 @@
   
 **ตัวอย่างโปรแกรม:** 
 
-`from gpiozero import LED  
-from time import sleep  
-led = LED(17)  
-  
-while True:  
-        led.on()  
-        print("ON")  
-        sleep(2)  
-        led.off()  
-        print("OFF")  
-        sleep(2)`
-  
-`import RPi.GPIO as GPIO
-import time
-
-GPIO.setmode(GPIO.BCM)
-GPIO.setwarnings(False)
-
-while True:
-        GPIO.setup(17,GPIO.OUT)
-        print("LED ON")
-        GPIO.output(17,GPIO.HIGH)
-        time.sleep(2)
-        print("LED OFF")
-        GPIO.output(17,GPIO.LOW)
-        time.sleep(2)`  
+`
+import  
+gpio
+`
   
 **ดาวน์โหลดโปรแกรม:** 
 * [pi-LED-01.py](https://github.com/mrolarik/simple-iot/blob/master/raspberry-pi-program/pi-LED-01.py)  
