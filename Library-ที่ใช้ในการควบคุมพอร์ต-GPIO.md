@@ -1,10 +1,14 @@
-## **Library ที่ใช้ในการควบคุมพอร์ต GPIO**    
+## Library ที่ใช้ในการควบคุมพอร์ต GPIO  
 * gpiozero  
 * RPi.GPIO  
   
 โดยไลบรารี่ **gpiozero** และ **RPi** ติดตั้งมาพร้อมกับ Ubuntu Mate เป็นที่เรียบร้อย  
+
+## Document
+* [gpiozero](https://gpiozero.readthedocs.io/en/stable/)
+* [RPi.GPIO](https://sourceforge.net/p/raspberry-gpio-python/wiki/Home/)
   
-ตัวอย่างการเรียกใช้ไลบรารี่
+## ตัวอย่างการเรียกใช้ไลบรารี่
 
 `from gpiozero import LED`  
   
@@ -12,6 +16,3 @@
   
 `import RPi.GPIO as GPIO`  
 
-## Document
-* [gpiozero](https://gpiozero.readthedocs.io/en/stable/)
-* [RPi.GPIO](https://sourceforge.net/p/raspberry-gpio-python/wiki/Home/)
