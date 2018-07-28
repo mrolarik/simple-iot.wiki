@@ -1,7 +1,10 @@
 ## Welcome to the simple-iot wiki!
 
 ## Arduino / NodeMCU
+### Configuration
+* [Arduino IDE](https://github.com/mrolarik/simple-iot/wiki/Arduino-Software-(IDE))
 
+### Program
 * [NodeMCU-LED Web-Server](https://github.com/mrolarik/simple-iot/wiki/NodeMCU-LED-Web-Server)
 
 ## Raspberry Pi  
