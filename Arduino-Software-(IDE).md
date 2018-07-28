@@ -20,3 +20,8 @@
 ![Arduino web editor](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-web-editor.png)
 * เมื่อสมัครสมาชิกเสร็จ ให้ Login เข้าสู่ระบบ
 ![Arduino web editor](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-web-editor-edit.png)
+* ก่อนใช้งานจะต้องเชื่อมต่อสายระหว่าง Board เข้ากับเครื่องคอมพิวเตอร์เพื่อให้คอมพิวเตอร์ทำการ Detect และรู้จักกับบอร์ดเสียก่อน
+* จากนั้นเข้าไปที่เว็บ และกำหนด Board ให้ตรงกับรุ่นที่ใช้งาน เช่น Arduino UNO, Leonardo หรือ NodeMCU/ESP8266 
+* ผู้ใช้สามารถเขียนโปรแกรมได้ตามต้องการ 
+* เมื่อเขียนโปรแกรมเสร็จเรียบร้อยให้กดที่ปุ่ม **เครื่องหมายเช็คถูก** เพื่อ verify and save โปรแกรม หากไม่มีข้อผิดพลาด สามารถกดที่ปุ่ม **ลูกศร** เพื่อ Upload ลง Memory ของ Board
+![Arduino web editor - verify and save](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-web-editor-verify-upload.png)
