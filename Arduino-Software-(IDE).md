@@ -39,7 +39,8 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![Arduino select port](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-select-port.png)
 * เมื่อเตรียมทุกอย่างพร้อม สามารถเขียนโปรแกรมได้ตามต้องการ หากเขียนโปรแกรมเสร็จเรียบร้อยให้กดที่ปุ่ม **เช็คถูก** เพื่อตรวจสอบ (verify) โปรแกรม หากไม่มีข้อผิดพลาดให้คลิกที่เครื่องหมาย **ลูกศร** เพื่อ upload โปรแกรมเข้าสู่ Board
 ![upload](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-ide-verify-upload.png)
-* จากตัวอย่างต่อไปนี้ หากเกิดข้อผิดพลาดในการ Upload จะแสดงข้อผิดพลาด ดังตัวอย่างต่อไปนี้
+* หากเกิดข้อผิดพลาดในการ Upload จะแสดงข้อผิดพลาด 
+* ตัวอย่างต่อไปนี้ แสดงข้อผิดพลาดเนื่องจากการเชื่อมต่อ Port ผิดพลาด
 ![upload failed](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-upload-failed.png)
 * ตัวอย่างต่อไป หาก Upload เสร็จและไม่เกิดข้อผิดพลาดใด ๆ โปรแกรมจะแสดงเปอร์เซ็นต์การทำงานจนกระทั่งครบ 100% แสดงว่า upload เสร็จเรียบร้อย
 ![upload success](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-upload-success.png)
