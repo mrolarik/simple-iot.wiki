@@ -42,7 +42,8 @@ $ sudo service ssh status
 ```
 $ sudo service ssh start
 ```
-ที่มา : https://ubuntuforums.org/showthread.php?t=2203457
+ที่มา : https://ubuntuforums.org/showthread.php?t=2203457  
+https://www.cyberciti.biz/faq/howto-restart-ssh/  
 
 ### WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED! 
 ```
