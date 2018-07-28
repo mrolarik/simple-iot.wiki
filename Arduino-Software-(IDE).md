@@ -28,9 +28,12 @@
 * หากเห็นเครื่องหมาย **กากบาท** แสดงว่ายังไม่ได้เชื่อมต่อระหว่าง Board กับเครื่องคอมพิวเตอร์
 
 ## Arduino IDE
-*
+* หลังจากที่ติดตั้ง Arduino IDE จากนั้นให้เลือก Board ที่ใช้งาน โดยเลือกที่เมนู **Tool>Board......** และเลือก Board ที่ต้องการ
 ![Arduino select board](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-select-board.png)
-*
+* หากต้องการใช้ NodeMCU/ESPxxxx ให้กำหนด package โดยเลือกที่เมนู **Arduino>Preferences** และในช่อง Additional Boards Manager URLs: ให้พิมพ์คำสั่งดังต่อไปนี้
+```
+http://arduino.esp8266.com/stable/package_esp8266com_index.json
+```
 ![Arduino setup](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-setup.png)
 *
 ![Arduino select port](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-select-port.png)
