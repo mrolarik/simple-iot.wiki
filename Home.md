@@ -16,6 +16,7 @@
 * [การควบคุม Raspberry Pi ผ่าน puTTY](https://github.com/mrolarik/simple-iot/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%A1-Raspberry-Pi-%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99-puTTY)
 
 ### File Transfer - การโอนย้ายไฟล์
+* https://github.com/mrolarik/simple-iot/wiki/FileZilla-FTP-Server-in-Ubuntu-Linux
 
 ### Program
 * [Library ที่ใช้ควบคุมพอร์ต GPIO](https://github.com/mrolarik/simple-iot/wiki/Library-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%84%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95-GPIO)
