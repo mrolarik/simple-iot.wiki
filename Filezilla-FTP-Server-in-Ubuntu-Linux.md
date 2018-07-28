@@ -1,1 +1,0 @@
-**สำหรับการโอนย้ายไฟล์ (File Transfer)** บน Linux นั้น เครื่อง Server จะต้องติดตั้งโปรแกรม Filezilla Server เพื่อให้สามารถทำงานบนโปรโตคอล FTP (File Transfer Protocol)
