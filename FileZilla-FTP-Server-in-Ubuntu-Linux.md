@@ -7,8 +7,10 @@
 $ sudo apt-get update  
 $ sudo apt-get upgrade
 ```
+
 * จากนั้นให้ติดตั้งโปรแกรม vsftpd โดยใช้คำสั่ง
 * vsftpd (Secure, fast FTP server for UNIX-like systems) รายละเอียดเพิ่มเติม https://security.appspot.com/vsftpd.html 
+
 ```
 $ sudo apt-get install vsftpd
 ```
