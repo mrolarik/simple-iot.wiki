@@ -12,6 +12,6 @@
 
 ## เริ่มต้นใช้งาน Arduino IDE - Getting Started
 * การเขียนโปรแกรมควบคุม Arduino สามารถทำได้สองแบบคือ 
-1. ติดตั้ง Arduino IDE และ 
+1. ติดตั้งโปรแกรม Arduino IDE 
 2. สมัครสมาชิกและใช้งานผ่านเว็บบราวเซอร์ โดยเข้าไปสมัครได้ที่เว็บไซต์ https://create.arduino.cc/editor
 *
