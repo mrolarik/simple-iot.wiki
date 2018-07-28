@@ -25,3 +25,4 @@
 * ผู้ใช้สามารถเขียนโปรแกรมได้ตามต้องการ 
 * เมื่อเขียนโปรแกรมเสร็จเรียบร้อยให้กดที่ปุ่ม **เครื่องหมายเช็คถูก** เพื่อ verify and save โปรแกรม หากไม่มีข้อผิดพลาด สามารถกดที่ปุ่ม **ลูกศร** เพื่อ Upload ลง Memory ของ Board
 ![Arduino web editor - verify and save](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-web-editor-verify-upload.png)
+* หากเห็นเครื่องหมาย **กากบาท** แสดงว่ายังไม่ได้เชื่อมต่อระหว่าง Board กับเครื่องคอมพิวเตอร์
