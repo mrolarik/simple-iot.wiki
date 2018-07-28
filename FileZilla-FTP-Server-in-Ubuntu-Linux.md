@@ -3,6 +3,7 @@
 ## Install a FTP server on Linux
 * เปิดโปรแกรม Terminal (ctrl+alt+T) เพื่อพิมพ์คำสั่งในการติดตั้ง
 * ให้ update ระบบด้วยการพิมพ์คำสั่ง
+
 ```
 $ sudo apt-get update  
 $ sudo apt-get upgrade
@@ -14,17 +15,23 @@ $ sudo apt-get upgrade
 ```
 $ sudo apt-get install vsftpd
 ```
+
 * ติดตั้งโปรแกรม FileZilla
+
 ```
 $ sudo apt-get install filezilla
+```
 
 ## Configuring the FTP Server
 * เปิด Terminal และพิมพ์คำสั่ง
+
 ```
 $ sudo nano /etc/vsftpd.conf
 ```
+
 * จากนั้นโปรแกรม nano จะเปิดไฟล์ vsftpd.conf ขึ้นมาเพื่อให้แก้ไข
 * สิ่งที่ต้องแก้ไขคือ อนุญาตให้ User สามารถล็อกอิน (Login) เข้าสู่ FTP Server และสามารถ upload ไฟล์ไปเก็บไว้ที่ Server โดยค้นหาข้อความ ดังต่อไปนี้
+
 ```
 #local_enable=YES
 ```
@@ -32,7 +39,9 @@ $ sudo nano /etc/vsftpd.conf
 ```
 #write_enable=YES
 ```
-จากนั้นให้ลบเครื่องหมาย (uncomment) # ออกไป ผลลัพธ์ที่ได้คือ  
+
+ลบเครื่องหมาย (uncomment) **#** ออกไป ผลลัพธ์ที่ได้คือ  
+
 ```
 local_enable=YES
 ```
@@ -40,6 +49,6 @@ local_enable=YES
 ```
 write_enable=YES
 ```
-* จากนั้นให้กดปุ่ม **ctrl+x** และกด **y** เพื่อยืนยันการบันทึกไฟล์
+
+* สุดท้ายให้กดปุ่ม **ctrl+x** และกด **y** เพื่อยืนยันการบันทึกไฟล์
 ต้องลบเครื่องหมาย # (Uncomment) 
-```
