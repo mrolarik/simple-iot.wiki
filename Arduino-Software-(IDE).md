@@ -5,7 +5,13 @@
 
 ![Arduino IDE](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-ide-download.png)
 
-* เมื่อติดตั้ง Arduino IDE 
+* เมื่อติดตั้ง Arduino IDE เสร็จเรียบร้อยจะปรากฎหน้าจอการทำงานดังตัวอย่างต่อไปนี้
   
 ![Arduino IDE](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-ide.png "Arduino IDE")
 
+
+## เริ่มต้นใช้งาน Arduino IDE - Getting Started
+* การเขียนโปรแกรมควบคุม Arduino สามารถทำได้สองแบบคือ 
+1. ติดตั้ง Arduino IDE และ 
+2. สมัครสมาชิกและใช้งานผ่านเว็บบราวเซอร์ โดยเข้าไปสมัครได้ที่เว็บไซต์ https://create.arduino.cc/editor
+*
