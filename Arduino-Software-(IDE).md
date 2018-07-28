@@ -14,4 +14,9 @@
 * การเขียนโปรแกรมควบคุม Arduino สามารถทำได้สองแบบคือ 
 1. ติดตั้งโปรแกรม Arduino IDE 
 2. สมัครสมาชิกและใช้งานผ่านเว็บบราวเซอร์ โดยเข้าไปสมัครได้ที่เว็บไซต์ https://create.arduino.cc/editor
-*
+
+### Arduino - web editor
+* เข้าไปสมัครสมาชิกผ่านเว็บไซต์ https://create.arduino.cc/editor  
+![Arduino web editor](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-web-editor.png)
+* เมื่อสมัครสมาชิกเสร็จ ให้ Login เข้าสู่ระบบ
+![Arduino web editor](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-web-editor-edit.png)
