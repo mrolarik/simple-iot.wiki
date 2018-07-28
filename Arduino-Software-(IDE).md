@@ -39,6 +39,7 @@ http://arduino.esp8266.com/stable/package_esp8266com_index.json
 ![Manage Libraries](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-ide-manage-libraries.png)
 * จากนั้นเลือกติดตั้ง Library ที่ต้องการ
 ![Library Manager](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-ide-library-manager.png)
+* สามารถอ่านรายละเอียดวิธีการติดตั้ง Library เพิ่มเติมได้ที่เว็บไซต์ https://www.arduino.cc/en/Guide/Libraries
 * จากนั้นให้เลือกที่เมนู **Tool>Port** เพื่อเลือก port ที่เชื่อมต่อกับ Board โดยต้องเลือกให้ถูกต้อง  
 ![Arduino select port](https://github.com/mrolarik/simple-iot/blob/master/Arduino-IDE-image/arduino-select-port.png)  
 * เมื่อเตรียมทุกอย่างพร้อม สามารถเขียนโปรแกรมได้ตามต้องการ หากเขียนโปรแกรมเสร็จเรียบร้อยให้กดที่ปุ่ม **เช็คถูก** เพื่อตรวจสอบ (verify) โปรแกรม หากไม่มีข้อผิดพลาดให้คลิกที่เครื่องหมาย **ลูกศร** เพื่อ upload โปรแกรมเข้าสู่ Board  
