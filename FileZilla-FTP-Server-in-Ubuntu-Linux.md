@@ -52,3 +52,5 @@ write_enable=YES
 
 * สุดท้ายให้กดปุ่ม **ctrl+x** และกด **y** เพื่อยืนยันการบันทึกไฟล์
 ต้องลบเครื่องหมาย # (Uncomment) 
+  
+![FileZilla on Linux](https://filezilla-project.org/images/screenshots/fz3_linux_main.png)
