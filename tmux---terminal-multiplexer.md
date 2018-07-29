@@ -61,7 +61,7 @@ $ tmux
 * สังเกต แถบสีด้านล่าง จะเห็น `[1] 0:bash*` นั่นหมายความว่ากำลังทำงานอยู่ในโปรแกรม tmux ใน __seesion 1__
 
 ## การออกจากโปรแกรม tmux
-* การจะออกจากโปรแกรม tmux ใช้คำสั่ง `ctrl+b+d` เมื่อออกจากโปรแกรม tmux จะปรากฎข้อความดังนี้
+* การจะออกจากโปรแกรม tmux ใช้คำสั่ง `ctrl + b + d` เมื่อออกจากโปรแกรม tmux จะปรากฎข้อความดังนี้
 ```
 [detached (from session 1)]
 ```
@@ -98,3 +98,19 @@ $ cd
 $ ls -la
 ```
 ![run_rpi-ls](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-02-run_rpi-ls.png)
+* ขั้นตอนถัดไป ให้ออกจากโปรแกรม tmux ด้วยคำสั่ง
+```
+ctrl + b + d
+```
+* จะปรากฎข้อความดังต่อไปนี้ นั่นแสดงว่าออกจากการทำงานของ session run_rpi
+```
+[detached (from session run_rpi)]
+```
+
+## การเรียกและใช้งาน session เดิม
+* หากต้องการที่จะเข้าไปใช้งาน session เดิม จากตัวอย่างก่อนหน้าได้สร้าง session ชื่อ **run_rpi** ดังนั้นสามารถเข้าไปใช้งาน session เดิม ดังต่อไปนี้
+```
+$ tum a -t run_rpi
+```
+* โปรแกรม tmux จะเปิดใช้งาน session run_rpi และปรากฎหน้าจอเดิม เหมือนกับตอนที่ออกจากโปรแกรม
+![tmux-run_rpi](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-02-run_rpi-ls.png)
