@@ -55,7 +55,7 @@ $ nano test.py
 ```
 * จากตัวอย่าง เป็นการระบุให้เปิดโปรแกรม nano พร้อมตั้งชื่อไฟล์ test.py ดังนั้น หากทำการกด `ctrl+x` โปรแกรมจะบันทึกลงไปยังไฟล์ `test.py` โดยอัตโนมัติ
 ![specific-filename](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-03-specific-filename.png)
-
+* จากรูปภาพ สามารถกด **enter** เพื่อยืนยันการบันทึกไว้ที่ไฟล์ test.py
 
 
 ### รายละเอียดเพิ่มเติม
