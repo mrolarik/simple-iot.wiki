@@ -78,3 +78,33 @@ rpi_token_number = '#RPi123 '
 จากตัวอย่าง ข้อมูลที่ส่งออกไปประกอบด้วย
 * rpi_token_number = หมายเลขประจำเครื่อง Client
 * dt = date/time
+
+## การทำงานของโปรแกรม socket
+
+### ฝั่ง Server
+
+1. เริ่มต้นจากทางฝั่ง Server ให้พิมพ์คำสั่งดังต่อไปนี้ 
+```
+$ python server.py
+```
+* เมื่อพิมพ์คำสั่ง `python server.py` โปรแกรมจะรอจนกว่าจะมีสัญญาณจากฝั่ง Client 
+* ตัวอย่างหน้าจอการทำงานของฝั่ง Server ในกรณีที่ยังไม่มีสัญญาณจาก Client  
+![Server-Waiting](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-01-server-waiting.png)
+2. หากมีสัญญาณจาก Client โปรแกรมทางฝั่ง Server จะเริ่มทำงาน ดังรูปภาพต่อไปนี้
+![Server-Working](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-01-server.png)
+3. เมื่อโปรแกรมฝั่ง Server ทำงานสมบูรณ์ และไม่พบ Error ใด ๆ โปรแกรมจะบันทึกข้อมูลลงไปยังไฟล์ `rpi.log`
+![log file](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-04-server-log-file.png)
+* โดยใน rpi.log ไฟล์นั้นสามารถแยกข้อมูลตามหมายเลข #RPi
+
+### ฝั่ง Client
+
+4. จากนั้นทางฝั่ง Client ให้พิมพ์คำสั่ง ดังต่อไปนี้
+```
+$ python rpi-client-01.py
+```
+5. หากโปรแกรมฝั่ง Client ทำงาน จะปรากฎข้อความ และทำการส่งข้อมูลไปยังฝั่ง Server
+![Client-Sending Data](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-03-client-sending-data.png)
+6. หากโปรแกรมฝั่ง Server ยังไม่ได้ทำงาน จะขึ้นห้าจอ Error ทางฝั่งของ Client
+![Client-Error](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-02-client-error.png)
+* หากพบปัญหาดังกล่าว ให้กลับไปรันโปรแกรมที่ฝั่ง Server
+ 
