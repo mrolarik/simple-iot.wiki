@@ -52,7 +52,43 @@ while(True):
                 time.sleep(3)
         time.sleep(0.1) #loop delay
 
+GPIO.cleanup()
+```
+* กำหนด pin ให้กับอุปกรณ์
+```
+pir_sensor_pin = 17
+led_pin = 4
+```
+
+* จากตัวอย่างข้างต้น เริ่มต้นด้วยการสั่งให้หลอด LED กระพริบสามครั้ง ด้วยคำสั่ง
+```
+for i in range(0,3):
+        GPIO.output(led_pin,True)
+        print("LED ON")
+        time.sleep(1)
+
+        GPIO.output(led_pin,False)
+        print("LED OFF")
+        time.sleep(0.5)
+```
+* สำหรับโปรแกรมใน `while(True)` เป็นการสั่งให้ทำงานตลอดเวลา
+* โดย `GPIO.input(pir_sensor_pin)` เป็นการรับค่าจาก PIR Sensor โดยจะมีค่าเป็น True หากตรวจพบการเคลื่อนไหว และ False หากไม่พบการเคลื่อนไหว
+```
+while(True):
+        if(GPIO.input(pir_sensor_pin)):
+                for i in range(0,2):
+                        GPIO.output(led_pin, True)
+                        time.sleep(1)
+                        GPIO.output(led_pin, False)
+                        time.sleep(0.5)
+
+                print "Motion Detected..."
+                time.sleep(3)
+        time.sleep(0.1) #loop delay
 
 GPIO.cleanup()
-
 ```
+
+## ตัวอย่างการเชื่อมต่อ
+![PIR-01](https://github.com/mrolarik/simple-iot/blob/master/img/RPi-pir-01.jpg)
+![PIR-02](https://github.com/mrolarik/simple-iot/blob/master/img/RPi-pir-02.jpg)
