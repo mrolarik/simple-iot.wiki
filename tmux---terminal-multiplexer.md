@@ -79,4 +79,15 @@ $ tmux list-sessions
 * โปรแกรมจะแสดง session ทั้งหมดที่ยังทำงานอยู่ ดังนี้
 ```
 1: 1 windows (created Sun Jul 29 18:20:12 2018) [80x23]
+rpi: 1 windows (created Sun Jul 29 17:42:15 2018) [80x23]
 ```
+* จากตัวอย่าง มีทั้งสิ้น 2 session ประกอบด้วย session **1** และ session **rpi**
+* ดังนั้น สามารถที่จะสร้าง session ใหม่พร้อมกำหนดชื่อของ session ได้
+
+## การสร้างและกำหนดชื่อ session
+* หากต้องการสร้าง session และกำหนดชื่อของ session ขึ้นมาใหม่ โดยกำหนดใช้ session ชื่อ **run_rpi** สามารถทำได้ดังตัวอย่างต่อไปนี้
+```
+$ tmux new -s run_rpi
+```
+* ผลลัพธ์ที่ได้แสดงดังภาพดังต่อไปนี้
+![tmux-new-session](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-02-run_rpi.png)
