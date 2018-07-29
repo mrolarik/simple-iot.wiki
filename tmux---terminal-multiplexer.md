@@ -50,9 +50,33 @@ Unpacking tmux (2.1-3build1) ...
 Processing triggers for man-db (2.7.5-1) ...
 Setting up tmux (2.1-3build1) ...
 ```
+
+## การเข้าใช้โปรแกรม tmux 
 * เมื่อติดตั้งโปรแกรม tmux เสร็จเรียบร้อย สามารถใช้งานโดยพิมพ์คำสั่ง ดังต่อไปนี้
 ```
 $ tmux
 ```
 * จากนั้นจะปรากฎหน้าจอดังต่อไปนี้
 ![tmux](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-01.png)
+* สังเกต แถบสีด้านล่าง จะเห็น `[1] 0:bash*` นั่นหมายความว่ากำลังทำงานอยู่ในโปรแกรม tmux ใน __seesion 1__
+
+## การออกจากโปรแกรม tmux
+* การจะออกจากโปรแกรม tmux ใช้คำสั่ง `ctrl+b+d` เมื่อออกจากโปรแกรม tmux จะปรากฎข้อความดังนี้
+```
+[detached (from session 1)]
+```
+* หมายถึงออกจากการทำงาน (detached) ใน session 1 
+
+## การตรวจสอบ session
+* หากต้องการทราบว่าได้เปิดการทำงาน tmux ไปทั้งหมดกี่ session สามารถทำได้โดยพิมพ์คำสั่ง ดังต่อไปนี้
+```
+$ tmux ls
+```
+หรือ 
+```
+$ tmux list-sessions
+```
+* โปรแกรมจะแสดง session ทั้งหมดที่ยังทำงานอยู่ ดังนี้
+```
+1: 1 windows (created Sun Jul 29 18:20:12 2018) [80x23]
+```
