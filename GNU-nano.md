@@ -27,3 +27,5 @@
 ```
 $ nano
 ```
+* จากนั้นจะปรากฎหน้าจอดังต่อไปนี้
+![nano](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-01.png)
