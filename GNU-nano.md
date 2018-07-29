@@ -44,3 +44,8 @@ print("Hello World")
 print("Welcome to CocoBot")
 
 ```
+* หากพิมพ์ชื่อไฟล์ผิด เช่น พิมพ์ผิดเป็น `hello.ps` ดังนั้นระบบจะแสดงข้อความดังต่อไปนี้
+```
+$ cat hello.ps
+cat: hello.ps: No such file or directory
+```
