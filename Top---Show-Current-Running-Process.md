@@ -29,4 +29,4 @@ KiB Swap:        0 total,        0 free,        0 used.   647064 avail Mem
 ```
 * ตัวอย่างการทำงานของ `top`
 ![top](https://github.com/mrolarik/simple-iot/blob/master/img/linux-image/top-01.png)
-* หากต้องการที่จะออกจากโปรแกรม `top` สามารถทำได้โดยกดที่ป่ม `*q*`
+* หากต้องการที่จะออกจากโปรแกรม `top` สามารถทำได้โดยกดที่ป่ม `q`
