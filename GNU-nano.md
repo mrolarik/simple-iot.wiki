@@ -20,3 +20,10 @@
 
 ```
 ที่มา จากเว็บไซต์ https://www.nano-editor.org/
+
+## Nano Text Editor
+* โปรแกรม Nano เป็นโปรแกรม Text Editor ที่ติดตั้งมาพร้อมกับ Linux และทำงานบน Terminal 
+* การเข้าใช้โปรแกรม ทำได้โดยพิมพ์คำสั่ง
+```
+$ nano
+```
