@@ -108,3 +108,9 @@ $ python rpi-client-01.py
 ![Client-Error](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-02-client-error.png)
 * หากพบปัญหาดังกล่าว ให้กลับไปรันโปรแกรมที่ฝั่ง Server
  
+## ข้อดีของโปรแกรม Socket
+* โปรแกรมทางฝั่ง Client สามารถมีจำนวนเท่าไหร่ก็ได้ แค่เพียงจะต้องกำหนดหมายเลข ip address ของเครื่อง Server และ port ที่เชื่อมต่อให้ถูกต้อง 
+* ตัวอย่างต่อไปนี้ แสดงการทำงานของ Client จำนวน 2 โปรแกรม โดยส่งข้อมูลไปยัง Server เดียวกัน
+![multiple-client](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-05-client-multiple-client.png)
+* โปรแกรมทางฝั่งของ Server ก็จะทำหน้าที่รับข้อมูลที่ส่งมาจาก Client ได้พร้อมกัน
+![Server-Multi](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-06-server-receive-data-from-multiple-client.png)
