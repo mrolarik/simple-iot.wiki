@@ -30,3 +30,15 @@ KiB Swap:        0 total,        0 free,        0 used.   647064 avail Mem
 * ตัวอย่างการทำงานของ `top`
 ![top](https://github.com/mrolarik/simple-iot/blob/master/img/linux-image/top-01.png)
 * หากต้องการที่จะออกจากโปรแกรม `top` สามารถทำได้โดยกดที่ป่ม `q`
+
+## kill process
+* เมื่อใช้คำสั่ง `top` และรู้ว่าต้องการที่จะลบ (terminate) process ไหน เช่น ต้องการลบ process ที่ใช้คำสั่ง (COMMAND) top ซึ่งมีหมายเลข process (PID) คือ 6261
+```
+  PID USER      PR  NI    VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND     
+ 6261 cocobot   20   0    7236   2680   2164 R   1.0  0.3   0:02.42 top
+```
+* หากต้องการลบ PID 6261 สามารถทำได้โดยพิมพ์คำสั่ง ดังต่อไปนี้
+```
+$ kill 6261
+```
+* คำสั่ง `kill` ตามด้วย `PID` คือการสั่งให้หยุดการทำงานของ PID
