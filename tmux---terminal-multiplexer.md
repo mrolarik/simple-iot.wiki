@@ -107,7 +107,7 @@ ctrl + b + d
 [detached (from session run_rpi)]
 ```
 
-## การเรียกและใช้งาน session เดิม
+## การเรียกใช้งาน session เดิม
 * หากต้องการที่จะเข้าไปใช้งาน session เดิม จากตัวอย่างก่อนหน้าได้สร้าง session ชื่อ **run_rpi** ดังนั้นสามารถเข้าไปใช้งาน session เดิม ดังต่อไปนี้  
 ```
 $ tum a -t run_rpi
