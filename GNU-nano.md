@@ -32,7 +32,7 @@ $ nano
 
 * จากหน้าจอข้างต้น สามารถเขียนข้อความ หรือโปรแกรมลงไปได้
 * เมื่อเขียนโปรแกรมเสร็จเรียบร้อย และต้องการบันทึก สามารถทำได้โดยกดที่ปุ่ม `ctrl+x`
-* โปรแกรมจะถามว่าต้องการที่จะบันทึกการเปลี่ยนแปลงหรือไม่ ให้กดที่ปุ่ม `**Y**` เพื่อยืนยันการบันทึก  
+* โปรแกรมจะถามว่าต้องการที่จะบันทึกการเปลี่ยนแปลงหรือไม่ ให้กดที่ปุ่ม `Y` เพื่อยืนยันการบันทึก  
 ![save](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-02-save.png)  
 * ขั้นตอนต่อไป ระบบจะถามชื่อไฟล์ที่ต้องการบันทึก (File Name to Write:) ในตัวอย่างพิมพ์ชื่อไฟล์ `hello.py`  
 ![hello.py](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-02-save-filename.png)
@@ -55,7 +55,7 @@ $ nano test.py
 ```
 * จากตัวอย่าง เป็นการระบุให้เปิดโปรแกรม nano พร้อมตั้งชื่อไฟล์ test.py ดังนั้น หากทำการกด `ctrl+x` โปรแกรมจะบันทึกลงไปยังไฟล์ `test.py` โดยอัตโนมัติ
 ![specific-filename](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-03-specific-filename.png)
-* จากรูปภาพ สามารถกด **enter** เพื่อยืนยันการบันทึกไว้ที่ไฟล์ test.py
+* จากรูปภาพ สามารถกด `enter` เพื่อยืนยันการบันทึกไว้ที่ไฟล์ test.py
 
 
 ### รายละเอียดเพิ่มเติม
