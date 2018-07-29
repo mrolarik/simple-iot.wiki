@@ -10,10 +10,13 @@ The program 'tmux' is currently not installed. You can install it by typing:
 sudo apt install tmux
 ```
 * จากตัวอย่างหากยังไม่ได้ติดตั้งโปรแกรม tmux จะขึ้นข้อความเตือน และบอกวิธีการติดตั้งโปรแกรมให้ ดังนั้นให้พิมพ์คำสั่ง ดังต่อไปนี้เพื่อติดตั้งโปรแกรม tmux
+
 ``
 sudo apt install tmux
 ```
+
 * ss
+
 ```
 Reading package lists... Done
 Building dependency tree       
@@ -31,5 +34,4 @@ Preparing to unpack .../tmux_2.1-3build1_amd64.deb ...
 Unpacking tmux (2.1-3build1) ...
 Processing triggers for man-db (2.7.5-1) ...
 Setting up tmux (2.1-3build1) ...
-
 ```
