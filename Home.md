@@ -26,6 +26,7 @@
 * [tmux - terminal-multiplexer](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)
 * [Nano Editor](https://github.com/mrolarik/simple-iot/wiki/GNU-nano)
 * [top - show current process running](https://github.com/mrolarik/simple-iot/wiki/Top---Show-Current-Running-Process)
+* [Apache - Webserver](https://github.com/mrolarik/simple-iot/wiki/Apache---Web-Server)
 
 ### Program
 * [Library ที่ใช้ควบคุมพอร์ต GPIO](https://github.com/mrolarik/simple-iot/wiki/Library-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%84%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95-GPIO)
