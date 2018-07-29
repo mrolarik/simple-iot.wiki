@@ -49,3 +49,17 @@ print("Welcome to CocoBot")
 $ cat hello.ps
 cat: hello.ps: No such file or directory
 ```
+* กรณีที่ต้องการระบุชื่อไฟล์ตั้งแต่เรียกใช้คำสั่ง nano สามารถทำได้โดย
+```
+$ nano test.py
+```
+* จากตัวอย่าง เป็นการระบุให้เปิดโปรแกรม nano พร้อมตั้งชื่อไฟล์ test.py ดังนั้น หากทำการกด `ctrl+x` โปรแกรมจะบันทึกลงไปยังไฟล์ `test.py` โดยอัตโนมัติ
+![specific-filename](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-03-specific-filename.png)
+
+
+
+### รายละเอียดเพิ่มเติม
+* สามารถอ่านรายละเอียด และวิธีการใช้งานอย่างละเอียดได้จากเว็บไซต์
+* https://www.howtogeek.com/howto/42980/the-beginners-guide-to-nano-the-linux-command-line-text-editor/
+* https://www.tutorialspoint.com/articles/how-to-use-nano-text-editor
+* https://www.hostinger.com/tutorials/how-to-install-and-use-nano-text-editor
