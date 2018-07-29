@@ -126,3 +126,7 @@ $ tmux kill-session -t run_rpi
 ```
 $ tmux ls
 ```
+### รายละเอียดเพิ่มเติม
+* หากต้องการทราบรายละเอียดเพิ่มเติมสามารถเข้าไปค้นหาได้จากเว็บไซต์
+* https://tmuxcheatsheet.com/
+* https://gist.github.com/MohamedAlaa/2961058
