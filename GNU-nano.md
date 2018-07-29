@@ -28,4 +28,8 @@
 $ nano
 ```
 * จากนั้นจะปรากฎหน้าจอดังต่อไปนี้
-![nano](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-01.png)
+![nano](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-01.png)  
+
+* จากหน้าจอข้างต้น สามารถเขียนข้อความ หรือโปรแกรมลงไปได้
+* เมื่อเขียนโปรแกรมเสร็จเรียบร้อย และต้องการบันทึก สามารถทำได้โดยกดที่ปุ่ม `ctrl+x`
+![save](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-02-save.png)
