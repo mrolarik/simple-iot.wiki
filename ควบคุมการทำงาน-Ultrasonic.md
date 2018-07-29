@@ -103,5 +103,7 @@ Distance: 234.03 cm
 GPIO.input(ECHO) 0
 Distance: 234.44 cm
 ```
+![RPi-ultrasonic](https://github.com/mrolarik/simple-iot/blob/master/img/RPi-ultrasonic.png "RPi-ultrasonic")
+
 * จากผลลัพธ์ หากระบบแสดงเฉพาะข้อความ `Waiting For Sensor To Settle` ค้างไว้ นั่นแสดงว่าโปรแกรมยังไม่สามารถเชื่อมต่อกับ ultrasonic sensor ได้ อาจเนื่องมาจากการกำหนดขาของ GPIO ผิดพลาด ต้องตรวจสอบให้ละเอียดอีกครั้ง
 * โปรแกรมจะทำงานตามเงื่อนไข `while(True):` ดังนั้น หากต้องการหยุดการทำงานให้กดปุ่ม `ctrl+C`
