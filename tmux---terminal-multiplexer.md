@@ -9,18 +9,33 @@ $ tmux
 The program 'tmux' is currently not installed. You can install it by typing:
 sudo apt install tmux
 ```
-* จากตัวอย่างหากยังไม่ได้ติดตั้งโปรแกรม tmux จะขึ้นข้อความเตือน และบอกวิธีการติดตั้งโปรแกรมให้ ดังนั้นให้พิมพ์คำสั่ง ดังต่อไปนี้เพื่อติดตั้งโปรแกรม tmux
+* จากตัวอย่างหากยังไม่ได้ติดตั้งโปรแกรม tmux จะขึ้นข้อความเตือน และบอกวิธีการติดตั้งโปรแกรมให้ ดังนั้น ให้พิมพ์คำสั่งดังต่อไปนี้เพื่อติดตั้งโปรแกรม tmux
 
 ```
 sudo apt install tmux
 ```
 
-* ss
+* ระบบจะตรวจสอบ package และทำการติดตั้งโปรแกรม tmux
 
 ```
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
+The following packages were automatically installed and are no longer required:
+  blender-data libasound2-dev libcuda1-367 libcuda1-375 libjemalloc1
+  libopencolorio1v5 libopenimageio1.6 libportaudiocpp0 libsamplerate0:i386
+  libspeexdsp1:i386 libspnav0 libtinyxml2.6.2v5 libyaml-cpp0.3v5
+  linux-headers-4.4.0-112 linux-headers-4.4.0-112-generic
+  linux-headers-4.4.0-119 linux-headers-4.4.0-119-generic
+  linux-headers-4.4.0-121 linux-headers-4.4.0-121-generic
+  linux-headers-4.4.0-127 linux-headers-4.4.0-127-generic
+  linux-image-4.4.0-112-generic linux-image-4.4.0-119-generic
+  linux-image-4.4.0-121-generic linux-image-4.4.0-127-generic
+  linux-image-extra-4.4.0-112-generic linux-image-extra-4.4.0-119-generic
+  linux-image-extra-4.4.0-121-generic linux-image-extra-4.4.0-127-generic
+  nvidia-367 nvidia-367-dev nvidia-375 nvidia-375-dev nvidia-opencl-icd-367
+  nvidia-opencl-icd-375 uuid-dev
+Use 'sudo apt autoremove' to remove them.
 The following NEW packages will be installed:
   tmux
 0 upgraded, 1 newly installed, 0 to remove and 173 not upgraded.
@@ -35,3 +50,9 @@ Unpacking tmux (2.1-3build1) ...
 Processing triggers for man-db (2.7.5-1) ...
 Setting up tmux (2.1-3build1) ...
 ```
+* เมื่อติดตั้งโปรแกรม tmux เสร็จเรียบร้อย สามารถใช้งานโดยพิมพ์คำสั่ง ดังต่อไปนี้
+```
+$ tmux
+```
+* จากนั้นจะปรากฎหน้าจอดังต่อไปนี้
+![tmux](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-01.png)
