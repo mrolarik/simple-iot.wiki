@@ -128,6 +128,11 @@ $ tmux kill-session -t run_rpi
 ```
 $ tmux ls
 ```
+* หากไม่ปรากฎ session ใด ๆ โปรแกรมจะแสดงข้อความดังนี้
+```
+no server running on /tmp/tmux-1000/default
+```
+
 ### รายละเอียดเพิ่มเติม
 * หากต้องการทราบรายละเอียดเพิ่มเติมสามารถเข้าไปค้นหาได้จากเว็บไซต์
 * https://tmuxcheatsheet.com/
