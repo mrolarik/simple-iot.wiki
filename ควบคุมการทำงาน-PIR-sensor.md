@@ -1,2 +1,53 @@
-## PIR Sensor
+## PIR (passive infrared) Sensor
 ![PIR Sensor](http://www.reuk.co.uk/OtherImages/pir-motion-sensor-module.jpg)
+
+## Connect PIR sensor pin to RPi
+เชื่อมต่อสายระหว่าง PIR sensor ไปยัง RPi
+
+* VCC --> 5V (Pin 2)
+* OUT --> GPIO 17 (Pin 11)
+* GND --> GND (Pin 6)
+
+## ตัวอย่างโปรแกรม
+ตัวอย่างโปรแกรมการทำงานของ PIR Sensor ได้ดัดแปลงมาจากบทความใน [maker.pro](https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio), [hackster.io](https://www.hackster.io/hardikrathod/pir-motion-sensor-with-raspberry-pi-415c04) 
+
+```
+#-----------rpi-pir-01.py------------
+import RPi.GPIO as GPIO
+import time
+
+GPIO.setwarnings(False)
+#GPIO.setmode(GPIO.BOARD)
+GPIO.setmode(GPIO.BCM)
+
+pir_sensor_pin = 17
+led_pin = 4
+
+GPIO.setup(pir_sensor_pin, GPIO.IN)    #Read output from PIR motion sensor
+GPIO.setup(led_pin, GPIO.OUT)           #LED output pin
+
+for i in range(0,3):
+        GPIO.output(led_pin,True)
+        print("LED ON")
+        time.sleep(1)
+
+        GPIO.output(led_pin,False)
+        print("LED OFF")
+        time.sleep(0.5)
+
+while(True):
+        if(GPIO.input(pir_sensor_pin)):
+                for i in range(0,2):
+                        GPIO.output(led_pin, True)
+                        time.sleep(1)
+                        GPIO.output(led_pin, False)
+                        time.sleep(0.5)
+
+                print "Motion Detected..."
+                time.sleep(3)
+        time.sleep(0.1) #loop delay
+
+
+GPIO.cleanup()
+
+```
