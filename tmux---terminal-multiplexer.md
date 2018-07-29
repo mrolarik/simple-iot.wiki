@@ -91,3 +91,10 @@ $ tmux new -s run_rpi
 ```
 * ผลลัพธ์ที่ได้แสดงดังภาพดังต่อไปนี้
 ![tmux-new-session](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-02-run_rpi.png)
+* สังเกตจากแถบด้านล่างจะปรากฎข้อความ `[run_rpi] 0:bash*` นั่นหมายถึงทำงานใน session ชื่อ run_rpi
+* จากนั้นทดสอบด้วยคำสั่ง linux เบื้องต้น เพื่อทดสอบการทำงานของ session ที่ชื่อ run_rpi เช่น 
+```
+$ cd 
+$ ls -la
+```
+![run_rpi-ls](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-02-run_rpi-ls.png)
