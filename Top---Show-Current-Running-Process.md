@@ -59,3 +59,6 @@ $ pidof firefox
 kill 3226
 ```
 * คำสั่ง kill 3226 สั่งให้ process id ที่ 3226 หยุดการทำงาน
+
+### รายละเอียดเพิ่มเติม
+* https://www.tecmint.com/12-top-command-examples-in-linux/
