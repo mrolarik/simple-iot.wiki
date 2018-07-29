@@ -45,9 +45,7 @@ file = io.open("rpi.log", "a+")
 #-----------rpi-client-01.py-------------
 import time
 import datetime
-import random
 import socket
-random.seed()
 
 rpi_token_number = '#RPi123 '
 
@@ -60,7 +58,6 @@ while(True):
     print(s.recv(1024))     # message from server
 
     dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    rand_num = random.randint(0,100)
     msg = 'client msg: ' + rpi_token_number + dt 
 
     print("sending: ", msg)
@@ -77,6 +74,7 @@ rpi_token_number = '#RPi123 '
 ```
 * ในที่นี้ระบุให้ rpi_token_number = '#RPi123' 
 * ดังนั้น หากมี Client หลายตัว ให้เปลี่ยนหมายเลข `rpi_token_number` อย่าให้ซ้ำกัน เนื่องจากจะมีผลต่อการ query ข้อมูลไปใช้งาน
-* จากตัวอย่าง ข้อมูลที่ส่งออกไปประกอบด้วย
-** ก
-** ก
+
+จากตัวอย่าง ข้อมูลที่ส่งออกไปประกอบด้วย
+* rpi_token_number = หมายเลขประจำเครื่อง Client
+* dt = date/time
