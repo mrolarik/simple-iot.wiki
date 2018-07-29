@@ -36,3 +36,11 @@ $ nano
 ![save](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-02-save.png)  
 * ขั้นตอนต่อไป ระบบจะถามชื่อไฟล์ที่ต้องการบันทึก (File Name to Write:) ในตัวอย่างพิมพ์ชื่อไฟล์ `hello.py`  
 ![hello.py](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-02-save-filename.png)
+* ไฟล์ `hello.py` จะถูกบันทึกลงไปในตำแหน่งปัจจุบัน (Current Location)
+* สามารถเรียกดูข้อมูลที่อยู่ในไฟล์ `hello.py` โดยใช้คำสั่ง `cat` ดังนี้  
+```
+$ cat hello.py 
+print("Hello World")
+print("Welcome to CocoBot")
+
+```
