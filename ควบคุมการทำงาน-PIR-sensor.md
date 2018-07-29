@@ -7,6 +7,11 @@
 * VCC --> 5V (Pin 2)
 * OUT --> GPIO 17 (Pin 11)
 * GND --> GND (Pin 6)
+  
+เชื่อมต่อ LED ไปยัง RPi
+
+* led pin --> GPIO 04 (Pin 7)
+* GND -- > GND (Pin 30)
 
 ## ตัวอย่างโปรแกรม
 ตัวอย่างโปรแกรมการทำงานของ PIR Sensor ได้ดัดแปลงมาจากบทความใน [maker.pro](https://maker.pro/raspberry-pi/tutorial/how-to-interface-a-pir-motion-sensor-with-raspberry-pi-gpio), [hackster.io](https://www.hackster.io/hardikrathod/pir-motion-sensor-with-raspberry-pi-415c04) 
