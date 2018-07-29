@@ -61,3 +61,30 @@ while(True):
 GPIO.cleanup()
 
 ```
+จากตัวอย่างข้างต้นเป็นการสั่งงานให้ ultrasonic ทำงานตลอดเวลา โดยใช้คำสั่ง `while`
+
+```
+while(True):
+
+        GPIO.output(TRIG,True)
+        time.sleep(0.00001)
+        GPIO.output(TRIG,False)
+
+        print "GPIO.input(ECHO)", GPIO.input(ECHO)
+
+        while GPIO.input(ECHO)==0:
+                pulse_start = time.time()
+
+        while GPIO.input(ECHO) ==1:
+                pulse_end = time.time()
+
+        pulse_duration = pulse_end - pulse_start
+
+        distance = pulse_duration * 17150
+        distance = round(distance, 2)
+
+        print "Distance:", distance, "cm"
+        time.sleep(2)
+
+GPIO.cleanup()
+```
