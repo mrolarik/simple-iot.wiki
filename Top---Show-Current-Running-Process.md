@@ -27,3 +27,6 @@ KiB Swap:        0 total,        0 free,        0 used.   647064 avail Mem
    11 root      20   0       0      0      0 S   0.0  0.0   0:01.71 ksoftirqd/1 
    13 root       0 -20       0      0      0 S   0.0  0.0   0:00.00 kwor
 ```
+* ตัวอย่างการทำงานของ `top`
+![top](https://github.com/mrolarik/simple-iot/blob/master/img/linux-image/top-01.png)
+* หากต้องการที่จะออกจากโปรแกรม `top` สามารถทำได้โดยกดที่ป่ม `*q*`
