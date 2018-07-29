@@ -21,9 +21,12 @@
 ### File Transfer - การโอนย้ายไฟล์
 * [FileZilla Server](https://github.com/mrolarik/simple-iot/wiki/FileZilla-FTP-Server-in-Ubuntu-Linux)
 * [WinSCP Windows client](https://github.com/mrolarik/simple-iot/wiki/WinSCP-FTP-client-for-Windows)
+
 ### Utility
 * [tmux - terminal-multiplexer](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)
 * [Nano Editor](https://github.com/mrolarik/simple-iot/wiki/GNU-nano)
+* [top](https://github.com/mrolarik/simple-iot/wiki/Top---Show-Current-Running-Process)
+
 ### Program
 * [Library ที่ใช้ควบคุมพอร์ต GPIO](https://github.com/mrolarik/simple-iot/wiki/Library-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%84%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B8%9E%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95-GPIO)
 * [ควบคุมการทำงานหลอด LED](https://github.com/mrolarik/simple-iot/wiki/%E0%B8%84%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B3%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%94-LED)
