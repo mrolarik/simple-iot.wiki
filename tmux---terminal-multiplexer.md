@@ -85,32 +85,44 @@ rpi: 1 windows (created Sun Jul 29 17:42:15 2018) [80x23]
 * ดังนั้น สามารถที่จะสร้าง session ใหม่พร้อมกำหนดชื่อของ session ได้
 
 ## การสร้างและกำหนดชื่อ session
-* หากต้องการสร้าง session และกำหนดชื่อของ session ขึ้นมาใหม่ โดยกำหนดใช้ session ชื่อ **run_rpi** สามารถทำได้ดังตัวอย่างต่อไปนี้
+* หากต้องการสร้าง session และกำหนดชื่อของ session ขึ้นมาใหม่ โดยกำหนดใช้ session ชื่อ **run_rpi** สามารถทำได้ดังตัวอย่างต่อไปนี้  
 ```
 $ tmux new -s run_rpi
 ```
-* ผลลัพธ์ที่ได้แสดงดังภาพดังต่อไปนี้
+* ผลลัพธ์ที่ได้แสดงดังภาพดังต่อไปนี้  
 ![tmux-new-session](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-02-run_rpi.png)
 * สังเกตจากแถบด้านล่างจะปรากฎข้อความ `[run_rpi] 0:bash*` นั่นหมายถึงทำงานใน session ชื่อ run_rpi
-* จากนั้นทดสอบด้วยคำสั่ง linux เบื้องต้น เพื่อทดสอบการทำงานของ session ที่ชื่อ run_rpi เช่น 
+* จากนั้นทดสอบด้วยคำสั่ง linux เบื้องต้น เพื่อทดสอบการทำงานของ session ที่ชื่อ run_rpi เช่น  
 ```
 $ cd 
 $ ls -la
 ```
 ![run_rpi-ls](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-02-run_rpi-ls.png)
-* ขั้นตอนถัดไป ให้ออกจากโปรแกรม tmux ด้วยคำสั่ง
+* ขั้นตอนถัดไป ให้ออกจากโปรแกรม tmux ด้วยคำสั่ง  
 ```
 ctrl + b + d
 ```
-* จะปรากฎข้อความดังต่อไปนี้ นั่นแสดงว่าออกจากการทำงานของ session run_rpi
+* จะปรากฎข้อความดังต่อไปนี้ นั่นแสดงว่าออกจากการทำงานของ session run_rpi  
 ```
 [detached (from session run_rpi)]
 ```
 
 ## การเรียกและใช้งาน session เดิม
-* หากต้องการที่จะเข้าไปใช้งาน session เดิม จากตัวอย่างก่อนหน้าได้สร้าง session ชื่อ **run_rpi** ดังนั้นสามารถเข้าไปใช้งาน session เดิม ดังต่อไปนี้
+* หากต้องการที่จะเข้าไปใช้งาน session เดิม จากตัวอย่างก่อนหน้าได้สร้าง session ชื่อ **run_rpi** ดังนั้นสามารถเข้าไปใช้งาน session เดิม ดังต่อไปนี้  
 ```
 $ tum a -t run_rpi
 ```
-* โปรแกรม tmux จะเปิดใช้งาน session run_rpi และปรากฎหน้าจอเดิม เหมือนกับตอนที่ออกจากโปรแกรม
+* โปรแกรม tmux จะเปิดใช้งาน session run_rpi และปรากฎหน้าจอเดิม เหมือนกับตอนที่ออกจากโปรแกรม  
 ![tmux-run_rpi](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-02-run_rpi-ls.png)
+* เมื่อออกจากโปรแกรม tmux ในแต่ละ **session จะยังไม่ถูกลบออกจากระบบ** ดังนั้น หาก session ใดถูกสั่งให้ทำงาน (run) session นั้นก็จะทำงานไปจนกว่าจะเสร็จสิ้น ซึ่งเปรียบเสมือนทำงานอยู่ในแบบเบื้องหลัง (Background Process)
+
+## ลบ session ที่ไม่ต้องการ
+* เมื่อสั่งให้แต่ละ session ทำงาน และทำงานเสร็จสิ้น โปรแกรม tmux จะไม่ลบ session ทิ้ง ดังนั้น session ทั้งหมดก็ยังคงอยู่
+* หากไม่ต้องการให้ session ทำงานต้องการที่จะลบ (kill) seesion ที่ไม่ต้องการทิ้ง เช่น หากต้องการลบ **session run_rpi** สามารถทำได้โดย
+```
+$ tmux kill-session -t run_rpi
+```
+* สามารถเข้าไปตรวจสอบว่าคำสั่งดังกล่าวได้ลบ session run_rpi ทิ้งหรือไม่ สามารถทำได้โดย
+```
+$ tmux ls
+```
