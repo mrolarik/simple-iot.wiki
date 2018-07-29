@@ -12,6 +12,8 @@ sudo apt install tmux
 * จากตัวอย่างหากยังไม่ได้ติดตั้งโปรแกรม tmux จะขึ้นข้อความเตือน และบอกวิธีการติดตั้งโปรแกรมให้ ดังนั้น ให้พิมพ์คำสั่งดังต่อไปนี้เพื่อติดตั้งโปรแกรม tmux
 
 ```
+* จากนั้นจะปรากฎหน้าจอดังต่อไปนี้
+![nano](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-01.png)
 sudo apt install tmux
 ```
 
