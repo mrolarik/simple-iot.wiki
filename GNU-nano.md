@@ -34,5 +34,5 @@ $ nano
 * เมื่อเขียนโปรแกรมเสร็จเรียบร้อย และต้องการบันทึก สามารถทำได้โดยกดที่ปุ่ม `ctrl+x`
 * โปรแกรมจะถามว่าต้องการที่จะบันทึกการเปลี่ยนแปลงหรือไม่ ให้กดที่ปุ่ม `**Y**` เพื่อยืนยันการบันทึก  
 ![save](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-02-save.png)  
-* ขั้นตอนต่อไป ระบบจะถามชื่อไฟล์ที่ต้องการบันทึก (File Name to Write:) ในตัวอย่างพิมพ์ชื่อไฟล์ `hello.py`
+* ขั้นตอนต่อไป ระบบจะถามชื่อไฟล์ที่ต้องการบันทึก (File Name to Write:) ในตัวอย่างพิมพ์ชื่อไฟล์ `hello.py`  
 ![hello.py](https://github.com/mrolarik/simple-iot/blob/master/img/nano-image/nano-02-save-filename.png)
