@@ -13,3 +13,6 @@ Ultrasonic sensor
 * GND --> GND (Pin 34)
 
 ![RPi-GPIO](https://cdn-images-1.medium.com/max/800/1*bC4J9d2KhvPSHjEKUz4-1g.png)  
+
+## ตัวอย่างโปรแกรม
+ตัวอย่างโปรแกรมได้ดัดแปลงมาจากบทความในเว็บไซต์ [ModMyPi](https://www.modmypi.com/blog/hc-sr04-ultrasonic-range-sensor-on-the-raspberry-pi) โดยได้ดัดแปลงการเชื่อมต่อสายจากบทความในเว็บไซต์ [Hackernoon](https://hackernoon.com/android-things-basics-measure-distance-with-ultrasonic-sensor-3196fe5d7d7c)
