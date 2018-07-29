@@ -114,3 +114,24 @@ $ python rpi-client-01.py
 ![multiple-client](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-05-client-multiple-client.png)
 * โปรแกรมทางฝั่งของ Server ก็จะทำหน้าที่รับข้อมูลที่ส่งมาจาก Client ได้พร้อมกัน
 ![Server-Multi](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-06-server-receive-data-from-multiple-client.png)
+
+## สร้างเว็บไซต์เพื่อเรียกดูข้อมูลจาก log file
+
+* เพื่อความสะดวกสบาย สามารถเขียนโปรแกรมเพื่อเรียกดูข้อมูลผ่านเว็บบราวเซอร์ 
+* แต่ทั้งนี้ที่ฝั่ง Server จะต้องติดตั้งโปรแกรม Web Server เช่น apache ให้เรียบร้อยก่อน และตรวจสอบสถานะการทำงานให้อยู่ในสถานะ `start` เสียก่อน
+* ตัวอย่างของโปรแกรม มีดังต่อไปนี้
+```
+//-----------index.php------------------
+<h2> Client Msg: </h2>
+<a href="javascript:location.reload(true)">Refresh this page</a>
+<br/>
+<?php
+$filename = "rpi.log";   //กำหนด path ของไฟล์ที่ต้องการจะอ่านให้ถูกต้อง
+$file = array_reverse(file($filename));  // แสดงข้อมูลจากบรรทัดล่างสุดก่อน
+foreach($file as $line){
+    echo $line."<br/>";
+}
+?>
+```
+* จากนั้นเปิดเว็บบราวเซอร์ และพิมพ์ url ของ Server ที่ต้องการดูข้อมูล
+![Web server](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/server-web-browser.png)
