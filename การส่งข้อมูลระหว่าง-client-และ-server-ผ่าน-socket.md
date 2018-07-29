@@ -30,3 +30,40 @@ while True:
 
 conn.close()
 ```
+* โปรแกรมจะรอรับการเชื่อมต่อกับ Client เพื่อรับค่า เช่น ค่าจากเซนเซอร์ต่าง ๆ จาก RPi
+* เมื่อเชื่อมต่อกับ Client เสร็จเรียบร้อย Client จะส่งข้อมูลจากเซนเซอร์ และหมายเลขประจำเครื่อง RPi 
+* จากนั้นจะบันทึกข้อมูลเก็บไว้ในไฟล์ชื่อ `rpi.log`
+```
+file = io.open("rpi.log", "a+")
+```
+
+
+## โปรแกรมฝั่ง Client
+
+```
+import time
+import datetime
+import random
+import socket
+random.seed()
+
+rpi_token_number = '#RPi423 '
+
+while(True):
+        s = socket.socket()
+        host = '192.168.1.55'   # ip server
+        port = 12345            # port to connect
+
+        s.connect((host, port))
+        print(s.recv(1024))     # message from server
+
+        dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        rand_num = random.randint(0,100)
+        msg = 'client msg: ' + rpi_token_number + dt 
+
+        print("sending: ", msg)
+
+        s.send(str(msg))        # message to server
+        s.close()
+        time.sleep(3)
+```
