@@ -9,8 +9,8 @@ import socket
 import io
 
 s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-host = ''    # ip server
-port = 1234  # define any number
+host = ''     # ip server
+port = 12345  # define any number
 s.bind((host, port))
 s.listen(5)
 
@@ -31,6 +31,7 @@ while True:
 conn.close()
 ```
 * โปรแกรมจะรอรับการเชื่อมต่อกับ Client เพื่อรับค่า เช่น ค่าจากเซนเซอร์ต่าง ๆ จาก RPi
+* โปรแกรมจะยังไม่แสดงข้อความใด ๆ จนกว่าเครื่อง Client เชื่อมต่อเข้ามา
 * เมื่อเชื่อมต่อกับ Client เสร็จเรียบร้อย Client จะส่งข้อมูลจากเซนเซอร์ และหมายเลขประจำเครื่อง RPi 
 * จากนั้นจะบันทึกข้อมูลเก็บไว้ในไฟล์ชื่อ `rpi.log`
 ```
@@ -41,29 +42,41 @@ file = io.open("rpi.log", "a+")
 ## โปรแกรมฝั่ง Client
 
 ```
+#-----------rpi-client-01.py-------------
 import time
 import datetime
 import random
 import socket
 random.seed()
 
-rpi_token_number = '#RPi423 '
+rpi_token_number = '#RPi123 '
 
 while(True):
-        s = socket.socket()
-        host = '192.168.1.55'   # ip server
-        port = 12345            # port to connect
+    s = socket.socket()
+    host = ''      # ip server
+    port = 12345   # port to connect
 
-        s.connect((host, port))
-        print(s.recv(1024))     # message from server
+    s.connect((host, port))
+    print(s.recv(1024))     # message from server
 
-        dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-        rand_num = random.randint(0,100)
-        msg = 'client msg: ' + rpi_token_number + dt 
+    dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    rand_num = random.randint(0,100)
+    msg = 'client msg: ' + rpi_token_number + dt 
 
-        print("sending: ", msg)
+    print("sending: ", msg)
 
-        s.send(str(msg))        # message to server
-        s.close()
-        time.sleep(3)
+    s.send(str(msg))        # message to server
+    s.close()
+    time.sleep(3)
 ```
+* โปรแกรมจะส่งข้อมูลไปยัง Server โดยอ้างอิงจากหมายเลข ip ที่กำหนดไว้ในตัวแปร `host` 
+* เมื่อเชื่อมต่อกับ Server เสร็จเรียบร้อย Client จะส่งข้อมูลจากเซนเซอร์ และหมายเลขประจำเครื่อง RPi 
+* สามารถระบุหมายเลขประจำเครื่อง RPi จากตัวแปรดังต่อไปนี้
+```
+rpi_token_number = '#RPi123 '
+```
+* ในที่นี้ระบุให้ rpi_token_number = '#RPi123' 
+* ดังนั้น หากมี Client หลายตัว ให้เปลี่ยนหมายเลข `rpi_token_number` อย่าให้ซ้ำกัน เนื่องจากจะมีผลต่อการ query ข้อมูลไปใช้งาน
+* จากตัวอย่าง ข้อมูลที่ส่งออกไปประกอบด้วย
+** ก
+** ก
