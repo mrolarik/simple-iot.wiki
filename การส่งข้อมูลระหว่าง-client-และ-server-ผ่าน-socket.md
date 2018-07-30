@@ -116,7 +116,7 @@ $ python rpi-client-01.py
 ![Server-Multi](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-06-server-receive-data-from-multiple-client.png)
 
 ## ติดตั้งโปรแกรม Web Server
-* อ่านรายละเอียด และวิธีติดตั้งได้จาก https://github.com/mrolarik/simple-iot/wiki/Apache---Web-Server
+* อ่านรายละเอียด และวิธีติดตั้งได้จากเว็บ [วิธีติดตั้ง Apache Web Server](https://github.com/mrolarik/simple-iot/wiki/Apache---Web-Server)
 
 ## สร้างเว็บไซต์เพื่อเรียกดูข้อมูลจาก log file
 
