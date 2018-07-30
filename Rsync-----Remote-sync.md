@@ -214,7 +214,7 @@ $ tree
 4 directories, 6 files
 ```
 * จากคำสั่ง `rsync ws/* ws3/` หมายถึงการ copy/sync ข้อมูลทั้งหมดที่อยู่ในโฟลเดอร์ ws (`ws/*`) ไปไว้ตำแหน่งใหม่คือ `ws3/` โดยห้ามลืมเครื่องหมาย backslash (\) เครื่องหมาย backslash หมายถึงโปรแกรมจะทำการสร้างโฟลเดอร์ชื่อ `ws3` 
-
+* ดังนั้น ผลลัพธ์ที่ได้คือจะเกิดโฟลเดอร์ใหม่ขึ้นชื่อ `ws3` โดยบรรจุไฟล์ที่ copy มาจากโฟลเดอร์ `ws` จำนวน 2 ไฟล์
 
 ### ตัวอย่างที่ห้า - การ copy ไฟล์โดยใช้คำสั่ง `rsync` ไปยังเครื่อง Server (Remote Server) 
 การใช้คำสั่ง `rsync` เพื่อ copy/sync ข้อมูลไปยัง Remote Server ต้องแน่ใจก่อนว่าเครื่อง Server นั้นติดตั้งโปรแกรม `ssh` หากยังไม่ติดตั้งต้องติดตั้งให้เรียบร้อย
@@ -226,11 +226,20 @@ $ sudo apt-get install openssh-server
 * ภาพต่อไปนี้แสดง `tree` ของข้อมูลที่อยู่ในเครื่องคอมพิวเตอร์ (Local Computer)
 ![local-computer](https://github.com/mrolarik/simple-iot/blob/master/img/rsync-image/rsync-local-computer-02.png)
 * ภาพดังต่อไปนี้แสดง `tree` ของข้อมูลที่อยู่ในเครื่องเซิร์ฟเวอร์ (Remote Server)
-* ในกรณีนี้ต้องการที่จะ copy ข้อมูลทั้งหมดที่อยู่ใน `ws/*` ในเครื่อง Local Computer ไปไว้ยังเครื่อง Remote Server โดยจะ copy ไปเก็บไว้ยังตำแหน่ง `/home/ros/Desktop`
-* คำสั่งที่ใช้ในการ `copy` คือ
+![Remote-server](https://github.com/mrolarik/simple-iot/blob/master/img/rsync-image/rsync-server-01.png)
+* ในกรณีนี้ต้องการที่จะ copy ข้อมูลทั้งหมดที่อยู่ใน `ws/*` ในเครื่อง Local Computer ไปไว้ยังเครื่อง Remote Server โดยจะ copy ไปเก็บไว้ยังตำแหน่ง `/home/ros/Desktop` โดยทำการสร้างโฟลเดอร์ใหม่ชื่อ `w3` และข้อมูลทั้งหมดจะถูกเก็บไว้ในโฟลเดอร์ `w3`
+* คำสั่งที่ใช้ในการ `copy/sync` แสดงดังต่อไปนี้
 ```
-$ 
+$ rsync ws/* ros@192.168.1.10:/home/ros/Desktop/w3/
+ros@192.168.1.55's password:
 ```
+โดย 
+* `ros` คือชื่อของ user ที่อยู่ในเครื่อง Remote Server 
+* `192.168.1.55` คือ ip address ของเครื่อง Remote Server
+* `/home/ros/Desktop/w3/` คือตำแหน่งใน Remote Server ที่จะทำการ copy/sync ข้อมูล
+
+ผลลัพธ์ที่ได้แสดงดังตัวอย่างต่อไปนี้
+![rsync-remote-server](https://github.com/mrolarik/simple-iot/blob/master/img/rsync-image/rsync-server-02.png)
 
 
 ## รายละเอียดเพิ่มเติม
