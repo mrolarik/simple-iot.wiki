@@ -259,6 +259,9 @@ ros@192.168.1.10's password:
 * `/home/mrolarik/Desktop/cocobot/ws4/` คือตำแหน่งของ Local Computer ที่ต้องการจัดเก็บข้อมูล
 * จากนั้นระบบจะให้กรอก password ของเครื่อง Remote Server
 
+ผลลัพธ์ที่ได้ แสดงดังต่อไปนี้
+![Local computer](https://github.com/mrolarik/simple-iot/blob/master/img/rsync-image/rsync-local-computer-04.png)
+
 ## รายละเอียดเพิ่มเติม
 * https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/
 * https://www.thegeekstuff.com/2010/09/rsync-command-examples
