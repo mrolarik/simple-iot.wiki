@@ -1,3 +1,2 @@
-วิธีติดตั้ง
+## การติดตั้ง Apache
 
-วิธีการ start, status, stop
