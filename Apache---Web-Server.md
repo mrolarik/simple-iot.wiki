@@ -17,7 +17,9 @@ $ sudo apt-get update
 $ sudo apt-get install apache2
 ``
 
-3. เมื่อติดตั้งเสร็จเรียบร้อยสามารถดูสถานะการทำงานของ Apache ได้ดังนี้
+## ตรวจสอบสถานะการทำงาน Apache Web Server
+
+1. เมื่อติดตั้งเสร็จเรียบร้อยสามารถดูสถานะการทำงานของ Apache ได้ดังนี้
 ```
 $ sudo service apache2 status
 ```
@@ -46,34 +48,50 @@ May 19 18:30:09 ubuntu-512mb-nyc3-01 apache2[4359]: AH00558: apache2: Could not 
 May 19 18:30:10 ubuntu-512mb-nyc3-01 apache2[4359]:  *
 May 19 18:30:10 ubuntu-512mb-nyc3-01 systemd[1]: Started LSB: Apache2 web server.
 ```
-4. หากต้องการให้ Apache ทำการรีสตาร์ท ขณะที่กำลังทำงานอยู่ สามารถใช้คำสั่ง
+2. หากต้องการให้ Apache ทำการรีสตาร์ท ขณะที่กำลังทำงานอยู่ สามารถใช้คำสั่ง
 ```
 $ sudo service apache2 restart
 ```
-5. หากต้องการใช้ Apache หยุดการทำงาน ใช้คำสั่ง
+3. หากต้องการใช้ Apache หยุดการทำงาน ใช้คำสั่ง
 ```
 $ sudo service apache2 stop
 ```
-6. หากต้องการใช้ Apache เริ่มทำงาน สามารถใช้คำสั่ง
+4. หากต้องการใช้ Apache เริ่มทำงาน สามารถใช้คำสั่ง
 ```
 $ sudo service apache2 start
 ```
-7. นอกจากคำสั่ง `service` ยังสามารถใช้คำสั่ง `systemctl` ดังนี้
+5. นอกจากคำสั่ง `service` ยังสามารถใช้คำสั่ง `systemctl` ดังนี้
 ```
 $ sudo systemctl start apache2
 ```
-8. ในกรณีที่มีการเปลี่ยนแปลงไฟล์ หรือแก้ไข Configuration ไฟล์ระบบของ Apache จะต้องทำการ reload ระบบใหม่ สามารถทำได้ดังนี้
+6. ในกรณีที่มีการเปลี่ยนแปลงไฟล์ หรือแก้ไข Configuration ไฟล์ระบบของ Apache จะต้องทำการ reload ระบบใหม่ สามารถทำได้ดังนี้
 ```
 $ sudo systemctl reload apache2
 ```
-9. โดยพื้นฐานแล้ว Apache Web Server จะทำงานโดยอัตโนมัติ (start automatically) หลังจากเปิดเครื่อง Server ดังนั้นหากไม่ต้องการให้ Apache ทำงานโดยอัตโนมัติสามารถใช้คำสั่งนี้ 
+7. โดยพื้นฐานแล้ว Apache Web Server จะทำงานโดยอัตโนมัติ (start automatically) หลังจากเปิดเครื่อง Server ดังนั้นหากไม่ต้องการให้ Apache ทำงานโดยอัตโนมัติสามารถใช้คำสั่งนี้ 
 ```
 $ sudo systemctl disable apache2
 ```
-10. แต่หากต้องการใช้ Apache Web Server กลับมาทำงานโดยอัตโนมัติอีกครั้ง สามารถใช้คำสั่งต่อไปนี้ในการทำงาน
+8. แต่หากต้องการใช้ Apache Web Server กลับมาทำงานโดยอัตโนมัติอีกครั้ง สามารถใช้คำสั่งต่อไปนี้ในการทำงาน
 ```
 $ sudo systemctl enable apache2
 ```
+
+## ที่อยู่ที่ใช้จัดเก็บข้อมูลที่ต้องการแสดงบนเว็บ - Web Content
+* เมื่อติดตั้ง Apache Web Server และกำหนดค่าต่าง ๆ เรียบร้อยแล้ว โดยทั่วไป Web Content จะถูกเก็บไว้ที่ `/var/www/html`
+* ดังนั้นการเข้าถึง Web Content สามารถทำได้โดย
+```
+$ cd /var/www/html
+```
+* แต่หากต้องการที่จะเปลี่ยนที่จัดเก็บ Web Content จะต้องปรับเปลี่ยนที่ Configuration File
+
+## การใช้งาน Web Server
+* เพื่อตรวจสอบการทำงานของ Apache Web Server สามารถเปิดโปรกรม Web Browser และพิมพ์ url ดังนี้
+```
+http://your_server_ip
+```
+* หากโปรแกรมทำงานจะปรากฎหน้าจอดังต่อไปนี้
+![web browser](http://assets.digitalocean.com/articles/how-to-install-lamp-ubuntu-18/small_apache_default_1804.png)
 
 
 ## รายละเอียดสำหรับการ Configuration สามารถอ่านเพิ่มเติมได้จาก
