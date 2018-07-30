@@ -1,0 +1,72 @@
+## Rsync
+Rsync (Remote sync) เป็นคำสั่งที่ใช้สำหรับการคัดลอก (Copy) ไฟล์ (File) และโฟลเดอร์ (Folder) โดยสามารถทำได้ทั้ง copy จากโฟลเดอร์หนึ่งไปยังอีกโฟลเดอร์หนึ่ง หรือ copy ข้ามเครื่องคอมพิวเตอร์ หรือคอมพิวเตอร์เซิร์ฟเวอร์ก็ได้ ขอให้รู้ ip address, username และ password
+
+## คำสั่ง rsync
+```
+$ rsync [options] [source] [destination]
+```
+* **[source]** คือ ที่อยู่ของไฟล์ต้นทางที่จะทำการ copy
+* **[destination]** คือ ที่อยู่ของโฟลเดอร์ปลายทางที่จะ copy ไฟล์ไปไว้
+
+* ดังนั้น หาก Linux ไม่ได้ติดตั้ง `rsync` มาด้วยสามารถติดตั้งได้ด้วยคำสั่ง
+```
+$ sudo apt-get install rsync
+```
+* การเรียกดู options ต่าง ๆ ของ `rsync` สามารถทำได้โดยพิมพ์
+```
+$ rsync
+```
+ตัวอย่างของผลลัพธ์ที่ได้ แสดงดังต่อไปนี้
+```
+rsync  version 3.1.1  protocol version 31
+Copyright (C) 1996-2014 by Andrew Tridgell, Wayne Davison, and others.
+Web site: http://rsync.samba.org/
+Capabilities:
+    64-bit files, 64-bit inums, 64-bit timestamps, 64-bit long ints,
+    socketpairs, hardlinks, symlinks, IPv6, batchfiles, inplace,
+    append, ACLs, xattrs, iconv, symtimes, prealloc
+
+rsync comes with ABSOLUTELY NO WARRANTY.  This is free software, and you
+are welcome to redistribute it under certain conditions.  See the GNU
+General Public Licence for details.
+
+rsync is a file transfer program capable of efficient remote update
+via a fast differencing algorithm.
+
+Usage: rsync [OPTION]... SRC [SRC]... DEST
+  or   rsync [OPTION]... SRC [SRC]... [USER@]HOST:DEST
+  or   rsync [OPTION]... SRC [SRC]... [USER@]HOST::DEST
+  or   rsync [OPTION]... SRC [SRC]... rsync://[USER@]HOST[:PORT]/DEST
+  or   rsync [OPTION]... [USER@]HOST:SRC [DEST]
+  or   rsync [OPTION]... [USER@]HOST::SRC [DEST]
+  or   rsync [OPTION]... rsync://[USER@]HOST[:PORT]/SRC [DEST]
+The ':' usages connect via remote shell, while '::' & 'rsync://' usages connect
+to an rsync daemon, and require SRC or DEST to start with a module name.
+
+Options
+ -v, --verbose               increase verbosity
+     --info=FLAGS            fine-grained informational verbosity
+     --debug=FLAGS           fine-grained debug verbosity
+     --msgs2stderr           special output handling for debugging
+ -q, --quiet                 suppress non-error messages
+     --no-motd               suppress daemon-mode MOTD (see manpage caveat)
+ -c, --checksum              skip based on checksum, not mod-time & size
+ -a, --archive               archive mode; equals -rlptgoD (no -H,-A,-X)
+     --no-OPTION             turn off an implied OPTION (e.g. --no-D)
+ -r, --recursive             recurse into directories
+ -R, --relative              use relative path names
+     --no-implied-dirs       don't send implied dirs with --relative
+ -b, --backup                make backups (see --suffix & --backup-dir)
+     --backup-dir=DIR        make backups into hierarchy based in DIR
+     --suffix=SUFFIX         set backup suffix (default ~ w/o --backup-dir)
+ -u, --update                skip files that are newer on the receiver
+     --inplace               update destination files in-place (SEE MAN PAGE)
+     --append                append data onto shorter files
+     --append-verify         like --append, but with old data in file checksum
+
+```
+
+## รายละเอียดเพิ่มเติม
+* https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/
+* https://www.thegeekstuff.com/2010/09/rsync-command-examples
+*
