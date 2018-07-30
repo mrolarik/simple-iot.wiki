@@ -139,6 +139,41 @@ $ tree
 ```
 * ข้อมูลไฟล์ `RPi-pir-01.jpg` จะถูก copy ไปไว้ที่ตำแหน่งโฟลเดอร์ `ws2`
 
+### ตัวอย่างที่สาม - การ copy ไฟล์และตั้งชื่อใหม่
+* พิมพ์คำสั่ง `tree` เพื่อดูโครงสร้างของไฟล์และโฟลเดอร์
+```
+$ tree
+.
+├── ws
+│   ├── RPi-pir-01.jpg
+│   └── RPi-pir-02.jpg
+├── ws1
+└── ws2
+    └── RPi-pir-01.jpg
+
+3 directories, 3 files
+```
+* ในกรณีนี้ต้องการที่จะ copy ไฟล์ชื่อ `ws/RPi-pir-02.jpg` ไปไว้ในโฟลเดอร์ `ws1` และเปลี่ยนชื่อไฟล์ใหม่เป็น `RPI.jpg`
+* สามารถทำได้โดยพิมพ์คำสั่ง
+```
+$ rsync ws/RPi-pir-02.jpg ws1/RPI.jpg
+```
+* พิมพ์คำสั่ง `tree` เพื่อดูผลลัพธ์
+```
+$ tree
+.
+├── ws
+│   ├── RPi-pir-01.jpg
+│   └── RPi-pir-02.jpg
+├── ws1
+│   └── RPI.jpg
+└── ws2
+    └── RPi-pir-01.jpg
+
+3 directories, 4 files
+```
+
+
 ## รายละเอียดเพิ่มเติม
 * https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/
 * https://www.thegeekstuff.com/2010/09/rsync-command-examples
