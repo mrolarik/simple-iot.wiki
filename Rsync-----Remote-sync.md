@@ -65,6 +65,22 @@ Options
      --append-verify         like --append, but with old data in file checksum
 
 ```
+## ตัวอย่างการทำงานของ `rsync`
+
+* จากตัวอย่างใช้คำสั่ง `tree` เพื่อดูข้อมูลที่จะทดสอบ
+```
+$ tree
+.
+├── ws
+│   ├── RPi-pir-01.jpg
+│   └── RPi-pir-02.jpg
+└── ws1
+
+2 directories, 2 files
+
+```
+
+
 
 ## รายละเอียดเพิ่มเติม
 * https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/
