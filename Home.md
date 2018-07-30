@@ -21,6 +21,7 @@
 ### File Transfer - การโอนย้ายไฟล์
 * [FileZilla Server](https://github.com/mrolarik/simple-iot/wiki/FileZilla-FTP-Server-in-Ubuntu-Linux)
 * [WinSCP Windows client](https://github.com/mrolarik/simple-iot/wiki/WinSCP-FTP-client-for-Windows)
+* [Rsync - Remote sync](https://github.com/mrolarik/simple-iot/wiki/Rsync---Remote-sync)
 
 ### Utility
 * [tmux - terminal-multiplexer](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)
