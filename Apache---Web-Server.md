@@ -46,8 +46,18 @@ May 19 18:30:09 ubuntu-512mb-nyc3-01 apache2[4359]: AH00558: apache2: Could not 
 May 19 18:30:10 ubuntu-512mb-nyc3-01 apache2[4359]:  *
 May 19 18:30:10 ubuntu-512mb-nyc3-01 systemd[1]: Started LSB: Apache2 web server.
 ```
-
-
+4. หากต้องการให้ Apache ทำการรีสตาร์ท ขณะที่กำลังทำงานอยู่ สามารถใช้คำสั่ง
+```
+$ sudo service apache2 restart
+```
+5. หากต้องการใช้ Apache หยุดการทำงาน ใช้คำสั่ง
+```
+$ sudo service apache2 stop
+```
+6. หากต้องการใช้ Apache เริ่มทำงาน สามารถใช้คำสั่ง
+```
+$ sudo service apache2 start
+```
 
 ## รายละเอียดสำหรับการ Configuration สามารถอ่านเพิ่มเติมได้จาก
 * https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu
