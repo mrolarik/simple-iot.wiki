@@ -231,11 +231,11 @@ $ sudo apt-get install openssh-server
 * คำสั่งที่ใช้ในการ `copy/sync` แสดงดังต่อไปนี้
 ```
 $ rsync ws/* ros@192.168.1.10:/home/ros/Desktop/w3/
-ros@192.168.1.55's password:
+ros@192.168.1.10's password:
 ```
 โดย 
 * `ros` คือชื่อของ user ที่อยู่ในเครื่อง Remote Server 
-* `192.168.1.55` คือ ip address ของเครื่อง Remote Server
+* `192.168.1.10` คือ ip address ของเครื่อง Remote Server
 * `/home/ros/Desktop/w3/` คือตำแหน่งใน Remote Server ที่จะทำการ copy/sync ข้อมูล
 
 ผลลัพธ์ที่ได้แสดงดังตัวอย่างต่อไปนี้
