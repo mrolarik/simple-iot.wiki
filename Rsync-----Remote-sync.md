@@ -216,7 +216,7 @@ $ tree
 * จากคำสั่ง `rsync ws/* ws3/` หมายถึงการ copy/sync ข้อมูลทั้งหมดที่อยู่ในโฟลเดอร์ ws (`ws/*`) ไปไว้ตำแหน่งใหม่คือ `ws3/` โดยห้ามลืมเครื่องหมาย backslash (\) เครื่องหมาย backslash หมายถึงโปรแกรมจะทำการสร้างโฟลเดอร์ชื่อ `ws3` 
 * ดังนั้น ผลลัพธ์ที่ได้คือจะเกิดโฟลเดอร์ใหม่ขึ้นชื่อ `ws3` โดยบรรจุไฟล์ที่ copy มาจากโฟลเดอร์ `ws` จำนวน 2 ไฟล์
 
-### ตัวอย่างที่ห้า - การ copy ไฟล์โดยใช้คำสั่ง `rsync` ไปยังเครื่อง Server (Remote Server) 
+### ตัวอย่างที่ห้า - การ sync/copy ไฟล์โดยใช้คำสั่ง `rsync` ไปยังเครื่อง Server (Remote Server) 
 การใช้คำสั่ง `rsync` เพื่อ copy/sync ข้อมูลไปยัง Remote Server ต้องแน่ใจก่อนว่าเครื่อง Server นั้นติดตั้งโปรแกรม `ssh` หากยังไม่ติดตั้งต้องติดตั้งให้เรียบร้อย
 ```
 $ sudo apt-get install openssh-server
@@ -237,12 +237,28 @@ ros@192.168.1.10's password:
 * `ros` คือชื่อของ user ที่อยู่ในเครื่อง Remote Server 
 * `192.168.1.10` คือ ip address ของเครื่อง Remote Server
 * `/home/ros/Desktop/w3/` คือตำแหน่งใน Remote Server ที่จะทำการ copy/sync ข้อมูล
+* จากนั้นระบบจะให้กรอก password ของเครื่อง Remote Server
 
 ผลลัพธ์ที่ได้แสดงดังตัวอย่างต่อไปนี้
 ![rsync-remote-server](https://github.com/mrolarik/simple-iot/blob/master/img/rsync-image/rsync-server-02.png)
 
+### ตัวอย่างที่หก - การ sync/copy ไฟล์จากเครื่อง Server (Remote Server) กลับมายังเครื่องคอมพิวเตอร์ (Local Computer)
+การใช้คำสั่ง `rsync` นอกจากจะ sync/copy ข้อมูลจาก Local Computer ไปยัง Remote Server ทั้งนี้ ยังสามารถ sync/copy ข้อมูลจาก Remote Server กลับมายัง Local Computer ได้อีกด้วย สามารถทำได้ดังนี้
+* ในฝั่งของ Remote Server สามารถแสดงข้อมูลแบบ `tree` ได้ดังนี้
+![Remote Server](https://github.com/mrolarik/simple-iot/blob/master/img/rsync-image/rsync-server-03.png)
+* และทางฝั่งของ Local Computer สามารถแสดงข้อมูล `tree` ได้ดังนี้
+![Local-computer1](https://github.com/mrolarik/simple-iot/blob/master/img/rsync-image/rsync-local-computer-03.png)
+* เมื่อทราบข้อมูลของทั้ง 2 ฝั่งเป็นที่เรียบร้อย ดังนั้น ในกรณีนี้จะทำการ sync/copy ข้อมูลจากฝั่ง Remote Server คือไฟล์ index.php ที่อยู่ใน `/home/ros/Desktop/ws/` กลับมายังฝั่ง Local Computer สามารถทำได้ดังนี้
+```
+$ rsync ros@192.168.1.10:/home/ros/Desktop/ws/index.php /home/mrolarik/Desktop/cocobot/ws4/
+ros@192.168.1.10's password: 
+```
+โดย
+* `ros@192.168.1.10` คือชื่อของผู้ใช้ `ros` ของทางฝั่ง Remote Server ที่มี ip address คือ `192.168.1.10`
+* `/home/ros/Desktop/ws/index.php` คือตำแหน่งของข้อมูลจากทางฝั่งของ Remote Server ที่ต้องการ sync/copy 
+* `/home/mrolarik/Desktop/cocobot/ws4/` คือตำแหน่งของ Local Computer ที่ต้องการจัดเก็บข้อมูล
+* จากนั้นระบบจะให้กรอก password ของเครื่อง Remote Server
 
 ## รายละเอียดเพิ่มเติม
 * https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/
 * https://www.thegeekstuff.com/2010/09/rsync-command-examples
-*
