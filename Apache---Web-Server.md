@@ -116,6 +116,7 @@ http://your_server_ip/php_info.php
 ```
 จากนั้นเว็บบราวเซอร์จะเปิดไฟล์และทำงาน ผลลัพธ์ที่ได้
 ![php info](https://assets.digitalocean.com/tutorial_images/HCQEu.png)
+* จากตัวอย่าง server_ip คือ `12.34.56.789` ดังนั้นจึงพิมพ์ `http://12.34.56.789/php_info.php` ลงไปในช่อง url
 
 ## รายละเอียดสำหรับการ Configuration สามารถอ่านเพิ่มเติมได้จาก
 * https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu
