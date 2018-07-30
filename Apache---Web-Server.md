@@ -93,6 +93,29 @@ http://your_server_ip
 * หากโปรแกรมทำงานจะปรากฎหน้าจอดังต่อไปนี้
 ![web browser](http://assets.digitalocean.com/articles/how-to-install-lamp-ubuntu-18/small_apache_default_1804.png)
 
+## ทดสอบการทำงานของภาษา PHP บน Web Server 
+สามารถทดสอบการทำงานได้โดย
+1. สร้างไฟล์นามสกุล php โดยพิมพ์คำสั่งดังต่อไปนี้บน Terminal
+```
+$ sudo nana /var/www/php_info.php
+```
+2. จากนั้นพิมพ์คำสั่งต่อไปนี้ลงไป
+```
+<?php
+phpinfo();
+?>
+```
+3. กดปุ่ม `ctrl+x` เพื่อบันทึกไฟล์และออกจากโปรแกรม `nana`
+4. เพื่อให้แน่ใจว่า Apache Web Server ทำงานอยู่ สามารถพิมพ์คำสั่งดังนี้
+```
+$ sudo service apache2 restart
+```
+5. จากนั้นเปิดเว็บบราวเซอร์และพิมพ์ url ดังนี้
+```
+http://your_server_ip/php_info.php
+```
+จากนั้นเว็บบราวเซอร์จะเปิดไฟล์และทำงาน ผลลัพธ์ที่ได้
+![php info](https://assets.digitalocean.com/tutorial_images/HCQEu.png)
 
 ## รายละเอียดสำหรับการ Configuration สามารถอ่านเพิ่มเติมได้จาก
 * https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu
