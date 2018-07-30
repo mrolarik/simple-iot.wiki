@@ -115,6 +115,24 @@ $ python rpi-client-01.py
 * โปรแกรมทางฝั่งของ Server ก็จะทำหน้าที่รับข้อมูลที่ส่งมาจาก Client ได้พร้อมกัน
 ![Server-Multi](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/socket-06-server-receive-data-from-multiple-client.png)
 
+## ติดตั้งโปรแกรม Web Server
+สำหรับ Linux นั้นโปรแกรมที่จำลองเว็บเซิร์ฟเวอร์มีหลายตัว เช่น SimpleHTTPServer, BaseHTTPServer, CherryPy และ Flask อ่านเพิ่มเติมได้ที่
+* https://wiki.python.org/moin/WebServers
+* https://opensource.com/business/16/8/top-5-open-source-web-servers 
+* https://ruslanspivak.com/lsbaws-part1/
+  
+  
+* ในกรณีนี้จะยกตัวอย่างการติดตั้ง Apache Web Server Apache ซึ่งเป็น free open source software ที่มีคนนิยมใช้กันมากในปัจจุบัน การติดตั้ง Apache Web Server มีขั้นตอนไม่ยุ่งยาก แสดงดังต่อไปนี้
+1. อัพเดทระบบ Linux - Update
+```
+$ sudo apt-get update
+``` 
+2. ติดตั้ง Apache - Install
+``
+$ sudo apt-get install apache2
+``
+
+
 ## สร้างเว็บไซต์เพื่อเรียกดูข้อมูลจาก log file
 
 * เพื่อความสะดวกสบาย สามารถเขียนโปรแกรมเพื่อเรียกดูข้อมูลผ่านเว็บบราวเซอร์ 
