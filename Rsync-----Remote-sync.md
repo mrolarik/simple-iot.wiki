@@ -176,6 +176,21 @@ $ tree
 
 3 directories, 4 files
 ```
+### ตัวอย่างที่สี่ - การ copy ไฟล์โดยใช้คำสั่ง `rsync` ไปยังเครื่อง Server (Remote Server) 
+การใช้คำสั่ง `rsync` เพื่อ copy/sync ข้อมูลไปยัง Remote Server ต้องแน่ใจก่อนว่าเครื่อง Server นั้นติดตั้งโปรแกรม `ssh` หากยังไม่ติดตั้งต้องติดตั้งให้เรียบร้อย
+```
+$ sudo apt-get install openssh-server
+```
+* อ่านรายละเอียดเพิ่มเติม [ssh](https://github.com/mrolarik/simple-iot/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%A1-Raspberry-Pi-%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99-ssh)
+
+* ภาพต่อไปนี้แสดง `tree` ของข้อมูลที่อยู่ในเครื่องคอมพิวเตอร์ (Local Computer)
+![local-computer](https://github.com/mrolarik/simple-iot/blob/master/img/rsync-image/rsync-local-computer-02.png)
+* ภาพดังต่อไปนี้แสดง `tree` ของข้อมูลที่อยู่ในเครื่องเซิร์ฟเวอร์ (Remote Server)
+* ในกรณีนี้ต้องการที่จะ copy ข้อมูลทั้งหมดที่อยู่ใน `ws/*` ในเครื่อง Local Computer ไปไว้ยังเครื่อง Remote Server โดยจะ copy ไปเก็บไว้ยังตำแหน่ง `/home/ros/Desktop`
+* คำสั่งที่ใช้ในการ `copy` คือ
+```
+$ 
+```
 
 
 ## รายละเอียดเพิ่มเติม
