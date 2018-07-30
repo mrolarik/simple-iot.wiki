@@ -58,6 +58,23 @@ $ sudo service apache2 stop
 ```
 $ sudo service apache2 start
 ```
+7. นอกจากคำสั่ง `service` ยังสามารถใช้คำสั่ง `systemctl` ดังนี้
+```
+$ sudo systemctl start apache2
+```
+8. ในกรณีที่มีการเปลี่ยนแปลงไฟล์ หรือแก้ไข Configuration ไฟล์ระบบของ Apache จะต้องทำการ reload ระบบใหม่ สามารถทำได้ดังนี้
+```
+$ sudo systemctl reload apache2
+```
+9. โดยพื้นฐานแล้ว Apache Web Server จะทำงานโดยอัตโนมัติ (start automatically) หลังจากเปิดเครื่อง Server ดังนั้นหากไม่ต้องการให้ Apache ทำงานโดยอัตโนมัติสามารถใช้คำสั่งนี้ 
+```
+$ sudo systemctl disable apache2
+```
+10. แต่หากต้องการใช้ Apache Web Server กลับมาทำงานโดยอัตโนมัติอีกครั้ง สามารถใช้คำสั่งต่อไปนี้ในการทำงาน
+```
+$ sudo systemctl enable apache2
+```
+
 
 ## รายละเอียดสำหรับการ Configuration สามารถอ่านเพิ่มเติมได้จาก
 * https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu
