@@ -5,6 +5,8 @@
 
 บทความนี้จะแนะนำการประยุกต์ใช้ LINE Notify กับ PIR Sensor ซึ่งอาจนำไปปรับปรุงให้เป็นระบบการแจ้งเตือนการบุกรุกได้ในอนาคต
 
+## โปรแกรมการประยุกต์ใช้ LINE Notify กับ PIR Sensor
+
 * ตัวอย่างโปรแกรมสามารถดาวน์โหลดได้จาก [rpi-pir-line-notify.py](https://github.com/mrolarik/simple-iot/blob/master/raspberry-pi-program/rpi-pir-line-notify.py)
 
 ```
@@ -40,7 +42,7 @@ for i in range(0,3):
         #print("LED OFF")
         time.sleep(0.5)
 
-print("Starting PIR motion sensor")
+print("Starting PIR motion sensor...")
 
 while(True):
         if(GPIO.input(pir_sensor_pin)):
@@ -62,6 +64,18 @@ while(True):
         time.sleep(1) #loop delay
 
 GPIO.cleanup()
+```
+## การเรียกใช้งาน
+จากตัวอย่างข้างต้นได้กำหนดชื่อไฟล์คือ `rpi-pir-line-notify.py` ดังนั้นสามารถ run โปรแกรมดังนี้
+```
+python rpi-pir-line-notify.py
+```
+ผลลัพธ์ที่ได้
+```
+Starting PIR motion sensor...
+Motion Detected: 2018-08-01 01:23
+Motion Detected: 2018-08-01 01:24
+
 ```
 
 ## อธิบายโปรแกรมเพิ่มเติม
