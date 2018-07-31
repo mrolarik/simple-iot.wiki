@@ -52,6 +52,8 @@ $ python line_notify.py
 ```
 ## การยกเลิกการใช้บริการ LINE Notify ทำได้ดังนี้
 * ให้เข้าไปที่เว็บไซต์ https://notify-bot.line.me และเลือกบริการ (Service) ที่ต้องการยกเลิก โดยคลิกที่ปุ่ม `Disconnect`
+* ระบบจะขึ้นข้อความยืนยันการยกเลิกการใช้บริการ (Disconnect Service) ให้คลิกเลือกที่ปุ่ม `Disconnect` อีกครั้ง
+![Web disconnect service](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-web-04.png)
 * จากนั้นระบบจะส่งข้อความไปยัง LINE เพื่อแจ้งว่าได้ยกเลิกการให้บริการ 
 ![Line disconnected](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-mobile-06.png)
 
