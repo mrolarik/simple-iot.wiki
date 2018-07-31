@@ -3,7 +3,9 @@
 * [ควบคุมการทำงาน PIR sensor](https://github.com/mrolarik/simple-iot/wiki/ควบคุมการทำงาน-PIR-sensor)
 * [การส่งข้อความ Line Notify ด้วยภาษา Python](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อความ-Line-Notify-ด้วยภาษา-Python)
 
-ในบทความนี้จะแนะนำการประยุกต์ใช้ LINE Notify กับ PIR Sensor ซึ่งอาจนำไปปรับปรุงให้เป็นระบบการแจ้งเตือนการบุกรุกได้ในอนาคต
+* ในบทความนี้จะแนะนำการประยุกต์ใช้ LINE Notify กับ PIR Sensor ซึ่งอาจนำไปปรับปรุงให้เป็นระบบการแจ้งเตือนการบุกรุกได้ในอนาคต
+* ตัวอย่างโปรแกรมสามารถดาวน์โหลดได้จาก [rpi-pir-line-notify.py](https://github.com/mrolarik/simple-iot/blob/master/raspberry-pi-program/rpi-pir-line-notify.py)
+
 ```
 #!/usr/local/bin/python
 # -*- coding: utf-8 -*-
@@ -15,7 +17,7 @@ import datetime
 
 # LINE notify
 url = 'https://notify-api.line.me/api/notify'
-token = '5ghpaFsZphpxlWU2CDfpaoX69OrGRxOFEIMhDXrCUMm'
+token = 'MQxJL1wXd7e71PDUOUvFK3eYyqq4VySHQRVMfaobwiw'
 headers = {'content-type':'application/x-www-form-urlencoded','Authorization':'Bearer '+token}
 
 GPIO.setwarnings(False)
@@ -51,14 +53,12 @@ while(True):
                 dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
                 msg = 'Motion Detected: ' + dt
 
-                #r = requests.post(url, headers=headers, data = {'message':msg})
-                #print r.text
+                r = requests.post(url, headers=headers, data = {'message':msg})
+                print r.text
 
                 print msg
                 time.sleep(3)
         time.sleep(1) #loop delay
 
-
 GPIO.cleanup()
-
 ```
