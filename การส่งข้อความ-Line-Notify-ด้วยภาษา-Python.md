@@ -57,5 +57,8 @@ $ python line_notify.py
 * จากนั้นระบบจะส่งข้อความไปยัง LINE เพื่อแจ้งว่าได้ยกเลิกการให้บริการ 
 ![Line disconnected](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-mobile-06.png)
 
+## การประยุกต์ใช้งาน
+* [การประยุกต์ใช้ LINE Notify กับ PIR Sensor](https://github.com/mrolarik/simple-iot/wiki/การประยุกต์ใช้-LINE-Notify-กับ-PIR-Sensor)
+
 ### รายละเอียดเพิ่มเติม
 บทความต้นฉบับ https://jackrobotics.me/line-notify-ด้วย-python-fbab52d1549
