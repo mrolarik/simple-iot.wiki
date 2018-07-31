@@ -53,8 +53,17 @@ service ssh start
 python /home/cocobot/Desktop/ws/rpi-pir-line-notify.py
 ```
 
-* คำสั่ง `service ssh start` สั่งให้เปิดการทำงาน `ssh` เนื่องจากบางครั้งเมื่อเปิดเครื่อง Raspberry Pi (RPi) ที่ติดตั้ง Ubuntu Mate โปรแกรม `ssh` จะไม่ทำงานอัตโนมัติทำให้ไม่สามารถ Login เข้าไปยังเครื่อง RPi ได้ ดังนั้น จึงต้องเปิดเซอร์วิส (Service) ssh 
+* คำสั่ง `service ssh start` สั่งให้เปิดการทำงาน `ssh` เนื่องจากบางครั้งเมื่อเปิดเครื่อง Raspberry Pi (RPi) ที่ติดตั้ง Ubuntu Mate โปรแกรม `ssh` จะไม่ทำงานอัตโนมัติทำให้ไม่สามารถ Login เข้าไปยังเครื่อง RPi ได้ ดังนั้น จึงต้องเปิดเซอร์วิส (Service) ssh เสียก่อน
 * คำสั่ง `python /home/cocobot/Desktop/ws/rpi-pir-line-notify.py` คือการสั่งให้โปรแกรม `rpi-pir-line-notify.py` ทำงาน
+
+## ทดสอบการทำงาน
+* ให้ Restart ระบบ Ubuntu Mate ของเครื่อง RPi
+* จากนั้นรอจนระบบ Ubuntu Mate กลับมาทำงานอีกครั้ง ให้สังเกตที่เครื่อง RPi อุปกรณ์ PIR Sentor ที่ต่อเข้ากับ RPi จะทำงานโดยอัตโนมัติจากคำสั่ง `python /home/cocobot/Desktop/ws/rpi-pir-line-notify.py`
+* ขั้นตอนต่อไปให้ทดสอบการ `ssh` เข้าสู่ RPi โดยเปิด Terminal จากเครื่องคอมพิวเตอร์อื่น ๆ และ `ssh` เข้าไปยังเครื่อง RPi ซึ่งจะทำให้สามารถ ssh เข้าสู่ระบบได้ และจะไม่ขึ้นข้อผิดพลาด ดังตัวอย่างต่อไปนี้
+```
+ssh: connect to host x.x.x.x port 22: connection refused
+```
+(อ่านรายละเอียดการใช้ ssh เพิ่มเติม [การควบคุม Raspberry Pi ผ่าน ssh](https://github.com/mrolarik/simple-iot/wiki/การควบคุม-Raspberry-Pi-ผ่าน-ssh))
 
 
 ### รายละเอียดเพิ่มเติม
