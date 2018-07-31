@@ -18,8 +18,22 @@ $ sudo pip install requests
 4. จากนั้นระบบจะส่ง Notification ไปให้ยัง LINE เพื่อยืนยันว่าได้สร้าง token เสร็จเรียบร้อย
 ![Notification](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-mobile-04.png)
 
-## การเขียนโปรแกรมภาษา Python เพื่อส่งข้อความแจ้งเตือนไปยัง LINE (LINE Notify)
+## โปรแกรม Python เพื่อส่งข้อความแจ้งเตือนไปยัง LINE (LINE Notify)
+```
+#!/usr/local/bin/python
+# -*- coding: utf-8 -*-
 
+import requests
+
+url = 'https://notify-api.line.me/api/notify'
+token = 'MQxJL1wXd7e71PDUOUvFK3eYyqq4VySHQRVMfaobwiw'
+headers = {'content-type':'application/x-www-form-urlencoded','Authorization':'Bearer '+token}
+
+msg = 'ส่งข้อความ LINE Notify'
+r = requests.post(url, headers=headers, data = {'message':msg})
+
+print r.text
+```
 
 
 บทความต้นฉบับ https://jackrobotics.me/line-notify-ด้วย-python-fbab52d1549
