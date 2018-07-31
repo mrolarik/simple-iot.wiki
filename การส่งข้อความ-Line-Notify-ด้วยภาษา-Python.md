@@ -2,6 +2,7 @@
 ```
 $ sudo pip install requests
 ```  
+อ่านรายละเอียดเพิ่มเติม [การส่งข้อมูลระหว่าง client และ server ผ่าน socket](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลระหว่าง-client-และ-server-ผ่าน-socket)
 
 ## การขอ token จาก LINE ทำได้ดังนี้
 1. เข้าไปที่เว็บไซต์ https://notify-bot.line.me เพื่อเข้าไปขอ `token`
@@ -14,10 +15,11 @@ $ sudo pip install requests
 * จากนั้นกดที่ปุ่ม `Generate token`
 3. ระบบจะทำการสร้าง `token` ให้ทำการ copy มาเพื่อใช้งาน
 ![token](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-web-03.png)
-4. จากนั้นระบบจะส่ง Notification ไปให้ยัง LINE
+4. จากนั้นระบบจะส่ง Notification ไปให้ยัง LINE เพื่อยืนยันว่าได้สร้าง token เสร็จเรียบร้อย
 ![Notification](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-mobile-04.png)
 
-อ่านรายละเอียดเพิ่มเติม [การส่งข้อมูลระหว่าง client และ server ผ่าน socket](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลระหว่าง-client-และ-server-ผ่าน-socket)
+## การเขียนโปรแกรมภาษา Python เพื่อส่งข้อความแจ้งเตือนไปยัง LINE (LINE Notify)
+
 
 
 บทความต้นฉบับ https://jackrobotics.me/line-notify-ด้วย-python-fbab52d1549
