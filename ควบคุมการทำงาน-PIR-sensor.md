@@ -92,3 +92,6 @@ GPIO.cleanup()
 ## ตัวอย่างการเชื่อมต่อ
 ![PIR-01](https://github.com/mrolarik/simple-iot/blob/master/img/RPi-pir-01.jpg)
 ![PIR-02](https://github.com/mrolarik/simple-iot/blob/master/img/RPi-pir-02.jpg)
+
+## การประยุกต์ใช้งาน
+* [การประยุกต์ใช้ LINE Notify กับ PIR Sensor](https://github.com/mrolarik/simple-iot/wiki/การประยุกต์ใช้-LINE-Notify-กับ-PIR-Sensor)
