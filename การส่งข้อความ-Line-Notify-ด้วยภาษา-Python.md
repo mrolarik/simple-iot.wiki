@@ -20,6 +20,7 @@ $ sudo pip install requests
 
 ## โปรแกรม Python เพื่อส่งข้อความแจ้งเตือนไปยัง LINE (LINE Notify)
 ```
+#------------line_notify.py------------
 #!/usr/local/bin/python
 # -*- coding: utf-8 -*-
 
@@ -34,7 +35,24 @@ r = requests.post(url, headers=headers, data = {'message':msg})
 
 print r.text
 ```
+* จากนั้นทำการรันโปรแกรมด้วยคำสั่ง
+```
+$ python line_notify.py
+```
+* จากไม่เกิดข้อผิดพลาดใด ๆ จะมีข้อความปรากฎดังนี้
+```
+{"status":200,"message":"ok"}
+```
+* จากนั้นข้อความจะถูกส่งไปที่ LINE application
+![Line Notify](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-mobile-05.png)
 
+* หากเกิดป้อนหมายเลข token ผิดพลาดจะมีข้อความปรากฎดังนี้
+```
 {"status":401,"message":"Invalid access token"}
+```
+## การยกเลิกการใช้บริการ LINE Notify ทำได้ดังนี้
+* ให้เข้าไปที่เว็บไซต์ https://notify-bot.line.me และเลือกบริการ (Service) ที่ต้องการยกเลิก โดยคลิกที่ปุ่ม `Disconnect`
+* จากนั้นระบบจะส่งข้อความไปยัง LINE เพื่อแจ้งว่าได้ยกเลิกการให้บริการ 
+![Line disconnected](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-mobile-06.png)
 
 บทความต้นฉบับ https://jackrobotics.me/line-notify-ด้วย-python-fbab52d1549
