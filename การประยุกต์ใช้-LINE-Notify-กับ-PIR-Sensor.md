@@ -68,7 +68,7 @@ GPIO.cleanup()
 ## การเรียกใช้งาน
 จากตัวอย่างข้างต้นได้กำหนดชื่อไฟล์คือ `rpi-pir-line-notify.py` ดังนั้นสามารถ run โปรแกรมดังนี้
 ```
-python rpi-pir-line-notify.py
+$ python rpi-pir-line-notify.py
 ```
 ผลลัพธ์ที่ได้
 ```
