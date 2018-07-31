@@ -2,7 +2,20 @@
 ```
 $ sudo pip install requests
 ```  
-จากนั้นให้เข้าไปที่เว็บไซต์ https://notify-bot.line.me เพื่อเข้าไปขอ `token`
+
+## การขอ token จาก LINE ทำได้ดังนี้
+1. เข้าไปที่เว็บไซต์ https://notify-bot.line.me เพื่อเข้าไปขอ `token`
+![Line Web](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-web-01.png)
+2. คลิกเลือกที่ปุ่ม `Generate token` เพื่อขอ `token` จาก LINE โดยโปรแกรมจะสร้าง token ขึ้นมาให้ใช้งาน
+![LINE token](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-web-02.png)
+โดยขั้นตอนนี้
+* กรอกข้อมูล `token name` โดยในตัวอย่างเลือก `cocobot` เพื่อใช้เป็นชื่อแสดงขณะที่ทำการแจ้งเตือน
+* เลือก LINE account เพื่อที่จะให้ส่ง Notification (chat to send notification) ซึ่งสามารถเลือกส่งมาให้ตัวเอง หรือส่งเข้ากลุ่ม LINE ก็ได้ (ในขณะทดสอบควรเลือกส่งให้ตัวเอง)
+* จากนั้นกดที่ปุ่ม `Generate token`
+3. ระบบจะทำการสร้าง `token` ให้ทำการ copy มาเพื่อใช้งาน
+![token](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-web-03.png)
+4. จากนั้นระบบจะส่ง Notification ไปให้ยัง LINE
+![Notification](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-mobile-04.png)
 
 อ่านรายละเอียดเพิ่มเติม [การส่งข้อมูลระหว่าง client และ server ผ่าน socket](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลระหว่าง-client-และ-server-ผ่าน-socket)
 
