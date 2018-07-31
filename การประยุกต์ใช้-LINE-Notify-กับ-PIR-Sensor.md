@@ -73,10 +73,13 @@ $ python rpi-pir-line-notify.py
 ผลลัพธ์ที่ได้
 ```
 Starting PIR motion sensor...
+{"status":200,"message":"ok"}
 Motion Detected: 2018-08-01 01:23
+{"status":200,"message":"ok"}
 Motion Detected: 2018-08-01 01:24
-
 ```
+ผลลัพธ์ที่ส่ง LINE Notify
+![Line Notify Mobile](https://github.com/mrolarik/simple-iot/blob/master/img/line-image/line-mobile-07.png)
 
 ## อธิบายโปรแกรมเพิ่มเติม
 
