@@ -19,7 +19,7 @@ autologin-user=cocobot
 * โดยที่ `cocobot` คือ user ของเครื่อง RPi ดังนั้น `autologin-user=cocobot` จึงหมายถึง อนุญาตให้ผู้ใช้ `cocobot` เข้าสู่ระบบ Linux โดยไม่ต้อง Login
 * #greeter-session=lightdm-gtk-greeter คือการ comment ไม่ให้ทำงานในส่วนของ `greeter-session` ดังนั้น ระบบจะไม่แสดง popup ให้ Login (ดังข้อ 4)
 
-จากนั้นจึงสามารถสั่งให้ระบบ Linux ทำงาน เช่น สั่งให้เซ็นเซอร์ทำงาน หรือรับค่าจากเซ็นเซอร์ อ่านรายละเอียดเพิ่มเติมที่ [Automatically run a program on Linux startup](https://github.com/mrolarik/simple-iot/wiki/Automatically-run-a-program-on-Linux-startup)
+จากนั้นจึงสามารถสั่งให้ระบบ Linux ทำงานอัตโนมัติหลังจากเปิดเครื่อง เช่น สั่งให้เซ็นเซอร์ทำงาน หรือรับค่าจากเซ็นเซอร์ อ่านรายละเอียดเพิ่มเติมที่ [Automatically run a program on Linux startup](https://github.com/mrolarik/simple-iot/wiki/Automatically-run-a-program-on-Linux-startup)
 
 
 ### รายละเอียดเพิ่มเติม
