@@ -35,5 +35,6 @@ r = requests.post(url, headers=headers, data = {'message':msg})
 print r.text
 ```
 
+{"status":401,"message":"Invalid access token"}
 
 บทความต้นฉบับ https://jackrobotics.me/line-notify-ด้วย-python-fbab52d1549
