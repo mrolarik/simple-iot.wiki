@@ -63,3 +63,49 @@ while(True):
 
 GPIO.cleanup()
 ```
+
+## อธิบายโปรแกรมเพิ่มเติม
+
+### กำหนดให้ระบบหยุดรอ ก่อนจะเริ่มทำงานใหม่อีกครั้ง
+```
+import time
+
+time.sleep(1)
+```
+จากตัวอย่างข้างต้น `time.sleep(1)` สั่งให้ระบบหยุดรอ 1 วินาที
+
+* การกำหนดข้อความ (msg) ที่จะใช้ส่ง โดยจะแสดงข้อความ และวันเวลา
+```
+import datetime
+
+dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+msg = 'Motion Detected: ' + dt
+print msg
+```
+* ผลลัพธ์ที่ได้คือ
+```
+Motion Detected: 2018-08-01 01:12
+```
+
+### การสั่งให้หลอด LED กระพริบ
+```
+for i in range(0,3):
+        GPIO.output(led_pin,True)
+        #print("LED ON")
+        time.sleep(1)
+
+        GPIO.output(led_pin,False)
+        #print("LED OFF")
+        time.sleep(0.5)
+```
+* จากตัวอย่างสั่งให้หลอด LED กระพริบ 3 ครั้ง จากคำสั่ง `for i in range(0,3):` 
+* สั่งให้เปิดหลอด LED 1 วินาที 
+```
+GPIO.output(led_pin,True)
+time.sleep(1)
+```
+* สั่งให้ปิดหลอด LED 0.5 วินาที
+```
+GPIO.output(led_pin,False)
+time.sleep(0.5)
+```
