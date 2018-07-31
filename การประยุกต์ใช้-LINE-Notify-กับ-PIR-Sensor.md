@@ -82,7 +82,7 @@ dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
 msg = 'Motion Detected: ' + dt
 print msg
 ```
-* ผลลัพธ์ที่ได้คือ
+ผลลัพธ์ที่ได้คือ
 ```
 Motion Detected: 2018-08-01 01:12
 ```
