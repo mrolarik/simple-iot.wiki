@@ -12,6 +12,8 @@
 * [ดาวน์โหลด Ubuntu ที่ใช้ติดตั้งลงใน SD Card](https://github.com/mrolarik/simple-iot/wiki/Ubuntu-builds-for-the-Raspberry-Pi)
 * [โปรแกรม applePi-Baker สำหรับใช้งานบน MacOs](https://github.com/mrolarik/simple-iot/wiki/applePi-Baker)
 * [ติดตั้ง Ubuntu Mate ใน Raspberry Pi](https://github.com/mrolarik/simple-iot/wiki/Installing-Ubuntu-Mate-on-Raspberry-Pi)  
+* [กำหนดให้รันโปรแกรมอัตโนมัติเมื่อเปิด Linux](https://github.com/mrolarik/simple-iot/wiki/Automatically-run-a-program-on-Linux-startup)
+* [กำหนดให้ไม่ต้องปรากฎหน้า Login เมื่อเปิด Linux](https://github.com/mrolarik/simple-iot/wiki/Enable-automatic-Login)
   
 ### Remote - ควบคุมระยะไกล
 * [การควบคุม Raspberry Pi ผ่าน ssh](https://github.com/mrolarik/simple-iot/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%A1-Raspberry-Pi-%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99-ssh)  
