@@ -3,7 +3,8 @@
 * [ควบคุมการทำงาน PIR sensor](https://github.com/mrolarik/simple-iot/wiki/ควบคุมการทำงาน-PIR-sensor)
 * [การส่งข้อความ Line Notify ด้วยภาษา Python](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อความ-Line-Notify-ด้วยภาษา-Python)
 
-* ในบทความนี้จะแนะนำการประยุกต์ใช้ LINE Notify กับ PIR Sensor ซึ่งอาจนำไปปรับปรุงให้เป็นระบบการแจ้งเตือนการบุกรุกได้ในอนาคต
+บทความนี้จะแนะนำการประยุกต์ใช้ LINE Notify กับ PIR Sensor ซึ่งอาจนำไปปรับปรุงให้เป็นระบบการแจ้งเตือนการบุกรุกได้ในอนาคต
+
 * ตัวอย่างโปรแกรมสามารถดาวน์โหลดได้จาก [rpi-pir-line-notify.py](https://github.com/mrolarik/simple-iot/blob/master/raspberry-pi-program/rpi-pir-line-notify.py)
 
 ```
