@@ -226,14 +226,31 @@ mqttc.connect("10.33.1.204", 1883)
 topic = "mqtt-CocoBot"
 
 while True:
-    dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+    dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     msg = "Hello World! " + dt
-    mqttc.publish(tipic, msg)
-    print("publisher")
+    mqttc.publish(topic, msg)
+    print("publisher", msg)
     time.sleep(2)
 ```
 
+### ผลลัพธ์ที่ได้จากการทดลอง
+* ผลลัพธ์ฝั่ง Client/Subscriber
+```
+Connected with result code 0
+(u'mqtt-CocoBot ', 'Hello World! 2018-08-01 21:11:25')
+(u'mqtt-CocoBot ', 'Hello World! 2018-08-01 21:11:27')
+(u'mqtt-CocoBot ', 'Hello World! 2018-08-01 21:11:29')
+(u'mqtt-CocoBot ', 'Hello World! 2018-08-01 21:11:31')
+```
 
+* ผลลัพธ์ฝั่ง Server/Publisher
+```
+('publisher', 'Hello World! 2018-08-01 21:11:25')
+('publisher', 'Hello World! 2018-08-01 21:11:27')
+('publisher', 'Hello World! 2018-08-01 21:11:29')
+('publisher', 'Hello World! 2018-08-01 21:11:31')
+
+```
 ## install mosquitto
 * http://playground.cmmakerclub.com/2016/11/iot/set-up-mqtt-broker-raspberry-pi-for-internet-of-things-iot/
 * http://www.it.kmitl.ac.th/~panwit/IoT002.pdf
