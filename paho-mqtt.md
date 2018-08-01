@@ -30,4 +30,5 @@ $ python
 * จากรูปภาพ Server จะทำการ publish ข้อมูลผ่าน MQTT Broker เพื่อให้ Client สามารถ Subscribe เพื่อใช้ข้อมูลหรือส่งข้อมูลผ่านไปยัง Server
 
 ## install mosquitto
+* http://playground.cmmakerclub.com/2016/11/iot/set-up-mqtt-broker-raspberry-pi-for-internet-of-things-iot/
 * https://medium.com/@erinus/mosquitto-paho-mqtt-python-29cadb6f8f5c
