@@ -36,7 +36,6 @@ $ sudo apt-get install mosquitto mosquitto-clients python-mosquitto
 ```
 ผลลัพธ์ที่ได้
 ```
-$ sudo apt-get install mosquitto-clients
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
