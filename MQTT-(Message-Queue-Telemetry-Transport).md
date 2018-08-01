@@ -5,15 +5,79 @@
 ที่มา [https://www.segger.com/products/connectivity/embosip/add-ons/mqtt-client/]
 * จากรูปภาพ Server จะทำการ publish ข้อมูลผ่าน MQTT Broker เพื่อให้ Client สามารถ Subscribe เพื่อใช้ข้อมูลหรือส่งข้อมูลผ่านไปยัง Server
 
-## การติดตั้งโปรแกรม mosquitto - MQTT broker
+## ติดตั้งโปรแกรม mosquitto - MQTT broker
 อ่านรายละเอียดเพิ่มเติมจากเว็บไซต์ https://mosquitto.org/
-* การติดตั้งทำได้โดย
+* การติดตั้งทำได้ ดังนี้
+
+1. เพิ่ม external APT repository ลงไปใน `/etc/apt/sources.list` หรือ `/etc/apt/sources.list.d `
 ```
-$ sudo apt-get install mosquitto mosquitto-clients
+$ sudo apt-add-repository ppa:mosquitto-dev/mosquitto-ppa
+[sudo] password for cocobot: 
+ 
+ More info: https://launchpad.net/~mosquitto-dev/+archive/ubuntu/mosquitto-ppa
+Press [ENTER] to continue or ctrl-c to cancel adding it
+
+gpg: keyring `/tmp/tmp1f584mvv/secring.gpg' created
+gpg: keyring `/tmp/tmp1f584mvv/pubring.gpg' created
+gpg: requesting key 262C4500 from hkp server keyserver.ubuntu.com
+gpg: /tmp/tmp1f584mvv/trustdb.gpg: trustdb created
+gpg: key 262C4500: public key "Launchpad mosquitto" imported
+gpg: Total number processed: 1
+gpg:               imported: 1  (RSA: 1)
+OK
+```
+2. `update` ระบบ Linux เพื่อให้สามารถติดตั้งโปรแกรม mosquitto ได้
+```
+$ sudo apt-get update
+```
+3. ติดตั้งโปรแกรม mosquitto
+```
+$ sudo apt-get install mosquitto mosquitto-clients python-mosquitto
+```
+ผลลัพธ์ที่ได้
+```
+$ sudo apt-get install mosquitto-clients
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following packages were automatically installed and are no longer required:
+  libvtk5.10 libvtk5.10-qt4 linux-headers-4.10.0-42
+  linux-headers-4.10.0-42-generic linux-headers-4.13.0-31
+  linux-headers-4.13.0-31-generic linux-headers-4.13.0-32
+  linux-image-extra-4.13.0-31-generic linux-image-extra-4.13.0-32-generic
+  linux-image-extra-4.13.0-45-generic
+Use 'sudo apt autoremove' to remove them.
+The following additional packages will be installed:
+  libc-ares2 libmosquitto1
+The following NEW packages will be installed:
+  libc-ares2 libmosquitto1 mosquitto-clients
+0 upgraded, 3 newly installed, 0 to remove and 74 not upgraded.
+Need to get 144 kB of archives.
+After this operation, 336 kB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+Get:1 http://th.archive.ubuntu.com/ubuntu xenial-updates/main amd64 libc-ares2 amd64 1.10.0-3ubuntu0.2 [34.1 kB]
+Get:2 http://ppa.launchpad.net/mosquitto-dev/mosquitto-ppa/ubuntu xenial/main amd64 libmosquitto1 amd64 1.4.15-0mosquitto1~xenial1 [54.6 kB]
+Get:3 http://ppa.launchpad.net/mosquitto-dev/mosquitto-ppa/ubuntu xenial/main amd64 mosquitto-clients amd64 1.4.15-0mosquitto1~xenial1 [55.6 kB]
+Fetched 144 kB in 2s (65.0 kB/s)             
+Selecting previously unselected package libc-ares2:amd64.
+(Reading database ... 810003 files and directories currently installed.)
+Preparing to unpack .../libc-ares2_1.10.0-3ubuntu0.2_amd64.deb ...
+Unpacking libc-ares2:amd64 (1.10.0-3ubuntu0.2) ...
+Selecting previously unselected package libmosquitto1:amd64.
+Preparing to unpack .../libmosquitto1_1.4.15-0mosquitto1~xenial1_amd64.deb ...
+Unpacking libmosquitto1:amd64 (1.4.15-0mosquitto1~xenial1) ...
+Selecting previously unselected package mosquitto-clients.
+Preparing to unpack .../mosquitto-clients_1.4.15-0mosquitto1~xenial1_amd64.deb ...
+Unpacking mosquitto-clients (1.4.15-0mosquitto1~xenial1) ...
+Processing triggers for libc-bin (2.23-0ubuntu10) ...
+Processing triggers for man-db (2.7.5-1) ...
+Setting up libc-ares2:amd64 (1.10.0-3ubuntu0.2) ...
+Setting up libmosquitto1:amd64 (1.4.15-0mosquitto1~xenial1) ...
+Setting up mosquitto-clients (1.4.15-0mosquitto1~xenial1) ...
+Processing triggers for libc-bin (2.23-0ubuntu10) ...
 ```
 
-## การติดตั้งโปรแกรม paho-mqtt
-
+## ติดตั้งโปรแกรม paho-mqtt
 การติดตั้ง Paho MQTT สามารถติดตั้งผ่าน `pip` โดยพิมพ์คำสั่งดังต่อไปนี้
 ```
 $ sudo pip install paho-mqtt
@@ -28,7 +92,7 @@ Installing collected packages: paho-mqtt
 Successfully installed paho-mqtt-1.3.1
 ```
 
-เมื่อติดตั้งเสร็จเรียบร้อยสามารถทดสอบการทำงาน ดังต่อไปนี้
+เมื่อติดตั้งเสร็จเรียบร้อยสามารถทดสอบการทำงาน paho.mqtt ดังต่อไปนี้
 ```
 $ python
 >>> import paho.mqtt
@@ -36,6 +100,9 @@ $ python
 ```
 * หากการติดตั้งสมบูรณ์ จะไม่ปรากฎข้อความใด ๆ หลังจากที่อิมพอร์ท `paho.mqtt`
 * การติดตั้ง `paho mqtt` สามารถอ่านรายละเอียดได้จากเว็บ https://pypi.org/project/paho-mqtt/
+
+
+
 
 ## install mosquitto
 * http://playground.cmmakerclub.com/2016/11/iot/set-up-mqtt-broker-raspberry-pi-for-internet-of-things-iot/
