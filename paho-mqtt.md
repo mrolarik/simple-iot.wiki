@@ -31,4 +31,5 @@ $ python
 
 ## install mosquitto
 * http://playground.cmmakerclub.com/2016/11/iot/set-up-mqtt-broker-raspberry-pi-for-internet-of-things-iot/
+* http://www.it.kmitl.ac.th/~panwit/IoT002.pdf
 * https://medium.com/@erinus/mosquitto-paho-mqtt-python-29cadb6f8f5c
