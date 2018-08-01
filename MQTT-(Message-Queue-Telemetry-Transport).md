@@ -92,6 +92,7 @@ Installing collected packages: paho-mqtt
 Successfully installed paho-mqtt-1.3.1
 ```
 
+### ทดสอบการทำงานไลบรารี่ paho.mqtt
 เมื่อติดตั้งเสร็จเรียบร้อยสามารถทดสอบการทำงาน paho.mqtt ดังต่อไปนี้
 ```
 $ python
@@ -101,6 +102,13 @@ $ python
 * หากการติดตั้งสมบูรณ์ จะไม่ปรากฎข้อความใด ๆ หลังจากที่อิมพอร์ท `paho.mqtt`
 * การติดตั้ง `paho mqtt` สามารถอ่านรายละเอียดได้จากเว็บ https://pypi.org/project/paho-mqtt/
 
+### ทดสอบการทำงานของโปรแกรม mosquitto - MQTT Broker
+เพื่อให้ง่ายต่อการทดสอบ ให้ติดตั้ง mosquitto ด้วยคำสั่ง `sudo apt-get install mosquitto mosquitto-clients python-mosquitto` ทั้งเครื่อง Server และเครื่อง Client
+
+สำหรับการทดสอบ จะทดสอบโดยจำลองเครื่องคอมพิวเตอร์ให้เป็นเครื่อง Server และจำลองเครื่อง Raspberry Pi (RPi) ให้เป็น Client ทั้งนี้เนื่องจากต้องการใช้ RPi ทำการส่งข้อมูลจากเซ็นเซอร์ไปเก็บไว้ที่เครื่อง Server ดังนั้น
+* **Server** จึงจำลองให้เป็น Subscriber
+* **RPi** จึงถูกจำลองให้เป็น Publisher
+1. 
 
 
 
