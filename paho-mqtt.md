@@ -1,4 +1,4 @@
-**Paho MQTT Python** เป็น library สำหรับภาษา Python ที่ทำงานบนโปรโตคอล (Protocol) MQTT ซึ่งเป็นโปรโตคอลที่ทำงานแบบ machine-to-machine (M2M) เพื่อใช้สำหรับ Internet of Things (IoT) โดยเฉพาะ ซึ่งออกแบบมาเพื่อให้รับส่งข้อความ/ข้อมูล (Messaging Transport) ระหว่าง MQTT Broker (หรือเรียกว่า Server) และ Client เพื่อให้สามารถ Publish และ Subscribe ข้อความ/ข้อมูล ระหว่างกัน
+**Paho MQTT Python** เป็น library สำหรับภาษา Python ที่ทำงานบนโปรโตคอล (Protocol) MQTT ซึ่งเป็นโปรโตคอลที่ทำงานแบบ machine-to-machine (M2M) เพื่อใช้สำหรับ Internet of Things (IoT) โดยเฉพาะ ซึ่งออกแบบมาเพื่อให้รับส่งข้อความ/ข้อมูล (Messaging Transport) ระหว่าง Server และ Client โดยผ่านตัวกลางซึ่งเรียกว่า MQTT Broker เพื่อให้สามารถ Publish และ Subscribe ข้อความ/ข้อมูล ระหว่างกัน
 
 ## การติดตั้งโปรแกรม
 การติดตั้ง Paho MQTT สามารถติดตั้งผ่าน `pip` โดยพิมพ์คำสั่งดังต่อไปนี้
@@ -21,4 +21,6 @@ $ python
 >>> import paho.mqtt
 >>>
 ```
-หากการติดตั้งสมบูรณ์ จะไม่ปรากฎข้อความใด ๆ หลังจากที่อิมพอร์ท `paho.mqtt`
+* หากการติดตั้งสมบูรณ์ จะไม่ปรากฎข้อความใด ๆ หลังจากที่อิมพอร์ท `paho.mqtt`
+* การติดตั้ง `paho mqtt` สามารถอ่านรายละเอียดได้จากเว็บ https://pypi.org/project/paho-mqtt/
+
