@@ -195,6 +195,41 @@ $ mosquitto_sub -t "test/chat" -h 10.33.1.204
 $ mosquitto_pub -t "test/chat" -m "sending iot data" -h 10.33.1.204 
 ```
 
+## Code ภาษา Python
+### ฝั่ง Subscriber
+```
+import paho.mqtt.client as mqtt
+
+def on_connect(client, userdata, flags, rc):
+    print("Connected with result code " + str(rc))
+    client.subscribe("mqtt-cocobot")
+
+def on_message(client, userdata, msg):
+    print(msg.topic + " ", str(msg.payload))
+
+client = mqtt.Client()
+client.on_connect = on_connect
+client.on_message = on_message
+
+client.connect("10.33.1.204", 1883)
+client.loop_forever()
+```
+
+### ฝั่ง Subscriber
+```
+import paho.mqtt.client as mqtt
+import time
+
+mqttc = mqtt.Client()
+mqttc.connect("10.33.1.204", 1883)
+
+while True:
+    mqttc.publish("mqtt-cocobot", "Hello World!")
+    print("publisher")
+    time.sleep(2)
+```
+
+
 ## install mosquitto
 * http://playground.cmmakerclub.com/2016/11/iot/set-up-mqtt-broker-raspberry-pi-for-internet-of-things-iot/
 * http://www.it.kmitl.ac.th/~panwit/IoT002.pdf
