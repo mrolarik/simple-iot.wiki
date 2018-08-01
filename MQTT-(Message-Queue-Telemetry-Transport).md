@@ -179,7 +179,21 @@ Client mosqusub|29784-ubuntu-Ma received PINGRESP
 Client mosqusub|29784-ubuntu-Ma received PUBLISH (d0, q0, r0, m0, 'test/chat', ... (16 bytes))
 sending iot data
 ```
-
+* หากไม่ต้องการให้แสดงข้อความ เช่น 
+```
+Client mosqusub|29784-ubuntu-Ma sending PINGREQ
+Client mosqusub|29784-ubuntu-Ma received PINGRESP
+Client mosqusub|29784-ubuntu-Ma received PUBLISH (d0, q0, r0, m0, 'test/chat', ... (16 bytes))
+```
+สามารถใช้คำสั่งดังนี้
+* subscriber
+```
+$ mosquitto_sub -t "test/chat" -h 10.33.1.204 
+```
+* publisher
+```
+$ mosquitto_pub -t "test/chat" -m "sending iot data" -h 10.33.1.204 
+```
 
 ## install mosquitto
 * http://playground.cmmakerclub.com/2016/11/iot/set-up-mqtt-broker-raspberry-pi-for-internet-of-things-iot/
