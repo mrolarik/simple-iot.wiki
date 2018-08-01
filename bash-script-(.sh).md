@@ -19,3 +19,12 @@ sudo apt-get install mosquitto mosquitto-clients python-mosquitto
 sudo pip install paho-mqtt
 
 ```
+จากนั้นเปลี่ยน mode ของไฟล์ด้วยคำสั่ง `chmod` ตัวอย่างเช่น
+```
+$ chmod +x mqtt-install.sh
+```
+สุดท้ายสามารถสั่งให้ bash script ทำงาน ได้ดังนี้
+```
+$ ./mqtt-install.sh
+```
+โปรแกรมจะติดตั้งโปรแกรมให้ตั้งแต่ต้นจนจบ
