@@ -24,3 +24,6 @@ $ python
 * หากการติดตั้งสมบูรณ์ จะไม่ปรากฎข้อความใด ๆ หลังจากที่อิมพอร์ท `paho.mqtt`
 * การติดตั้ง `paho mqtt` สามารถอ่านรายละเอียดได้จากเว็บ https://pypi.org/project/paho-mqtt/
 
+## ลักษณะการทำงานของ MQTT
+![MQTT](https://www.segger.com/fileadmin/images/products/embOS_IP/MQTT/mqtt-fidge-2.svg)
+* จากรูปภาพ Server จะทำการ publish ข้อมูลผ่าน MQTT Broker เพื่อให้ Client สามารถ Subscribe เพื่อใช้ข้อมูล
