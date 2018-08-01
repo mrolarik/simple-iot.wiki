@@ -198,6 +198,7 @@ $ mosquitto_pub -t "test/chat" -m "sending iot data" -h 10.33.1.204
 
 ### ฝั่ง Subscriber
 ```
+#----------mqtt_sub.py----------
 import paho.mqtt.client as mqtt
 
 def on_connect(client, userdata, flags, rc):
@@ -217,6 +218,7 @@ client.loop_forever()
 
 ### ฝั่ง Publisher
 ```
+#----------mqtt_pub.py----------
 import paho.mqtt.client as mqtt
 import time
 import datetime
@@ -236,6 +238,7 @@ while True:
 ### ผลลัพธ์ที่ได้จากการทดลอง
 * ผลลัพธ์ฝั่ง Client/Subscriber
 ```
+$ python mqtt_sub.py
 Connected with result code 0
 (u'mqtt-CocoBot ', 'Hello World! 2018-08-01 21:11:25')
 (u'mqtt-CocoBot ', 'Hello World! 2018-08-01 21:11:27')
@@ -245,6 +248,7 @@ Connected with result code 0
 
 * ผลลัพธ์ฝั่ง Server/Publisher
 ```
+$ python mqtt_pub.py
 ('publisher', 'Hello World! 2018-08-01 21:11:25')
 ('publisher', 'Hello World! 2018-08-01 21:11:27')
 ('publisher', 'Hello World! 2018-08-01 21:11:29')
