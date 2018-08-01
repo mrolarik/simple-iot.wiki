@@ -109,22 +109,75 @@ $ python
 * **Server** จึงจำลองให้เป็น `Subscriber`
 * **RPi** จึงถูกจำลองให้เป็น `Publisher`
 
-### ฝั่ง Server / Subscriber
-1. เปิด Terminal และพิมพ์คำสั่ง
+### 1. ฝั่ง Server / Subscriber
+* เปิด Terminal และพิมพ์คำสั่ง
 ```
 $ mosquitto_sub -t "test/chat" -h 10.33.1.204 -d
 ```
 โดยที่
 * `mosquitto_sub` เป็นการทำงานในฝั่งของ subscriber
-* -t "test/chat" เป็น `topic` ของ message ที่จะใช้สื่อสารระหว่าง publisher และ subscriber
-* -h 10.33.1.204 เป็น `host` ที่จะส่งข้อมูล ในที่นี้คือ `10.33.1.204` ดังนั้น หากต้องการทราบหมายเลข ip address ของเครื่องที่จะจำลองเป็น server สามารถทำได้โดยพิมพ์คำสั่ง `ifconfig`
-* จากนั้นโปรแกรมจะเริ่มทำงาน โดยแสดงหน้าจอการทำงานดังนี้
+* -t "test/chat" เป็น `topic` ของ message ที่จะใช้สื่อสารระหว่าง publisher และ subscriber โดยการสื่อสารทั้งสองฝั่งจะต้องกำหนดให้ `topic` เป็นชื่อเดียวกัน
+* -h 10.33.1.204 เป็น `host` หรือ Server ที่จะใช้สำหรับรับข้อมูล ในที่นี้คือ `10.33.1.204` โดยหมายเลข `ip address` หรือ `host name` ที่กำหนดจะต้องตรงกันทั้ง Publisher และ Subscriber ดังนั้น หากต้องการทราบหมายเลข ip address ของเครื่องที่จะจำลองเป็น server สามารถทำได้โดยพิมพ์คำสั่ง `ifconfig`
+
+จากนั้นโปรแกรมจะเริ่มทำงานเพื่อรอรับข้อมูลจาก Publisher โดยแสดงหน้าจอการทำงานดังนี้
 ```
 Client mosqusub|29784-ubuntu-Ma sending CONNECT
 Client mosqusub|29784-ubuntu-Ma received CONNACK
 Client mosqusub|29784-ubuntu-Ma sending SUBSCRIBE (Mid: 1, Topic: test/chat, QoS: 0)
 Client mosqusub|29784-ubuntu-Ma received SUBACK
 subscribed (mid: 1): 0
+```
+* โปรแกรมจะรอรับค่าที่จะถูกส่งมาจาก `Publisher`
+
+### 2. ฝั่ง Raspberry Pi / Publisher
+* เปิด Terminal และพิมพ์คำสั่ง 
+```
+$ mosquitto_pub -t "test/chat" -m "sending iot data" -h 10.33.1.204 -d
+```
+โดยที่
+* `mosquitto_pub` เป็นการทำงานในฝั่งของ publisher
+* -t "test/chat" เป็น `topic` ของ message ที่จะใช้สื่อสารระหว่าง publisher และ subscriber โดยการสื่อสารทั้งสองฝั่งจะต้องกำหนดให้ `topic` เป็นชื่อเดียวกัน
+* -m "sending iot data" คือข้อความ (Message) "sending iot data" ที่จะส่งไปยัง Subscriber 
+* -h 10.33.1.204 เป็น `host` หรือ Server ที่จะใช้สำหรับรับข้อมูล ในที่นี้คือ `10.33.1.204` โดยหมายเลข `ip address` หรือ `host name` ที่กำหนดจะต้องตรงกันทั้ง Publisher และ Subscriber
+
+จากนั้นโปรแกรมจะเริ่มทำงานเพื่อส่งข้อมูลไปยัง Subscriber โดยแสดงหน้าจอการทำงานดังนี้
+```
+$ mosquitto_pub -t "test/chat" -m "sending iot data" -h 10.33.1.204 -d
+Client mosqpub|3106-mrolarik-o sending CONNECT
+Client mosqpub|3106-mrolarik-o received CONNACK
+Client mosqpub|3106-mrolarik-o sending PUBLISH (d0, q0, r0, m1, 'test/chat', ... (16 bytes))
+Client mosqpub|3106-mrolarik-o sending DISCONNECT
+```
+จากตัวอย่าง ระบบจะทำการส่งข้อมูล "sending iot data" ไปยังเครื่อง Server เพียง 1 ครั้ง
+
+### 3. ฝั่ง Server / Subscriber
+จากข้อ 2. เมื่อฝั่ง Client ทำการส่งข้อมูลออกไปยัง Server ดังนั้น Server ก็จะสามารถรรับและแสดงผลข้อมูล ซึ่งแสดงผลดังนี้
+```
+Client mosqusub|29784-ubuntu-Ma sending CONNECT
+Client mosqusub|29784-ubuntu-Ma received CONNACK
+Client mosqusub|29784-ubuntu-Ma sending SUBSCRIBE (Mid: 1, Topic: test/chat, QoS: 0)
+Client mosqusub|29784-ubuntu-Ma received SUBACK
+subscribed (mid: 1): 0
+Client mosqusub|29784-ubuntu-Ma received PUBLISH (d0, q0, r0, m0, 'test/chat', ... (16 bytes))
+sending iot data
+```
+ดังนั้น ทางฝั่ง Client สามารถส่งข้อมูลมายังฝั่ง Server ได้เรื่อย ๆ การรับข้อมูลแสดงดังตัวอย่างต่อไปนี้
+```
+Client mosqusub|29784-ubuntu-Ma sending CONNECT
+Client mosqusub|29784-ubuntu-Ma received CONNACK
+Client mosqusub|29784-ubuntu-Ma sending SUBSCRIBE (Mid: 1, Topic: test/chat, QoS: 0)
+Client mosqusub|29784-ubuntu-Ma received SUBACK
+subscribed (mid: 1): 0
+Client mosqusub|29784-ubuntu-Ma received PUBLISH (d0, q0, r0, m0, 'test/chat', ... (16 bytes))
+sending iot data
+Client mosqusub|29784-ubuntu-Ma sending PINGREQ
+Client mosqusub|29784-ubuntu-Ma received PINGRESP
+Client mosqusub|29784-ubuntu-Ma received PUBLISH (d0, q0, r0, m0, 'test/chat', ... (16 bytes))
+sending iot data
+Client mosqusub|29784-ubuntu-Ma sending PINGREQ
+Client mosqusub|29784-ubuntu-Ma received PINGRESP
+Client mosqusub|29784-ubuntu-Ma received PUBLISH (d0, q0, r0, m0, 'test/chat', ... (16 bytes))
+sending iot data
 ```
 
 
