@@ -31,6 +31,7 @@
 * [top - show current process running](https://github.com/mrolarik/simple-iot/wiki/Top---Show-Current-Running-Process)
 * [Apache - Webserver](https://github.com/mrolarik/simple-iot/wiki/Apache---Web-Server)
 * [สั่งให้โปรแกรมทำงานขณะที่เปิดเครื่อง Linux](https://github.com/mrolarik/simple-iot/wiki/Run-a-Program-at-Linux-Startup)
+* [สร้าง bash script](https://github.com/mrolarik/simple-iot/wiki/bash-script-(.sh))
 
 ### Program
 * [Library ที่ใช้ควบคุมพอร์ต GPIO](https://github.com/mrolarik/simple-iot/wiki/Library-ที่ใช้ควบคุมพอร์ต-GPIO)
