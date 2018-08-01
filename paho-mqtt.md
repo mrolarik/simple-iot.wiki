@@ -25,5 +25,6 @@ $ python
 * การติดตั้ง `paho mqtt` สามารถอ่านรายละเอียดได้จากเว็บ https://pypi.org/project/paho-mqtt/
 
 ## ลักษณะการทำงานของ MQTT
-![MQTT](https://www.segger.com/fileadmin/images/products/embOS_IP/MQTT/mqtt-fidge-2.svg)
+![MQTT](https://github.com/mrolarik/simple-iot/blob/master/img/mqtt-diagram.png)
+ที่มา [https://www.segger.com/products/connectivity/embosip/add-ons/mqtt-client/]
 * จากรูปภาพ Server จะทำการ publish ข้อมูลผ่าน MQTT Broker เพื่อให้ Client สามารถ Subscribe เพื่อใช้ข้อมูล
