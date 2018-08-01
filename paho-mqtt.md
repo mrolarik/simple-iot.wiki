@@ -27,4 +27,4 @@ $ python
 ## ลักษณะการทำงานของ MQTT
 ![MQTT](https://github.com/mrolarik/simple-iot/blob/master/img/mqtt-diagram.png)
 ที่มา [https://www.segger.com/products/connectivity/embosip/add-ons/mqtt-client/]
-* จากรูปภาพ Server จะทำการ publish ข้อมูลผ่าน MQTT Broker เพื่อให้ Client สามารถ Subscribe เพื่อใช้ข้อมูล
+* จากรูปภาพ Server จะทำการ publish ข้อมูลผ่าน MQTT Broker เพื่อให้ Client สามารถ Subscribe เพื่อใช้ข้อมูลหรือส่งข้อมูลผ่านไปยัง Server
