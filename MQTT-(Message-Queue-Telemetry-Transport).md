@@ -196,13 +196,14 @@ $ mosquitto_pub -t "test/chat" -m "sending iot data" -h 10.33.1.204
 ```
 
 ## Code ภาษา Python
+
 ### ฝั่ง Subscriber
 ```
 import paho.mqtt.client as mqtt
 
 def on_connect(client, userdata, flags, rc):
     print("Connected with result code " + str(rc))
-    client.subscribe("mqtt-cocobot")
+    client.subscribe("mqtt-CocoBot")
 
 def on_message(client, userdata, msg):
     print(msg.topic + " ", str(msg.payload))
@@ -215,16 +216,20 @@ client.connect("10.33.1.204", 1883)
 client.loop_forever()
 ```
 
-### ฝั่ง Subscriber
+### ฝั่ง Publisher
 ```
 import paho.mqtt.client as mqtt
 import time
+import data
 
 mqttc = mqtt.Client()
 mqttc.connect("10.33.1.204", 1883)
+topic = "mqtt-CocoBot"
 
 while True:
-    mqttc.publish("mqtt-cocobot", "Hello World!")
+    dt = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+    msg = "Hello World! " + dt
+    mqttc.publish(tipic, msg)
     print("publisher")
     time.sleep(2)
 ```
