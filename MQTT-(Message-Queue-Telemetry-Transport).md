@@ -92,7 +92,7 @@ Installing collected packages: paho-mqtt
 Successfully installed paho-mqtt-1.3.1
 ```
 
-### ทดสอบการทำงานไลบรารี่ paho.mqtt
+## ทดสอบการทำงานไลบรารี่ paho.mqtt
 เมื่อติดตั้งเสร็จเรียบร้อยสามารถทดสอบการทำงาน paho.mqtt ดังต่อไปนี้
 ```
 $ python
@@ -102,14 +102,30 @@ $ python
 * หากการติดตั้งสมบูรณ์ จะไม่ปรากฎข้อความใด ๆ หลังจากที่อิมพอร์ท `paho.mqtt`
 * การติดตั้ง `paho mqtt` สามารถอ่านรายละเอียดได้จากเว็บ https://pypi.org/project/paho-mqtt/
 
-### ทดสอบการทำงานของโปรแกรม mosquitto - MQTT Broker
+## ทดสอบการทำงานของโปรแกรม mosquitto - MQTT Broker
 เพื่อให้ง่ายต่อการทดสอบ ให้ติดตั้ง mosquitto ด้วยคำสั่ง `sudo apt-get install mosquitto mosquitto-clients python-mosquitto` ทั้งเครื่อง Server และเครื่อง Client
 
 สำหรับการทดสอบ จะทดสอบโดยจำลองเครื่องคอมพิวเตอร์ให้เป็นเครื่อง Server และจำลองเครื่อง Raspberry Pi (RPi) ให้เป็น Client ทั้งนี้เนื่องจากต้องการใช้ RPi ทำการส่งข้อมูลจากเซ็นเซอร์ไปเก็บไว้ที่เครื่อง Server ดังนั้น
-* **Server** จึงจำลองให้เป็น Subscriber
-* **RPi** จึงถูกจำลองให้เป็น Publisher
-1. 
+* **Server** จึงจำลองให้เป็น `Subscriber`
+* **RPi** จึงถูกจำลองให้เป็น `Publisher`
 
+### ฝั่ง Server / Subscriber
+1. เปิด Terminal และพิมพ์คำสั่ง
+```
+$ mosquitto_sub -t "test/chat" -h 10.33.1.204 -d
+```
+โดยที่
+* `mosquitto_sub` เป็นการทำงานในฝั่งของ subscriber
+* -t "test/chat" เป็น `topic` ของ message ที่จะใช้สื่อสารระหว่าง publisher และ subscriber
+* -h 10.33.1.204 เป็น `host` ที่จะส่งข้อมูล ในที่นี้คือ `10.33.1.204` ดังนั้น หากต้องการทราบหมายเลข ip address ของเครื่องที่จะจำลองเป็น server สามารถทำได้โดยพิมพ์คำสั่ง `ifconfig`
+* จากนั้นโปรแกรมจะเริ่มทำงาน โดยแสดงหน้าจอการทำงานดังนี้
+```
+Client mosqusub|29784-ubuntu-Ma sending CONNECT
+Client mosqusub|29784-ubuntu-Ma received CONNACK
+Client mosqusub|29784-ubuntu-Ma sending SUBSCRIBE (Mid: 1, Topic: test/chat, QoS: 0)
+Client mosqusub|29784-ubuntu-Ma received SUBACK
+subscribed (mid: 1): 0
+```
 
 
 ## install mosquitto
