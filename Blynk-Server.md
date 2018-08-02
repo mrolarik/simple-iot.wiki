@@ -192,3 +192,9 @@ Stopping DBManager...
 Saving user profiles...
 Done.
 ```
+
+รายละเอียดเพิ่มเติม
+* https://jackrobotics.me/blynk-server-1-ติดตั้ง-private-server-fbbac3dc9f40
+* https://github.com/blynkkk/blynk-server
+* https://github.com/blynkkk/blynk-server/releases
+* http://docs.blynk.cc/
