@@ -1,13 +1,20 @@
-Blynk
-
+** Blynk** - เป็นแอปพลิเคชันบนโทรศัพท์มือถือ (Mobile Application) สำหรับระบบ Internet of Things (IoT) สามารถติดตั้งได้ทั้งระบบ Android และ ios จึงทำให้สามารถควบคุมการทำงานของบอร์ด ESP8266, Arduino, Raspberry Pi และ SparkFun ได้ผ่านระบบอินเทอร์เน็ต โดยแอปพลิเคชันผู้ใช้สามารถเลือก Widget ที่ต้องการใช้งานมาวางบนหน้าจอโดยที่ทำงานแบบกราฟิก (Graphic Interface) ทำให้สามารถสร้าง dashboard เพื่อควบคุมอุปกรณ์ IoT ได้ง่ายมากขึ้น 
+  
 ![Blynk-app](https://pbs.twimg.com/media/DjXTCtdU4AAHcn9.jpg)
 ที่มา https://twitter.com/blynk_app
+  
+หากติดตั้ง Blynk ลงบนมือถือและทำการสร้าง dashboard จะพบว่าในแต่ละ Widget จะมีค่าคะแนน (Point) ที่ไม่เท่ากัน ดังนั้น การใช้แต่ละ Widget ในการสร้าง dashboard ผู้ใช้จึงมีคะแนนจำกัดทำให้ไม่สามารถสร้าง dashboard ได้ตามความต้องการมากนัก เช่น แอปพลิเคชัน Blynk มีคะแนนให้ 1000 คะแนน Widget การสร้างปุ่มเปิดปิดไฟ อาจใช้คะแนน 200 คะแนน ทำให้เกิดข้อจำกัดในการสร้าง dashboard
 
-## ติดตั้ง
+![dashboard](http://docs.blynk.cc/images/button_pressed.png)
+  
+วิธีการแก้ไขเรื่องของคะแนนสามารถทำได้โดยติดตั้ง Blynk Server ซึ่งจะทำให้ผู้ใช้มีคะแนนที่ไม่จำกัด สามารถสร้าง dashboard ได้ตามต้องการ
+
+## การติดตั้ง Blynk Server
+* `Blynk Server` พัฒนาโดยใช้ภาษา `Java` ดังนั้นเครื่อง Server ที่จะใช้งานจะต้องติดตั้ง Java โดยทำการติดตั้งดังนี้
 ```
 $ sudo apt-get install oracle-java10-installer
 ```
-ผลลัพธ์
+ผลลัพธ์จากการติดตั้ง
 ```
 Reading package lists... Done
 Building dependency tree       
@@ -94,7 +101,10 @@ Processing triggers for fontconfig (2.11.94-0ubuntu1.1) ...
 Setting up oracle-java10-set-default (10.0.2-1~linuxuprising+2) ...
 Setting up gsfonts-x11 (0.24) ...
 ```
+* เมื่อติดตั้งเสร็จเรียบร้อยให้พิมพ์คำสั่ง
+```
 
+```
 ## download
 https://github.com/blynkkk/blynk-server/releases/download/v0.39.4/server-0.39.4-java8.jar
 
