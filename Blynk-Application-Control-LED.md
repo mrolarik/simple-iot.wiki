@@ -22,10 +22,13 @@
 ## สร้าง Blynk Project
 * จากนั้นจะต้องสร้าง Project ไว้ใช้งาน จากตัวอย่างได้สร้าง Project ชื่อ `cocobot`
 ![cocobot](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-create-project.jpg)
-* และที่ DEVICES ให้คลิกเลือกที่ Device ให้ถูกต้อง ตัวอย่างใช้บอร์ด `ESP8266`
+* และที่ DEVICES ให้คลิกเลือก Device ให้ถูกต้อง จากตัวอย่างใช้เลือกบอร์ด `ESP8266`
 ![ESP8266](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-device.jpg)
 * จากนั้นให้เลือก Widget ที่ชื่อ Button มาวางไว้ที่ workspace จำนวน 2 ปุ่ม เพื่อใช้สำหรับควบคุมหลอด LED สองดวง
 ![widget](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-widget.jpg)
 * ต่อมาให้คลิกเลือกที่ Widget Button และกำหนดขา GPIO ให้ถูกต้อง (จากตัวอย่างคือ GP16) โดยที่จะต้องกำหนดคือ Button แรก กำหนดเป็น GP16 และ Button ที่สอง กำหนดเป็น GP05
 ![Widget-pin](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-widget-pin.jpg) 
 
+## คัดลอก Token เพื่อใช้งาน
+ในการทำงานของฝั่งโปรแกรมจะต้องใช้ **Token** ให้ตรงกับใน Appliation Blynk ดังนั้น ตรงที่ AUTH TOKENS ให้คลิกที่ `Copy all` เพื่อคัดลอก (Copy) Token ไปใช้งานต่อไป
+![token](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-token.jpg)
