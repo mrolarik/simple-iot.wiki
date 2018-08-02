@@ -9,7 +9,11 @@
   
 วิธีการแก้ไขเรื่องของคะแนนสามารถทำได้โดยติดตั้ง Blynk Server ซึ่งจะทำให้ผู้ใช้มีคะแนนที่ไม่จำกัด สามารถสร้าง dashboard ได้ตามต้องการ
 
-## การติดตั้ง Blynk Server
+## การติดตั้งโปรแกรม Blynk Server
+
+มีขั้นตอนดังต่อไปนี้
+
+### ติดตั้งโปรแกรม Java
 * `Blynk Server` พัฒนาโดยใช้ภาษา `Java` ดังนั้นเครื่อง Server ที่จะใช้งานจะต้องติดตั้ง Java โดยทำการติดตั้งดังนี้
 ```
 $ sudo apt-get install oracle-java10-installer
@@ -101,38 +105,78 @@ Processing triggers for fontconfig (2.11.94-0ubuntu1.1) ...
 Setting up oracle-java10-set-default (10.0.2-1~linuxuprising+2) ...
 Setting up gsfonts-x11 (0.24) ...
 ```
-* เมื่อติดตั้งเสร็จเรียบร้อยให้พิมพ์คำสั่ง
+* เมื่อติดตั้งเสร็จเรียบร้อยให้พิมพ์คำสั่ง `java --version` เพื่อตรวจสอบเวอร์ชันของ java
 ```
 $ java --version
 java 10.0.2 2018-07-17
 Java(TM) SE Runtime Environment 18.3 (build 10.0.2+13)
 Java HotSpot(TM) 64-Bit Server VM 18.3 (build 10.0.2+13, mixed mode)
 ```
-## download
-https://github.com/blynkkk/blynk-server/releases/download/v0.39.4/server-0.39.4-java8.jar
-
-
-##  create directory blynkserver เพื่อเก็บ log file
+## ติดตั้ง Blynk Server 
+* ดาวน์โหลดไฟล์ Blynk Server ได้จากเว็บไซต์ https://github.com/blynkkk/blynk-server/releases/download/v0.39.4/server-0.39.4-java8.jar 
+* จากนั้นคัดลอก (copy) ไฟล์ไปไว้ในโฟลเดอร์ที่ต้องการ จากตัวอย่างได้ดาวน์โหลดไฟล์เก็บไว้ในโฟลเดอร์ `Downloads`
+* สร้างโฟลเดอร์ชื่อ `blynkserver` เพื่อใช้สำหรับเก็บ log file โดยพิมพ์คำสั่งดังต่อไปนี้
 ```
+$ cd
 $ mkdir blynkserver
 ```
+จากทั้งหมดข้างต้น เป็นการเตรียมความพร้อมในการทำงานของ Blynk Server จากนั้นสามารถใช้งาน Blynk Server ได้ดังนี้
 
-## พิมพ์คำสั่ง เพื่อรัน blynkserver
-$ java -jar /home/ubuntu/Downloads/ -dataFolder /blynkserver
-
-## Run program
+## การทำงานของ Blynk Server
+* หากต้องการให้ Blynk Server ทำงานต้องเปิด Terminal และพิมพ์คำสั่งดังต่อไปนี้
 ```
 $ java -jar /home/ubuntu/Downloads/server-0.39.4-java8.jar -dataFolder /home/ubuntu/blynkserver/
+```
+โดย
+* `-jar` /home/ubuntu/Downloads/server-0.39.4-java8.jar คือตำแหน่งที่จัดเก็บไฟล์ Blynk Server ซึ่งเป็น .jar ไฟล์
+* `-dataFolder` /home/ubuntu/blynkserver/ คือตำแหน่งที่ใช้จัดเก็บ Data และ Log File
 
+เมื่อรันคำสั่งข้างต้น จะปรากฎดังต่อไปนี้
+```
 Blynk Server 0.39.5-SNAPSHOT successfully started.
 All server output is stored in folder '/home/ubuntu/logs' file.
 Your Admin url is https://127.0.1.1:9443/admin
 Your Admin login email is admin@blynk.cc
 Your Admin password is admin
+```
+จากคำสั่งเบื้องต้นแสดงว่า Blynk Server พร้อมสำหรับการทำงาน 
 
+## เปิด Web Browser
+* จากนั้นให้เปิดเว็บบราวเซอร์และพิมพ์ที่ `url` ดังนี้
+```
+https://127.0.1.1:9443/admin
+```
+![Blynk Web Server](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-web-01.png)
+
+* หากต้องการเปลี่ยนจาก `127.0.1.1` เป็น ip address ของเครื่อง Server สามารถค้นหาหมายเลข ip address ดังนี้
+```
+$ ifconfig
+...
+eno1      Link encap:Ethernet  HWaddr f4:6d:04:2c:c2:15  
+          inet addr:10.33.1.20  Bcast:10.33.1.255  Mask:255.255.255.0
+          inet6 addr: fe80::2c6f:2539:4c1b:fbcd/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:28226238 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:10334003 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:13174871541 (13.1 GB)  TX bytes:3593987093 (3.5 GB)
+          Interrupt:18 Memory:fb600000-fb620000 
+```
+* จากนั้นที่ Web Browser ให้เปลี่นที่ url เป็น
+```
+https://10.33.1.20:9443/admin
+```
+* ทั้งนี้ Blynk Server ทำงานบนโปรโตคอล `https` หากพิมพ์ `http` จะทำให้ไม่สามารถเข้าหน้าเว็บไซต์ของ Blynk ได้
+* จากนั้นให้กรอก `Email address` และ `Password` สุดท้ายแล้วให้คลิกที่ปุ่ม `Sign in`
+* โดยที่ `Email address` คือ `admin@blynk.cc` และ `password` คือ `admin`
+* หากหมายเลข ip address ที่ใช้งานเป็นหมายเลข ip address จริงสามารถที่จะเข้าถึงได้จากทุกมุมโลง ดังนั้น Blynk Server ของเราก็สามารถเข้าถึงได้จากทุกมุมโลกเช่นกัน
+![Blynk web](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-web-02.png)
+
+## ยกเลิกการทำงานของ Blynk Server
+การยกเลิกการทำงานของ Blynk Server สามารถทำได้โดยกลับไปที่หน้า Terminal ที่รันคำสั่ง `java -jar /home/ubuntu/Downloads/server-0.39.4-java8.jar -dataFolder /home/ubuntu/blynkserver/` จากนั้นให้กด `ctrl+c` เพื่อยกเลิกการทำงาน ดังต่อไปนี้
 ```
 $ ctrl + c
-```
+
 Catch shutdown hook.
 Stopping servers...
 Shutting down Hardware SSL server...
@@ -148,10 +192,3 @@ Stopping DBManager...
 Saving user profiles...
 Done.
 ```
-
-* ifconfig เพื่อดู ip address
-```
-$ ifconfig
-```
-
-เมื่อรู้ ip address ของเครื่อง server จากนั้นสามารถเรียกใช้งานจากที่ใดก็ได้
