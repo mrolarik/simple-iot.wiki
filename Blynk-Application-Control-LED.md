@@ -10,6 +10,7 @@
 ![NodeMCU1](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-nodemcu-01.jpg)
 ![NodeMCU2](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-nodemcu-02.jpg)
 
+## สร้าง Blynk Account และกำหนด Blynk Server
 * ขั้นตอนต่อมาให้เปิด Application Blynk และทำการ `Create New Account` และกรอกข้อมูล `e-mail` และ `password`  
 ![Create New Account](https://3.bp.blogspot.com/-V7AIxt5zGdw/V2F6QbFEP8I/AAAAAAAACHI/8s_rJ0EccSk6RtI6xKNJsWnU5yTXSTAaACLcB/s640/Screenshot_20160615-221434.png)  
 * จากนั้นให้คลิกที่ปุ่มเพื่อเลือก `Blynk Server` ที่เราได้สร้างขึ้น  
@@ -32,3 +33,31 @@
 ## คัดลอก Token เพื่อใช้งาน
 ในการทำงานของฝั่งโปรแกรมจะต้องใช้ **Token** ให้ตรงกับใน Appliation Blynk ดังนั้น ตรงที่ AUTH TOKENS ให้คลิกที่ `Copy all` เพื่อคัดลอก (Copy) Token ไปใช้งานต่อไป
 ![token](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-token.jpg)
+
+## เขียนโปรแกรมควบคุม NodeMCU
+จากนั้นให้เปิดโปรแกรม Arduino IDE และพิมพ์คำสั่งต่อไปนี้
+
+```
+#define BLYNK_PRINT Serial
+
+#include <ESP8266WiFi.h>
+#include <BlynkSimpleEsp8266.h>
+
+char auth[] = "<your Blynk token>";
+
+const char* ssid = "<your ssid name>";
+const char* password = "<your password>";
+const char* server = "<ip address>";
+const int port = 8080;
+
+void setup() {
+  
+  Serial.begin(115200);
+  Blynk.begin(auth, ssid, password, server, port);
+}
+
+void loop() {  
+  Blynk.run();
+}
+```
+* จากนั้นให้ `verify` หากไม่พบข้อผิดพลาดให้กดที่ปุ่ม `upload` เพื่อโหลดโปรแกรมลง NodeMCU
