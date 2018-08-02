@@ -60,6 +60,7 @@ void loop() {
   Blynk.run();
 }
 ```
+* ให้กำหนด `auth, ssid, password, server` ให้ถูกต้อง
 * จากนั้นให้ `verify` หากไม่พบข้อผิดพลาดให้กดที่ปุ่ม `upload` เพื่อโหลดโปรแกรมลง NodeMCU
 
 ## เปิดใช้งาน Application Blynk เพื่อควบคุม NodeMCU
