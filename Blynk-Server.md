@@ -103,7 +103,10 @@ Setting up gsfonts-x11 (0.24) ...
 ```
 * เมื่อติดตั้งเสร็จเรียบร้อยให้พิมพ์คำสั่ง
 ```
-
+$ java --version
+java 10.0.2 2018-07-17
+Java(TM) SE Runtime Environment 18.3 (build 10.0.2+13)
+Java HotSpot(TM) 64-Bit Server VM 18.3 (build 10.0.2+13, mixed mode)
 ```
 ## download
 https://github.com/blynkkk/blynk-server/releases/download/v0.39.4/server-0.39.4-java8.jar
