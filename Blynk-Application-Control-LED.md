@@ -67,3 +67,6 @@ void loop() {
 * ขั้นตอนต่อมาคือเปิด Application Blynk หากสามารถเชื่อมต่อไปยัง Blynk Server ได้จะปรากฏข้อความ `online` นั่นแสดงว่าสามารถเชื่อมต่อไปยัง Server ที่ได้สร้างขึ้นมาได้
 ![online](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-online.jpg)
 * ทดสอบกดปุ่มควบคุมหลอดไฟ และสังเกตการทำงานของหลอดไฟ
+* สุดท้าย ให้กลับไปดูที่เว็บบราวเซอร์ เพื่อดูการเปลี่ยนแปลงของ Server
+![user-login](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-web-user-login.png)
+* จากตัวอย่างแสดงให้เห็นจำนวนคนสมัครสมาชิกกับ Application Blynk เพื่อใช้งาน Blynk Server ที่เราสร้างขึ้นมา
