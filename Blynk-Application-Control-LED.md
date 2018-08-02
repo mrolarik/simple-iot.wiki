@@ -61,3 +61,8 @@ void loop() {
 }
 ```
 * จากนั้นให้ `verify` หากไม่พบข้อผิดพลาดให้กดที่ปุ่ม `upload` เพื่อโหลดโปรแกรมลง NodeMCU
+
+## เปิดใช้งาน Application Blynk เพื่อควบคุม NodeMCU
+* ขั้นตอนต่อมาคือเปิด Application Blynk หากสามารถเชื่อมต่อไปยัง Blynk Server ได้จะปรากฏข้อความ `online` นั่นแสดงว่าสามารถเชื่อมต่อไปยัง Server ที่ได้สร้างขึ้นมาได้
+![online](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-online.jpg)
+* ทดสอบกดปุ่มควบคุมหลอดไฟ และสังเกตการทำงานของหลอดไฟ
