@@ -29,8 +29,10 @@
 ![widget](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-widget.jpg)
 * ต่อมาให้คลิกเลือกที่ Widget Button และกำหนดขา GPIO ให้ถูกต้อง (จากตัวอย่างคือ GP16) โดยที่จะต้องกำหนดคือ Button แรก กำหนดเป็น GP16 และ Button ที่สอง กำหนดเป็น GP05
 ![Widget-pin](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-widget-pin.jpg) 
+* เมื่อเชื่อมต่อ Application Blynk เข้ากับ Blynk Server ให้สังเกตที่คะแนน จะมีคะแนน 99xxx คะแนน ซึ่งทำให้สามารถเพิ่ม Widget ได้ไม่จำกัด
+![Blynk-item](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-app-item.jpg)
 
-## คัดลอก Token เพื่อใช้งาน
+## คัดลอก Token จาก Application Blynk เพื่อใช้งาน
 ในการทำงานของฝั่งโปรแกรมจะต้องใช้ **Token** ให้ตรงกับใน Appliation Blynk ดังนั้น ตรงที่ AUTH TOKENS ให้คลิกที่ `Copy all` เพื่อคัดลอก (Copy) Token ไปใช้งานต่อไป
 ![token](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-local-app-token.jpg)
 
