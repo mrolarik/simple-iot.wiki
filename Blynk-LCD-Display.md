@@ -115,8 +115,8 @@ void loop(){
 * [Ultrasonic sensor with blynk and nodemcu](https://www.hackster.io/helloworld1997/ultrasonic-sensor-with-blynk-and-nodemcu-50c074)
 * [Blynk LCD](https://github.com/blynkkk/blynk-library/blob/master/examples/Widgets/LCD/LCD_AdvancedMode/LCD_AdvancedMode.ino)
 
-## Blynk Server
-* หากใช้ Blynk Server ที่ติดตั้งขึ้นมาใช้งานเอง ให้กำหนดค่าในการติดต่อ Blynk Server ดังนี้
+## Local Blynk Server & Blynk Server
+* หากใช้ Local Blynk Server ที่ติดตั้งขึ้นมาใช้งานเอง ให้กำหนดค่าในการติดต่อ Local Blynk Server ดังนี้
 ```
 char auth[] = "<blynk token>";
   
