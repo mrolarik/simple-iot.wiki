@@ -5,7 +5,8 @@
 * [Arduino IDE](https://github.com/mrolarik/simple-iot/wiki/Arduino-Software-(IDE))
 
 ### Program
-* [NodeMCU-LED Web-Server](https://github.com/mrolarik/simple-iot/wiki/NodeMCU-LED-Web-Server)
+* [NodeMCU - LED - Web Server](https://github.com/mrolarik/simple-iot/wiki/NodeMCU-LED-Web-Server)
+* [NodeMCU - Ultrasonic Sensor - Web Server](https://github.com/mrolarik/simple-iot/wiki/NodeMCU---Ultrasonic-Sensor)
 
 ### Blynk Application and Program
 * [สร้าง Blynk Server](https://github.com/mrolarik/simple-iot/wiki/Blynk-Server)
