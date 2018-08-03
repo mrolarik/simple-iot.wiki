@@ -29,7 +29,7 @@ ESP8266WebServer server(80);
   long dist_min, dist_max, dist_sum=0;
 
   for(int i=0; i<10; i++){
-    distance[i]=600;
+    distance[i] = 600;
     while(distance[i]>300){
       digitalWrite(TRIGGER_PIN, LOW);  // Added this line
       delayMicroseconds(2); // Added this line
@@ -42,8 +42,8 @@ ESP8266WebServer server(80);
     }
   
     if(i==0){
-      dist_min= distance[i];
-      dist_max= distance[i];
+      dist_min = distance[i];
+      dist_max = distance[i];
     }else{
       dist_min = (distance[i]<dist_min)? distance[i] : dist_min;
       dist_max = (distance[i]>dist_max)? distance[i] : dist_max;
@@ -55,7 +55,7 @@ ESP8266WebServer server(80);
 }
 
 void handleRoot() {
-  long distance= ultrasonic_distance();                                     // รับค่าระยะที่อ่านได้จาก Ultrasonic Sensor
+  long distance = ultrasonic_distance();                                     // รับค่าระยะที่อ่านได้จาก Ultrasonic Sensor
   server.send(200, "text/html", "<H1>"+(String)distance+" cm</H1>");       // แสดงผลคืนให้แก่ Web Client ที่ติดต่อเข้ามา
   Serial.println(distance);
 }
