@@ -16,6 +16,11 @@
 * วิธีการสร้าง Application Blynk ตั้งแต่เริ่มต้นสามารถอ่านได้จากลิงก์ [Blynk-LED](https://github.com/mrolarik/simple-iot/wiki/Blynk-Application-Control-LED)
 
 ## การเพิ่ม Widget LCD
-![LCD Display](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-lcd-display-02.jpg)
-* จากตัวอย่างให้เพิ่ม Widget LCD และทำการกำหนดค่า `PIN` ให้เป็นแบบ Virtual และกำหนดให้มีค่าเป็น `V1` ดังนี้
-![LCD Config](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-lcd-display-03.jpg)
+![LCD Display](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-lcd-display-02.jpg)  
+* จากตัวอย่างให้เพิ่ม Widget LCD และทำการกำหนดค่า `PIN` ให้เป็นแบบ Virtual และกำหนดให้มีค่าเป็น `V1` ดังนี้  
+![LCD Config](https://github.com/mrolarik/simple-iot/blob/master/img/blynk-image/blynk-lcd-display-03.jpg)  
+
+## โปรแกรมที่ใช้ควบคุม
+
+```
+```
