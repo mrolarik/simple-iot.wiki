@@ -19,9 +19,8 @@ const char* password = "<your password>";
 
 ESP8266WebServer server(80);
 
-#define TRIGGER_PIN       D7    // GPIO13
+#define TRIGGER_PIN       D5    // GPIO14
 #define ECHO_PIN          D6   // GPIO12
-#define GND_PIN           D5   // GPIO14
 
 // เพื่อความแม่นยำของ Ultrasonic
 // จะคำนวนระยะให้ 10 รอบ แล้วตัดค่าที่มากสุด น้อยสุดออกไปแล้วเฉลี่ย8 ค่า
