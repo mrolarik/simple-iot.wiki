@@ -64,7 +64,6 @@ void setup() {
   Serial.begin (115200);
   pinMode(TRIGGER_PIN, OUTPUT);
   pinMode(ECHO_PIN, INPUT);
-  pinMode(GND_PIN, OUTPUT); digitalWrite(GND_PIN,LOW);
 
   WiFi.begin(ssid, password);
   Serial.println("");
