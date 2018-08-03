@@ -114,3 +114,26 @@ void loop(){
 * [NodeMCU - Ultrasonic Sensor - Web Server](https://github.com/mrolarik/simple-iot/wiki/NodeMCU---Ultrasonic-Sensor)
 * [Ultrasonic sensor with blynk and nodemcu](https://www.hackster.io/helloworld1997/ultrasonic-sensor-with-blynk-and-nodemcu-50c074)
 * [Blynk LCD](https://github.com/blynkkk/blynk-library/blob/master/examples/Widgets/LCD/LCD_AdvancedMode/LCD_AdvancedMode.ino)
+
+## Blynk Server
+* หากใช้ Blynk Server ที่ติดตั้งขึ้นมาใช้งานเอง ให้กำหนดค่าในการติดต่อ Blynk Server ดังนี้
+```
+char auth[] = "<blynk token>";
+  
+const char* ssid = "<ssid>";
+const char* password = "<password>";
+const char* server = "<server ip address>";
+const int port = 8080;
+  
+Blynk.begin(auth, ssid, password, server, port);
+```
+
+* หากเชื่อมต่อกับ Blynk Server ทั่วไป ให้กำหนดค่า ดังนี้
+```
+char auth[] = "<blynk token>";
+  
+const char* ssid = "<ssid>";
+const char* password = "<password>";
+  
+Blynk.begin(auth, ssid, password);
+```
