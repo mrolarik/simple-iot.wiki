@@ -23,8 +23,6 @@ ESP8266WebServer server(80);
 #define ECHO_PIN          D6   // GPIO12
 #define GND_PIN           D5   // GPIO14
 
-
-
 // เพื่อความแม่นยำของ Ultrasonic
 // จะคำนวนระยะให้ 10 รอบ แล้วตัดค่าที่มากสุด น้อยสุดออกไปแล้วเฉลี่ย8 ค่า
   long ultrasonic_distance(){
@@ -56,7 +54,6 @@ ESP8266WebServer server(80);
 
   return (dist_sum-dist_min-dist_max)/8;
 }
-
 
 void handleRoot() {
   long distance= ultrasonic_distance();                                     // รับค่าระยะที่อ่านได้จาก Ultrasonic Sensor
@@ -90,6 +87,7 @@ void loop() {
   server.handleClient();
 }
 ```
+
 * เมื่อเขียนโปรแกรมข้างต้นเสร็จเรียบร้อยให้ทดสอบโดยการกดที่ปุ่ม `verify` 
 * หากไม่พบข้อผิดพลาดใด ๆ ให้กดที่ปุ่ม `upload` เพื่อ upload โปรแกรมเข้า NodeMCU
 * จากนั้นเปิด `Serial Monitor` เพื่อตรวจสอบการเชื่อมต่อ
