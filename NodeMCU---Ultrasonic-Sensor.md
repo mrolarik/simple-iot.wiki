@@ -1,7 +1,7 @@
 * การต่อ Ultrasonic Sensor เข้ากับ NodeMCU แสดงดังรูป
 ![NodeMCU-Ultrasonic](https://hackster.imgix.net/uploads/attachments/289333/mcuhcsr_IdZ5e9SSH4.png?auto=compress%2Cformat&w=900&h=675&fit=min)
-ที่มา https://www.hackster.io/mpho_mphego/automated-standup-desk-640adf
-โดย
+ที่มา https://www.hackster.io/mpho_mphego/automated-standup-desk-640adf  
+โดย  
 ```
 * VCC --> ไปที่ VU บน NodeMCU
 * Trig --> ไปที่ D5 หรือ GPIO 14
