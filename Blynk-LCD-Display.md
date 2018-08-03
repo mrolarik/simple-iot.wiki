@@ -137,3 +137,15 @@ const char* password = "<password>";
   
 Blynk.begin(auth, ssid, password);
 ```
+
+## การควบคุมหลอด LED
+* จากตัวอย่างข้างต้น ได้เพิ่มหลอด LED เข้าไปจำนวน 2 หลอด โดยใช้ pin หมายเลข D0 และ D1 โดยกำหนด ดังนี้
+```
+#define LED1              D0
+#define LED2              D1
+```
+* ทำการ setup ค่าของ LED ทั้ง 2 ดังนี้
+```
+pinMode(LED1, OUTPUT);
+pinMode(LED2, OUTPUT);
+```
