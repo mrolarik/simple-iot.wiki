@@ -20,7 +20,7 @@ const char* password = "<your password>";
 ESP8266WebServer server(80);
 
 #define TRIGGER_PIN       D5    // GPIO14
-#define ECHO_PIN          D6   // GPIO12
+#define ECHO_PIN          D6    // GPIO12
 
 // เพื่อความแม่นยำของ Ultrasonic
 // จะคำนวนระยะให้ 10 รอบ แล้วตัดค่าที่มากสุด น้อยสุดออกไปแล้วเฉลี่ย8 ค่า
@@ -85,6 +85,7 @@ void loop() {
   server.handleClient();
 }
 ```
+* โปรแกรมจากเว็บ http://tridenttd-iot.blogspot.com/2016/02/wittynode-esp8266-ultrasonic-sensor-hc.html
 
 * เมื่อเขียนโปรแกรมข้างต้นเสร็จเรียบร้อยให้ทดสอบโดยการกดที่ปุ่ม `verify` 
 * หากไม่พบข้อผิดพลาดใด ๆ ให้กดที่ปุ่ม `upload` เพื่อ upload โปรแกรมเข้า NodeMCU
