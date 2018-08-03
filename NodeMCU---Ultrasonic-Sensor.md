@@ -8,7 +8,7 @@
 * Echo --> ไปที่ D6 หรือ GPIO 12
 * GND --> ไปที่ GND/G
 ```
-### ตัวอย่างโปรแกรมควบคุม NodeMCU
+### ตัวอย่างโปรแกรมควบคุม Ultrasonic และ NodeMCU
 * เปิดโปรแกรม `Arduino IDE` และพิมพ์โค้ดดังต่อไปนี้
 ```
 #include <ESP8266WiFi.h>
@@ -24,7 +24,8 @@ ESP8266WebServer server(80);
 
 // เพื่อความแม่นยำของ Ultrasonic
 // จะคำนวนระยะให้ 10 รอบ แล้วตัดค่าที่มากสุด น้อยสุดออกไปแล้วเฉลี่ย8 ค่า
-  long ultrasonic_distance(){
+long ultrasonic_distance(){
+
   long duration[10], distance[10];
   long dist_min, dist_max, dist_sum=0;
 
@@ -92,6 +93,48 @@ void loop() {
 * จากนั้นเปิด `Serial Monitor` เพื่อตรวจสอบการเชื่อมต่อ
 <รูป serial monitor>
 * จาก `Serial Monitor` จะปรากฏหมายเลข `ip address` ของ NodeMCU ในกรณีนี้จะใช้เป็น Web Server
+
+### การสร้างฟังก์ชัน (Function)
+* ในโปรแกรมได้สร้างฟังก์ชันขึ้นมาใช้งานชื่อ `ultrasonic_distance()` 
+* โดยฟังก์ชันจะ return ค่าระยะความห่างระหว่าง ultrasonic และ Object (วัตถุ)
+```
+long ultrasonic_distance(){
+
+  long duration[10], distance[10];
+  long dist_min, dist_max, dist_sum=0;
+
+  for(int i=0; i<10; i++){
+    distance[i] = 600;
+    while(distance[i]>300){
+      digitalWrite(TRIGGER_PIN, LOW);  // Added this line
+      delayMicroseconds(2); // Added this line
+      digitalWrite(TRIGGER_PIN, HIGH);
+      delayMicroseconds(10); // Added this line
+      digitalWrite(TRIGGER_PIN, LOW);
+      duration[i] = pulseIn(ECHO_PIN, HIGH);
+      distance[i] = (duration[i]/2) / 29.1;
+      delayMicroseconds(10); // Added this line
+    }
+  
+    if(i==0){
+      dist_min = distance[i];
+      dist_max = distance[i];
+    }else{
+      dist_min = (distance[i]<dist_min)? distance[i] : dist_min;
+      dist_max = (distance[i]>dist_max)? distance[i] : dist_max;
+    }
+    dist_sum += distance[i];
+  }
+
+  return (dist_sum-dist_min-dist_max)/8;
+}
+```
+### การเรียกใช้ฟังก์ชัน (Calling Function)
+* การเรียกใช้ฟังก์ชันที่สร้างขึ้น `ultrasonic_distance()` สามารถทำได้ดังนี้
+```
+long distance = ultrasonic_distance();
+```
+
 
 ### แสดงตัวอย่างหน้าเว็บไซต์
 * ขั้นตอนต่อมา ให้เปิดเว็บบราวเซอร์ เช่น firefox, chrome และ safari และพิมพ์ `ip address` ที่ได้จากขั้นตอนก่อนหน้า
