@@ -110,3 +110,7 @@ void loop(){
 
 }
 ```
+ส่วนของโปรแกรมดัดแปลงมาจากลิงก์ 
+* [NodeMCU - Ultrasonic Sensor - Web Server](https://github.com/mrolarik/simple-iot/wiki/NodeMCU---Ultrasonic-Sensor)
+* [Ultrasonic sensor with blynk and nodemcu](https://www.hackster.io/helloworld1997/ultrasonic-sensor-with-blynk-and-nodemcu-50c074)
+* [Blynk LCD](https://github.com/blynkkk/blynk-library/blob/master/examples/Widgets/LCD/LCD_AdvancedMode/LCD_AdvancedMode.ino)
