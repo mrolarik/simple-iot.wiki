@@ -4,6 +4,7 @@
 ![Web Server](https://github.com/mrolarik/simple-iot/blob/master/img/cocokit-image/NodeMCU-Ultrasonic-Web.png)
 
 [![Ultrasonic](http://img.youtube.com/vi/yH2IsN09js0/0.jpg)](http://www.youtube.com/watch?v=yH2IsN09js0 "Web Server")
+[คลิกที่รูปเพื่อดูวีดีโอ]
 
 ### รายละเอียดเพิ่มเติม
 * http://tridenttd-iot.blogspot.com/2016/02/wittynode-esp8266-ultrasonic-sensor-hc.html
