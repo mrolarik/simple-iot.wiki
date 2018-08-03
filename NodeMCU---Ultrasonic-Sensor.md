@@ -4,8 +4,8 @@
 โดย
 ```
 * VCC --> ไปที่ VU บน NodeMCU
-* Trig --> ไปที่ D5
-* Echo --> ไปที่ D6
+* Trig --> ไปที่ D5 หรือ GPIO 14
+* Echo --> ไปที่ D6 หรือ GPIO 12
 * GND --> ไปที่ GND/G
 ```
 ### ตัวอย่างโปรแกรมควบคุม NodeMCU
