@@ -11,7 +11,7 @@
 ### Blynk Application and Program
 * [สร้าง Blynk Server](https://github.com/mrolarik/simple-iot/wiki/Blynk-Server)
 * [Blynk - LED](https://github.com/mrolarik/simple-iot/wiki/Blynk-Application-Control-LED)
-* [Blynk - LCD Display](https://github.com/mrolarik/simple-iot/wiki/Blynk-LCD-Display)
+* [Blynk - Ultrasonic and LCD Display](https://github.com/mrolarik/simple-iot/wiki/Blynk-Ultrasonic-Sensor-and-LCD-Display)
 
 ## Raspberry Pi  
 ### Configuration
