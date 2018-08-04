@@ -1,6 +1,9 @@
-`tmux` หรือ `Terminal multiplexer` เป็นโปรแกรมที่อนุญาตให้ผู้ใช้งานสามารถที่จะเข้าถึง terminal ได้หลาย session ในหน้า terminal เดียว อีกทั้งเมื่อปิดหน้าจอ terminal แต่ `session` หรือ `process` ที่กำลังรันไว้จะยังไม่ถูกปิด ทำให้โปรแกรมยังทำงานอยู่ต่อเนื่อง อ่านเพิ่มเติมเรื่อง [tmux](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)
+`tmux` หรือ `Terminal multiplexer` เป็นโปรแกรมที่อนุญาตให้ผู้ใช้งานสามารถที่จะเข้าถึง terminal ได้หลาย session ในหน้า terminal เดียว อีกทั้งเมื่อปิดหน้าจอ terminal แต่ `session` หรือ `process` ที่กำลังรันไว้จะยังไม่ถูกปิด ทำให้โปรแกรมยังทำงานอยู่ต่อเนื่อง  
 
-ดังนั้น กรณีที่อยู่หน้าเครื่อง Blynk Server เราสามารถที่จะ login เข้าไปแล้วสั่งให้ Blynk Server ทำงาน และก็ Lock หน้าจอ (`ctrl+alt+l`) โปรแกรม Blynk ก็ยังจะสามารถทำงานต่อไปได้จนกว่าจะสั่งให้ process นั้นหยุดการทำงาน แต่หากเราต้องใช้ `ssh` เพื่อ remote เข้าไปยัง Server เพื่อสั่งให้โปรแกรม Blynk ทำงาน และได้ logout ออกจากการ `ssh` ดังนั้น process ของโปรแกรม Blynk ก็จะถูกหยุดการทำงานโดยทันที ทำให้โปรแกรม Blynk ไม่สามารถที่จะรันได้ต่อไป
+ดังนั้น กรณีที่อยู่หน้าเครื่อง Blynk Server เราสามารถที่จะ login เข้าไปแล้วสั่งให้ Blynk Server ทำงาน และก็ Lock หน้าจอ (`ctrl+alt+l`) โปรแกรม Blynk ก็ยังจะสามารถทำงานต่อไปได้จนกว่าจะสั่งให้ process นั้นหยุดการทำงาน แต่หากเราต้องใช้ `ssh` เพื่อ remote เข้าไปยัง Server เพื่อสั่งให้โปรแกรม Blynk ทำงาน และได้ logout ออกจากการ `ssh` ดังนั้น process ของโปรแกรม Blynk ก็จะถูกหยุดการทำงานโดยทันที ทำให้โปรแกรม Blynk ไม่สามารถที่จะรันได้ต่อไป  
+  
+อ่านเพิ่มเติมเรื่อง [tmux](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)  
+  
 
 ## ใช้ tmux เพื่อนรัน process ของโปรแกรม Blynk
 * สามารถนำ `tmux` มาประยุกต์ใช้เพื่อรัน Blynk Server โดยเปิด terminal และ ssh ไปยัง Server ที่ต้องการใช้งาน ดังนี้
