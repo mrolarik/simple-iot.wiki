@@ -66,3 +66,5 @@ logout
 Connection to 192.168.1.10 closed.
 ```
 * เพื่อยืนยันว่า Blynk Server ยังทำงานอยู่ให้ `refresh` หรือกด `f5` ที่เว็บบราวเซอร์เพื่อตรวจสอบการทำงานของ Server
+
+![Blynk-server](https://raw.githubusercontent.com/mrolarik/simple-iot/master/img/blynk-image/blynk-web-01.png)
