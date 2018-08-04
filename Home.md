@@ -10,7 +10,7 @@
 
 ### Blynk Application and Program
 * [สร้าง Blynk Server](https://github.com/mrolarik/simple-iot/wiki/Blynk-Server)
-* [การใช้ tmux ร่วมกับ Blynk Server]()
+* [การใช้ tmux ร่วมกับ Blynk Server](https://github.com/mrolarik/simple-iot/wiki/Blank-Server-and-Tmux)
 * [Blynk - LED](https://github.com/mrolarik/simple-iot/wiki/Blynk-Application-Control-LED)
 * [Blynk - Ultrasonic and LCD Display](https://github.com/mrolarik/simple-iot/wiki/Blynk-Ultrasonic-Sensor-and-LCD-Display)
 
