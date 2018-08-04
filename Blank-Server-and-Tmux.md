@@ -1,1 +1,1 @@
-tmux
+`tmux` หรือ `Terminal multiplexer` เป็นโปรแกรมที่อนุญาตให้ผู้ใช้งานสามารถที่จะเข้าถึง terminal ได้หลาย session ในหน้า terminal เดียว อีกทั้งเมื่อเปิดหน้าจอ terminal ลงแต่ `session` หรือ `process` ที่ได้รันไว้จะยังไม่ถูกปิด อ่านเพิ่มเติมเรื่อง [tmux](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)
