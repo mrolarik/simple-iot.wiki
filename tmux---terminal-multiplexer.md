@@ -112,7 +112,7 @@ ctrl + b  d
 ## การเรียกใช้งาน session เดิม
 * หากต้องการที่จะเข้าไปใช้งาน session เดิม จากตัวอย่างก่อนหน้าได้สร้าง session ชื่อ **run_rpi** ดังนั้นสามารถเข้าไปใช้งาน session เดิม ดังต่อไปนี้  
 ```
-$ tum a -t run_rpi
+$ tmux a -t run_rpi
 ```
 * โปรแกรม tmux จะเปิดใช้งาน session run_rpi และปรากฎหน้าจอเดิม เหมือนกับตอนที่ออกจากโปรแกรม  
 ![tmux-run_rpi](https://github.com/mrolarik/simple-iot/blob/master/img/tmux-image/tmux-02-run_rpi-ls.png)
