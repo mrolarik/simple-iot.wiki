@@ -138,3 +138,12 @@ foreach($file as $line){
 ```
 * จากนั้นเปิดเว็บบราวเซอร์ และพิมพ์ url ของ Server ที่ต้องการดูข้อมูล
 ![Web server](https://github.com/mrolarik/simple-iot/blob/master/img/socket-image/server-web-browser.png)
+
+## Reload หน้าเว็บเพจอัตโนมัติ
+หากต้องการให้เว็บเพจทำการโหลดอัตโนมัติสามารถทำได้โดย
+```
+<meta http-equiv="refresh" content="5; URL=http://www.yourdomain.com/yoursite.html">
+```
+
+### รายละเอียดเพิ่มเติม
+* https://stackoverflow.com/questions/2787679/how-to-reload-page-every-5-second
