@@ -53,7 +53,13 @@ write_enable=YES
 * กดปุ่ม **ctrl+x** และกด **y** เพื่อยืนยันการบันทึกไฟล์
 ต้องลบเครื่องหมาย # (Uncomment) 
 
-* สุดท้ายให้ restart เซอร์วิส (Service) ของ vsftpd โดยพิมพ์คำสั่ง
+* หากใช้โปรแกรม `Filezilla` จากเครื่อง client เพื่อ `upload` ไฟล์มายังเครื่อง server จะเจอข้อผิดพลาด (error) 
+```
+Response: 	550 Permission denied.
+```
+ทั้งนี้ เนื่องจากทุกครั้งหากแก้ไขไฟล์ config ของ vsftpd จะต้อง `restart` เซอร์วิสใหม่ทุกครั้ง
+
+* ดังนั้น ให้ restart เซอร์วิส (Service) ของ vsftpd โดยพิมพ์คำสั่ง
 ```
 sudo service vsftpd restart
 ```
