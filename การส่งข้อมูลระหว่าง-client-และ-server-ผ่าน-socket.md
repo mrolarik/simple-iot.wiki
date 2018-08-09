@@ -142,7 +142,9 @@ foreach($file as $line){
 ## Reload หน้าเว็บเพจอัตโนมัติ
 หากต้องการให้เว็บเพจทำการโหลดอัตโนมัติสามารถทำได้โดย
 ```
-<meta http-equiv="refresh" content="5; URL=http://www.yourdomain.com/yoursite.html">
+<head>
+   <meta http-equiv="refresh" content="5;>
+</head>
 ```
 
 ### รายละเอียดเพิ่มเติม
