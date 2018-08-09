@@ -36,9 +36,9 @@
 ![Finder](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-16.png)  
 * จากนั้นให้เลื่อนหาโปรแกรม `Virtual Box`  
 * หรือคลิกที่ไอคอนรูป `แว่นขยาย` หรือเรียกว่า `spotlight search` ซึ่งอยู่ `ด้านบนสุด ขวามือ` ของหน้าจอ Mac จากนั้นจะปรากฏโปรแกรมเพื่อให้ค้นหาตรงกลางจอ ดังนี้    
-![install spotlight](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-17.png) 
+![install spotlight](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-search-17.png) 
 * จากนั้นให้พิมพ์ `Virtual Box` โปรแกรมจะหาไฟล์ และโปรแกรม ที่เกี่ยวข้องกับ Virtual Box เมื่อค้นพบให้เลื่อนที่ `Arrow Key` เพื่อเลือกโปรแกรม Virtual Box และกด `Enter` 
 * หรือสามารถกดที่ปุ่ม `Launchpad` อยู่ที่แถบเมนูด้านล่างเป็นรูป `จรวด` จากนั้นจะปรากฎหน้าต่าง ดังนี้
-![launchpad](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-18.png) 
+![launchpad](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-search-18.png) 
 * จากนั้นโปรแกรม Virtual Box จะถูกเรียกมาใช้งาน 
-![virtualbox](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-19.png) 
+![virtualbox](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-search-19.png) 
