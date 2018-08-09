@@ -57,6 +57,7 @@ write_enable=YES
 ```
 Response: 	550 Permission denied.
 ```
+![error](https://github.com/mrolarik/simple-iot/blob/master/img/filezilla-550.png)
 ทั้งนี้ เนื่องจากทุกครั้งหากแก้ไขไฟล์ config ของ vsftpd จะต้อง `restart` เซอร์วิสใหม่ทุกครั้ง
 
 * ดังนั้น ให้ restart เซอร์วิส (Service) ของ vsftpd โดยพิมพ์คำสั่ง
