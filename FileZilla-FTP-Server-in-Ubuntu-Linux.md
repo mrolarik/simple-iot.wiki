@@ -50,8 +50,13 @@ local_enable=YES
 write_enable=YES
 ```
 
-* สุดท้ายให้กดปุ่ม **ctrl+x** และกด **y** เพื่อยืนยันการบันทึกไฟล์
+* กดปุ่ม **ctrl+x** และกด **y** เพื่อยืนยันการบันทึกไฟล์
 ต้องลบเครื่องหมาย # (Uncomment) 
+
+* สุดท้ายให้ restart เซอร์วิส (Service) ของ vsftpd โดยพิมพ์คำสั่ง
+```
+sudo service vsftpd restart
+```
 
 ตัวอย่างโปรแกรม FileZilla    
 ![FileZilla on Linux](https://filezilla-project.org/images/screenshots/fz3_linux_main.png)
