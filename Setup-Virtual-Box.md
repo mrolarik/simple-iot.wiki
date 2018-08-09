@@ -31,3 +31,4 @@
 * จากนั้นตรง `Controller: IDE` ก็จะปรากฎชื่อไฟล์ `.iso` 
 ![ubuntu iso](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-setup/virtual-box-setup-16.png) 
 * จากนั้นให้เลือกที่ tab `Network` และเปลี่ยนจาก `NAT` เป็น `Bridged Adapter` และคลิกที่ปุ่ม `ok`  
+![Network](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-setup/virtual-box-setup-17.png)
