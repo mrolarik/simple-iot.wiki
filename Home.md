@@ -1,6 +1,6 @@
 ## Welcome to the simple-iot wiki!
 
-## Install Virtual Box on Mac - ติดตั้งโปรแกรม Virtual Box บนเครื่อง Mac
+## Using Virtual Box on Mac - การใช้งานโปรแกรม Virtual Box บนเครื่อง Mac
 * [Setup Virtual Box]()
 * [Install Virtual Box on Mac]()
 * [Install Linux on Virtual Box]()
