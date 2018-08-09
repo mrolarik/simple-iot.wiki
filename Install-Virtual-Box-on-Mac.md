@@ -28,6 +28,17 @@
 * ขั้นตอนต่อมา ให้ดับเบิ้ลคลิกที่ไฟล์ `.dmg` เพื่อติดตั้งโปรแกรม Virtual Box อีกครั้ง  
 ![install dmg](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-14.png)  
 * เมื่อติดตั้งเสร็จจะปรากฎหน้าจอดังต่อไปนี้  
-![install หีแแำหห](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-15.png)  
+![install success](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-15.png)  
 
-## การเรียกใช้โปรแกรม Virtual Box
+## การเรียกใช้โปรแกรม Virtual Box  
+
+* ให้เปิด `Finder` (ซึ่งก็คือ Window Explorer) และเลือกไปที่โฟลเดอร์ `Applications` 
+![Finder](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-16.png)  
+* จากนั้นให้เลื่อนหาโปรแกรม `Virtual Box`  
+* หรือคลิกที่ไอคอนรูป `แว่นขยาย` หรือเรียกว่า `spotlight search` ซึ่งอยู่ `ด้านบนสุด ขวามือ` ของหน้าจอ Mac จากนั้นจะปรากฏโปรแกรมเพื่อให้ค้นหาตรงกลางจอ ดังนี้    
+![install spotlight](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-17.png) 
+* จากนั้นให้พิมพ์ `Virtual Box` โปรแกรมจะหาไฟล์ และโปรแกรม ที่เกี่ยวข้องกับ Virtual Box เมื่อค้นพบให้เลื่อนที่ `Arrow Key` เพื่อเลือกโปรแกรม Virtual Box และกด `Enter` 
+* หรือสามารถกดที่ปุ่ม `Launchpad` อยู่ที่แถบเมนูด้านล่างเป็นรูป `จรวด` จากนั้นจะปรากฎหน้าต่าง ดังนี้
+![launchpad](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-18.png) 
+* จากนั้นโปรแกรม Virtual Box จะถูกเรียกมาใช้งาน 
+![virtualbox](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-19.png) 
