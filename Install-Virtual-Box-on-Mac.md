@@ -1,4 +1,4 @@
-## การติดตั้งโปรแกรม `Virtual Box` บนเครื่อง Mac 
+## การติดตั้งโปรแกรม Virtual Box บนเครื่อง Mac 
 
 * เริ่มต้นจากดาวน์โหลดไฟล์โปรแกรมจากเว็บไซต์ `https://virtualbox.org`
 ![virtual-box-website](https://github.com/mrolarik/simple-iot/blob/master/img/virtual-box-img/virtual-box-install-on-mac/virtual-box-01.png)  
