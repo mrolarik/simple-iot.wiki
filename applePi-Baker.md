@@ -13,5 +13,6 @@
 ![Create-Partition](https://github.com/mrolarik/simple-iot/blob/master/img/applePi-Baker-SD-02.png)
 * คลิกเลือก **...** เพื่อเลือกไฟล์ IMG โดย Ubuntu ที่ต้องการจะติดตั้งโดยจะต้องเป็นเวอร์ชันที่สนับสนุน ARM processor จากนั้นคลิกที่ปุ่ม **Restore Backup**   
 ![Img](https://github.com/mrolarik/simple-iot/blob/master/img/applePi-Baker-SD-03.png)  
+* จากนั้นรอประมาณ 10 นาที หากขึ้นหน้าต่างดังต่อไปนี้ แสดงว่าการเตรียมความพร้อมของ SD Card เสร็จเรียบร้อย  
 ![complete](https://github.com/mrolarik/simple-iot/blob/master/img/applePi-Baker-SD-Complete-04.png)   
 * เสร็จสิ้นกระบวนการเตรียมความพร้อมของ SD Card จากนั้นนำ SD Card ไปเสียบที่ Raspberry Pi เพื่อทำการติดตั้งต่อไป  
