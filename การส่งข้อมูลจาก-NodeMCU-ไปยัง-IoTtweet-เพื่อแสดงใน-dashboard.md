@@ -59,10 +59,15 @@ void loop() {
 * จากนั้นให้เชื่อมต่อ `NodeMcu` เข้ากับเครื่องคอมพิวเตอร์ และกดที่ปุ่ม `Upload` เพื่ออัพโหลดโปรแกรมเข้าไปยัง `NodeMCU` รอจนกระทั่งจะโหลดครบ 100%
 
 ## สร้าง dashboard ในเว็บ IoTtweet  
-*    
+* ขั้นตอนในการสร้าง dashboard นั้นเริ่มต้นด้วยการ `Login` เข้าสู่เว็บไซต์ IoTtweet จากนั้นให้คลิกที่ที่เมนู `DASHBOARD`  
+* หากได้สร้าง dashbord ที่สร้างไว้แล้ว เว็บไซต์จะแสดงหน้าจอ dashboard นั้น หากยังไม่เคยสร้าง dashboard จะต้องเพิ่ม `Device` ให้เสร็จสิ้นเสียก่อน สามารถอ่านเพิ่มเติมได้ที่ลิงก์ [IoTtweet Signup](https://github.com/mrolarik/simple-iot/wiki/IoTtweet-Signup)  
 ![dashboard1](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-dashboard-01.png)   
-*    
+* จากตัวอย่างข้างต้น dashboard จะแสดงข้อมูลที่รับมาจาก `NodeMCU` หากต้องการแก้ไขสามารถทำได้โดยคลิกที่ปุ่ม `Edit Layout`     
 ![dashboard2](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-dashboard-02.png)
-*    
-![dashboard3](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-dashboard-03.png)
+* ขั้นตอนต่อไป สามารถเพิ่ม `chart`, 'gauge` เข้าไปใน dashboard ได้โดยคลิกที่ปุ่ม `Create chart` หรือ `Create gauge` โดยเพิ่ม chart และ gauge ได้สูงสุดคือ 4 ตัวเท่านั้น  
+* เมื่อคลิกเพิ่ม `chart` หรือ `gauge` จากนั้นสามารถคลิกที่ `Setting` ในแต่ละ chart และ gauge จากนั้นจะปรากฎหน้าต่างเพื่อให้กำหนดค่าของกราฟ และ gauge เช่น `Title` แต่สิ่งที่สำคัญที่จะทำให้รับข้อมูลจาก `NodeMCU` ได้ถูกต้องคือ `SLOT data input` โดยเลือกให้ถูก `slot` 
+* หากเลือกผิด dashboard ก็จะแสดงข้อมูลที่รับมาผิดพลาด     
+![dashboard3](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-dashboard-03.png)  
+* เมื่อสร้าง dashboard เสร็จเรียบร้อยให้กดที่ปุ่ม `Save layout` เพื่อบันทึกและแสดงข้อมูลที่ส่งมาจาก `NodeMCU` แบบ Real-time  
+* ขั้นตอนต่อไป ผู้ใช้งานจะต้องต่ออุปกรณ์ Sensor เข้ากับ NodeMCU และเขียนโปรแกรมเพื่อให้ส่งค่าไปยัง IoTtweet  
 
