@@ -80,6 +80,10 @@ while(True):
 $ python WriteDashboard.py
 ``` 
 * โปรแกรมจะทำงานและส่งข้อมูลไปให้ IoTtweet
+* หากรันโปรแกรม `WriteDashboard.py` แล้วเกิดข้อผิดพลาดอาจจะเนื่องจากไม่ได้ติดตั้งไลบรารี่ `requests` สามารถติดตั้งได้โดยพิมพ์คำสั่งดังนี้
+```
+$ sudo pip install requests
+```
 
 ## สร้าง dashboard
 
