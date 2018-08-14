@@ -4,12 +4,12 @@
 * จากนั้นจะมีข้อความส่งเข้าไปยังอีเมล์ที่ได้สมัครไว้ ให้คลิกที่ `ACTIVATE HERE` เพื่อยืนยันการใช้งาน IoTtweet
 ![iottweet2](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-02.png)
 * เมื่อคลิกที่ `ACTIVATE HERE` ระบบจะเปิดเว็บบราวเซอร์และเข้าสู่ระบบให้ 
-* สิ่งที่ต้องนำไปใช้ในการเชื่อมต่อระหว่าง `NodeMCU` และ `Raspberry Pi` อย่างแรกคือ **UserID** ซึ่งเป็นตัวเลขทั้งหมด 6 จำนวน  
+* สิ่งที่ต้องนำไปใช้ในการเชื่อมต่อระหว่าง `NodeMCU` หรือ `Raspberry Pi` กับเว็บไซต์ IoTtweet อย่างแรกคือ **UserID** ซึ่งเป็นตัวเลขทั้งหมด 6 จำนวน  
 ![iottweet3](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-03.png)
 * ในกรณีที่เคยสร้าง dashboard ไว้แล้ว และเมื่อคลิกที่เมนู `DASHBOARD` จะปรากฎหน้าจอ dashboard ที่แสดงข้อมูลที่ส่งมาจากอุปกรณ์ IoT  
 * หากเป็น `UserID` ใหม่ที่เพิ่งสมัครจะไม่ปรากฎในส่วนนี้  
 * ให้คลิกที่ปุ่ม `My IoT garage` เพื่อเข้าไปยังหน้าที่ลงทะเบียน (Register) อุปกรณ์ IOT โดยจะสามารถสร้างได้สูงสุด 10 อุปกรณ์ (Device)   
-* ห
 ![iottweet4](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-04.png)
-*
+* ในกรณีที่มีอุปกรณ์อยู่แล้วจะปรากฎรายชื่อของอุปกรณ์พร้อมทั้ง `Keys` ที่จะใช้เชื่อมต่ออุปกรณ์ IoT กับเว็บไซต์ IoTtweet 
+* ดังนั้น ผู้ใช้งานจะต้องใช้ `UserID` และ `Keys` เพื่อเชื่อมต่ออุปกรณ์กับเว็บไซต์ IoTtweet   
 ![iottweet5](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-05.png)
