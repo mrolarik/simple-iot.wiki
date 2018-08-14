@@ -3,7 +3,8 @@
 ![iottweet1](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-01.png)
 * จากนั้นจะมีข้อความส่งเข้าไปยังอีเมล์ที่ได้สมัครไว้ ให้คลิกที่ `ACTIVATE HERE` เพื่อยืนยันการใช้งาน IoTtweet
 ![iottweet2](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-02.png)
-* 
+* เมื่อคลิกที่ `ACTIVATE HERE` ระบบจะเปิดเว็บบราวเซอร์และเข้าสู่ระบบให้ 
+* สิ่งที่ต้องนำไปใช้ในการเชื่อมต่อระหว่าง `NodeMCU` และ `Raspberry Pi` อย่างแรกคือ **UserID** ซึ่งเป็นตัวเลขทั้งหมด 6 จำนวน
 ![iottweet3](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-03.png)
 *
 ![iottweet4](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-04.png)
