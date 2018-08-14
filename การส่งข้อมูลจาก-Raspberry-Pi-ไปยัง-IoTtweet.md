@@ -68,7 +68,8 @@ while(True):
   time.sleep(3)
 ```
 * จากตัวอย่างได้กำหนดการส่งข้อมูลไปยัง IoTtweet คือ `slot0, slot1, tw` และ `twpb`  
+* ขั้นตอนต่อไปคือการสร้าง dashboard ในเว็บ IoTtweet  
+* การสร้าง dashboard สามารถอ่านเพิ่มเติมได้จากลิงก์ [การส่งข้อมูลจาก NodeMCU ไปยัง IoTtweet เพื่อแสดงใน dashboard](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลจาก-NodeMCU-ไปยัง-IoTtweet-เพื่อแสดงใน-dashboard)
 
 ![sending from RPi](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-rpi-dashboard-01.png)
 
-* การสร้าง dashboard สามารถอ่านเพิ่มเติมได้จากลิงก์ [การส่งข้อมูลจาก NodeMCU ไปยัง IoTtweet เพื่อแสดงใน dashboard](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลจาก-NodeMCU-ไปยัง-IoTtweet-เพื่อแสดงใน-dashboard)
