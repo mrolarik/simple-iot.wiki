@@ -1,8 +1,8 @@
-* การสมัครสมาชิก IoTtweet สามารถเข้าไปที่เว็บไซต์ `https://www.iottweet.com`
+* การสมัครสมาชิก IoTtweet สามารถเข้าไปที่เว็บไซต์ `https://www.iottweet.com` จากนั้นให้คลิกที่เมนู *SIGN UP* เพื่อเข้าสู่หน้าสมัครสมาชิก  
 ![iottweet1](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-01.png)
-*
+* ในหน้าสมัครสมาชิกให้กรอกข้อมูลให้ครบถ้วน ได้แก่ Username, Password, Confirm Password, Name และ Email จากนั้นให้เลือกคลิกที่ `i'm not a robot` และสุดท้ายให้คลิกที่ปุ่ม `Create account`  
 ![iottweet2](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-02.png)
-*
+* จากนั้นจะมีข้อความส่งเข้าไปยังอีเมล์ที่ได้สมัครไว้ ให้คลิกที่
 ![iottweet3](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-03.png)
 *
 ![iottweet4](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-04.png)
