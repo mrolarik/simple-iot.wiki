@@ -67,7 +67,21 @@ while(True):
   print(res)
   time.sleep(3)
 ```
+โดยที่
+* `while(True):` จะทำงานไปเรื่อยๆ จนกระทั่งสั่งให้หยุดการทำงาน
+* `slot0 = randint(0,9)` คือการสุ่มตัวเลขระหว่าง 0 ถึง 9
+* `slot1 = randint(0,99)` คือการสุ่มตัวเลขระหว่าง 0 ถึง 99
 * จากตัวอย่างได้กำหนดการส่งข้อมูลไปยัง IoTtweet คือ `slot0, slot1, tw` และ `twpb`  
+
+## การสั่งให้ RPi ทำงาน (Run) 
+* จากนั้นให้เปิดหน้าต่าง Terminal ในเครื่อง RPi และพิมพ์คำสั่ง
+```
+$ python WriteDashboard.py
+``` 
+* โปรแกรมจะทำงานและส่งข้อมูลไปให้ IoTtweet
+
+## สร้าง dashboard
+
 * ขั้นตอนต่อไปคือการสร้าง dashboard ในเว็บ IoTtweet  
 * การสร้าง dashboard สามารถอ่านเพิ่มเติมได้จากลิงก์ [การส่งข้อมูลจาก NodeMCU ไปยัง IoTtweet เพื่อแสดงใน dashboard](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลจาก-NodeMCU-ไปยัง-IoTtweet-เพื่อแสดงใน-dashboard)
 
