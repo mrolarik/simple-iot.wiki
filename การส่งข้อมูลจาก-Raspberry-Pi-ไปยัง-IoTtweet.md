@@ -5,8 +5,9 @@
 ![github rpi](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-rpi-02.png)  
 
 * ไฟล์ที่สำคัญที่ใช้ในการส่งข้อมูลไปยัง IoTtweet คือไฟล์ `IoTtweet.py` ซึ่งเปรียบเสมือน Library ที่ใช้ในการติดต่อระหว่างอุปกรณ์ RPi และเว็บไซต์ IoTtweet 
-* สำหรับไฟล์ `WriteDashboard.py` คือตัวอย่างการเขียนภาษา Python เพื่อส่งข้อมูลไปยัง IoTtweet
-
+* สำหรับไฟล์ `WriteDashboard.py` คือตัวอย่างการเขียนภาษา Python เพื่อส่งข้อมูลไปยัง IoTtweet 
+* ตัวอย่างโปรแกรม `WriteDashboard.py` แสดงดังต่อไปนี้
+  
 ```
 from IoTtweet import *
 
@@ -56,7 +57,7 @@ key = 'YOUR IoT device key'
 while(True):
   slot0 = randint(0,9)
   slot1 = randint(0,99)
-  tw = 'your message'
+  tw = 'sending from RPi'
   twpb = 'your message'
 
   #Send data to IoTtweet dashboard.
@@ -66,4 +67,6 @@ while(True):
   print(res)
   time.sleep(3)
 ```
-* จากตัวอย่างได้กำหนดการส่งข้อมูลไปยัง IoTtweet คือ `slot0, slot1, tw` และ `twpb`
+* จากตัวอย่างได้กำหนดการส่งข้อมูลไปยัง IoTtweet คือ `slot0, slot1, tw` และ `twpb`  
+
+![sending from RPi](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-rpi-dashboard-01.png)
