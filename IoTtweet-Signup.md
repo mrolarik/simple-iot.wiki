@@ -6,7 +6,10 @@
 * เมื่อคลิกที่ `ACTIVATE HERE` ระบบจะเปิดเว็บบราวเซอร์และเข้าสู่ระบบให้ 
 * สิ่งที่ต้องนำไปใช้ในการเชื่อมต่อระหว่าง `NodeMCU` และ `Raspberry Pi` อย่างแรกคือ **UserID** ซึ่งเป็นตัวเลขทั้งหมด 6 จำนวน  
 ![iottweet3](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-03.png)
-* ในกรณีที่เคยสร้าง dashboard ไว้แล้ว และเมื่อคลิกที่เมนู `DASHBOARD` จะปรากฎหน้าจอ dashboard ที่แสดงข้อมูลที่ส่งมาจากอุปกรณ์ IoT   
+* ในกรณีที่เคยสร้าง dashboard ไว้แล้ว และเมื่อคลิกที่เมนู `DASHBOARD` จะปรากฎหน้าจอ dashboard ที่แสดงข้อมูลที่ส่งมาจากอุปกรณ์ IoT  
+* หากเป็น `UserID` ใหม่ที่เพิ่งสมัครจะไม่ปรากฎในส่วนนี้  
+* ให้คลิกที่ปุ่ม `My IoT garage` เพื่อเข้าไปยังหน้าที่ลงทะเบียน (Register) อุปกรณ์ IOT โดยจะสามารถสร้างได้สูงสุด 10 อุปกรณ์ (Device)   
+* ห
 ![iottweet4](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-04.png)
 *
 ![iottweet5](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-05.png)
