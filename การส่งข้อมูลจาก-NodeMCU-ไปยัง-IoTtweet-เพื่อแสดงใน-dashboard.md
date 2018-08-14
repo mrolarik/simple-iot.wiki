@@ -52,3 +52,17 @@ void loop() {
   String response = myiot.WriteDashboard(userid,key,data0,data1,data2,data3,private_tweet,public_tweet);
 ```
 * คือการส่งข้อมูลไปยังเว็บ IoTtweet เพื่อนำไปแสดงใน dashboard  
+
+## Verify และ Upload
+
+* จากตัวอย่างโปรแกรมข้างต้น เมื่อกำหนด `userid`, `key`, `ssid`, `password` เสร็จเรียบร้อยให้กดที่ปุ่ม `Verify` เพื่อตรวจสอบข้อผิดพลาด (Error) ที่อาจจะเกิดขึ้น  
+* จากนั้นให้เชื่อมต่อ `NodeMcu` เข้ากับเครื่องคอมพิวเตอร์ และกดที่ปุ่ม `Upload` เพื่ออัพโหลดโปรแกรมเข้าไปยัง `NodeMCU` รอจนกระทั่งจะโหลดครบ 100%
+
+## สร้าง dashboard ในเว็บ IoTtweet  
+*    
+![dashboard1](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-01.png)   
+*    
+![dashboard2](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-02.png)
+*    
+![dashboard3](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-03.png)
+
