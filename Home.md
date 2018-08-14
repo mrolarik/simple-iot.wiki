@@ -55,7 +55,7 @@
 * [การส่งข้อความ LINE Notify](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อความ-Line-Notify-ด้วยภาษา-Python)
 * [การประยุกต์ใช้ LINE Notify กับ PIR Sensor](https://github.com/mrolarik/simple-iot/wiki/การประยุกต์ใช้-LINE-Notify-กับ-PIR-Sensor)
   
-### Dashboard
-* [iottweet](https://github.com/mrolarik/simple-iot/wiki/iottweet-dashboard)
+### IoTtweet Free IoT Dashboard
+* [iottweet signup](https://github.com/mrolarik/simple-iot/wiki/iottweet-dashboard)
 
 http://www.pibakery.org/about.html  
