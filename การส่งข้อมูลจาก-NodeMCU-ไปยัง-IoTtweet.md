@@ -21,4 +21,5 @@
 ## การเรียกใช้ตัวอย่างการส่งข้อมูลไปยัง IoTtweet  
 * สามารถเรียกดูตัวอย่างการใช้งาน `IoTtweet` ได้โดยเปิดโปรแกรม `Arduino` และเลือกที่เมนู `File>Examples/IoTtweet>WriteToDashboard` โดยอย่างดังกล่าวแสดงการส่งข้อมูลไปยังเว็บ IoTtweet  
 ![Example IoTtweet](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-03.png)  
+* จากนั้นโปรแกรมจะแสดงตัวอย่างของการใช้งานของ IoTtweet  
 ![Example file](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-04.png)   
