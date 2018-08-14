@@ -58,6 +58,6 @@
 ### IoTtweet Free IoT Dashboard
 * [สมัครสมาชิกเพื่อใช้งาน IoTtweet](https://github.com/mrolarik/simple-iot/wiki/IoTtweet-Signup)
 * [การติดตั้ง Library ของ IoTtweet](https://github.com/mrolarik/simple-iot/wiki/การติดตั้ง-Library-ของ-IoTtweet)
-* [การส่งข้อมูลจาก NodeMCU ไปยัง IoTtweet](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลจาก-NodeMCU-ไปยัง-IoTtweet) 
+* [การส่งข้อมูลจาก NodeMCU ไปยัง IoTtweet เพื่อแสดงใน dashboard](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลจาก-NodeMCU-ไปยัง-IoTtweet-เพื่อแสดงใน-dashboard) 
 
 http://www.pibakery.org/about.html  
