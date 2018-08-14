@@ -60,9 +60,9 @@ void loop() {
 
 ## สร้าง dashboard ในเว็บ IoTtweet  
 *    
-![dashboard1](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-01.png)   
+![dashboard1](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-dashboard-01.png)   
 *    
-![dashboard2](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-02.png)
+![dashboard2](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-dashboard-02.png)
 *    
-![dashboard3](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-03.png)
+![dashboard3](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-dashboard-03.png)
 
