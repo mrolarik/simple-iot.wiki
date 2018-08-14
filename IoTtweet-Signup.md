@@ -13,5 +13,5 @@
 * ในกรณีที่มีอุปกรณ์อยู่แล้วจะปรากฎรายชื่อของอุปกรณ์พร้อมทั้ง `Keys` ที่จะใช้เชื่อมต่ออุปกรณ์ IoT กับเว็บไซต์ IoTtweet 
 * ดังนั้น ผู้ใช้งานจะต้องใช้ `UserID` และ `Keys` เพื่อเชื่อมต่ออุปกรณ์กับเว็บไซต์ IoTtweet   
 ![iottweet5](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-05.png)
-* หากต้องการเพิ่มอุปกรณ์ใหม่เข้าไปใช้งานให้เลื่อนลงมาด้านล่างสุด จะพบกับฟอร์มให้กรอกข้อมูล `Add your IoT device` พร้อมกับให้กรอกข้อมูล 2 ส่วน ได้แก่ `Input your Thingname` ซึ่งให้กรอกชื่อเรียกอุปกรณ์ IoT และ `IoT model` คืออุปกรณ์ IoT ที่ใช้งาน เช่น NodeMCU หรือ Raspberry Pi 
+* หากต้องการเพิ่มอุปกรณ์ใหม่เข้าไปใช้งานให้เลื่อนลงมาด้านล่างสุด จะพบกับฟอร์มให้กรอกข้อมูล `Add your IoT device` พร้อมกับให้กรอกข้อมูล 2 ส่วน ได้แก่ `Input your Thingname` ซึ่งให้กรอกชื่อเรียกอุปกรณ์ IoT และ `IoT model` คืออุปกรณ์ IoT ที่ใช้งาน เช่น NodeMCU หรือ Raspberry Pi และระบบจะสร้าง `Keys` ให้อัตโนมัติ สุดท้ายกดที่ปุ่ม `Add` เพื่อเพิ่มอุปกรณ์  
 ![iottweet5](https://github.com/mrolarik/simple-iot/blob/master/img/iottweet-image/iottweet-web-06.png)
