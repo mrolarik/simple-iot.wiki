@@ -57,7 +57,7 @@
 ### Web Server
 * [ติดตั้ง Apache Webserver](https://github.com/mrolarik/simple-iot/wiki/Apache---Web-Server)  
 * [ติดตั้ง phpmyadmin](https://github.com/mrolarik/simple-iot/wiki/Install-phpmyadmin-on-Ubuntu)
-* [การใช้งาน phpmyadmin เบื้องต้น](https://github.com/mrolarik/simple-iot/wiki/การใช้งาน-phpmyadmin-เบื้องต้น)
+* [การใช้งาน phpmyadmin เบื้องต้นสำหรับสร้าง database และ table](https://github.com/mrolarik/simple-iot/wiki//การใช้งาน-phpmyadmin-เบื้องต้น-สำหรับสร้าง-database-และ-table)
   
 ### IoTtweet Free IoT Dashboard
 * [สมัครสมาชิกเพื่อใช้งาน IoTtweet](https://github.com/mrolarik/simple-iot/wiki/IoTtweet-Signup)
