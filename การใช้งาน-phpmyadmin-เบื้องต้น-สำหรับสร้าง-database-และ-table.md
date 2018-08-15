@@ -20,3 +20,6 @@
 
 * หากต้องการที่จะเพิ่มข้อมูลให้สังเกตที่เมนูและเลือกที่ `Insert` เพื่อเพิ่มข้อมูลลงไปในตารางที่ได้สร้างขึ้น    
 ![phpmyadmin6](https://github.com/mrolarik/simple-iot/blob/master/img/phpmyadmin-image/phpmyadmin-06.png)
+
+* จากตัวอย่าง ทำการสร้างฐานข้อมูลชื่อ `iot_device` โดยมีจำนวน 1 ตารางคือ `iot` ซึ่งในตาราง iot ประกอบด้วย 3 attribute (iot_name, iot_value1, iot_value2) 
+* ขั้นตอนต่อไปจึงสามารถเขียนโปรแกรมเมื่อติดต่อฐานข้อมูล และเพิ่มลบแก้ไขข้อมูล
