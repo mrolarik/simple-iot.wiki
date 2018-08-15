@@ -91,3 +91,6 @@ print(mycursor.rowcount, "record inserted.")
 $ python connect_mysql.py
 ```
 ผลลัพธ์ที่ได้ `(1, 'record inserted.')`
+
+* จากนั้นสามารถเปิดเข้าไปยัง `phpmyadmin` เพื่อตรวจสอบข้อมูลที่เพิ่มเข้าไป
+![add data](https://github.com/mrolarik/simple-iot/blob/master/img/phpmyadmin-image/phpmyadmin-07.png)
