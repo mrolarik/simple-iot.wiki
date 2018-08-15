@@ -41,7 +41,6 @@
 * [tmux - terminal-multiplexer](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)
 * [Nano Editor](https://github.com/mrolarik/simple-iot/wiki/GNU-nano)
 * [top - show current process running](https://github.com/mrolarik/simple-iot/wiki/Top---Show-Current-Running-Process)
-* [Apache - Webserver](https://github.com/mrolarik/simple-iot/wiki/Apache---Web-Server)
 * [สั่งให้โปรแกรมทำงานขณะที่เปิดเครื่อง Linux](https://github.com/mrolarik/simple-iot/wiki/Run-a-Program-at-Linux-Startup)
 * [สร้าง bash script](https://github.com/mrolarik/simple-iot/wiki/bash-script-(.sh))
 
@@ -54,6 +53,11 @@
 * [การส่งข้อมูลระหว่าง Client และ Server ผ่าน MQTT Broker](https://github.com/mrolarik/simple-iot/wiki/MQTT-(Message-Queue-Telemetry-Transport))
 * [การส่งข้อความ LINE Notify](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อความ-Line-Notify-ด้วยภาษา-Python)
 * [การประยุกต์ใช้ LINE Notify กับ PIR Sensor](https://github.com/mrolarik/simple-iot/wiki/การประยุกต์ใช้-LINE-Notify-กับ-PIR-Sensor)
+
+### Web Server
+* [ติดตั้ง Apache Webserver](https://github.com/mrolarik/simple-iot/wiki/Apache---Web-Server)  
+* [ติดตั้ง phpmyadmin](https://github.com/mrolarik/simple-iot/wiki/Install-phpmyadmin-on-Ubuntu)
+
   
 ### IoTtweet Free IoT Dashboard
 * [สมัครสมาชิกเพื่อใช้งาน IoTtweet](https://github.com/mrolarik/simple-iot/wiki/IoTtweet-Signup)
