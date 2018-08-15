@@ -35,5 +35,15 @@ $ sudo service apache2 restart
 $ sudo systemctl restart apache2
 ```
 
+## ทดสอบการทำงานของ phpmyadmin
+* การทดสอบการทำงานของ `phpmyadmin` ให้เปิดเว็บบราวเซอร์และพิมพ์หมายเลข `ip address` แล้วตามด้วย `phpmyadmin` เช่น
+```
+http://192.168.1.55/phpmyadmin
+```
+![phpmyadmin](https://github.com/mrolarik/simple-iot/blob/master/img/phpmyadmin-image/phpmyadmin-01.png)
+
+* ข้อดีของการพิมพ์หมายเลข `ip address` ลงไปในช่อง url ก็คือสามารถที่จะเรียกจากเครื่องใดในเน็ตเวิร์กก็ได้ แต่หากใช้ `localhost/phpmyadmin` จะสามารถเรียกได้จากเครื่องที่ติดตั้งเท่านั้น
+
+
 ### รายละเอียดเพิ่มเติม
 * https://medium.com/@sahakornb/การติดตั้ง-apache-php-mysql-phpmyadmin-บน-ubuntu-16-04-only-e6cf7b0c278a
