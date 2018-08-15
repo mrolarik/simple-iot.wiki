@@ -12,11 +12,11 @@
 * จากนั้นกรอกที่ช่อง `Database name` และคลิกที่ปุ่ม `Create`    
 ![phpmyadmin3](https://github.com/mrolarik/simple-iot/blob/master/img/phpmyadmin-image/phpmyadmin-03.png)
 
-*    
+* ระบบจะให้สร้างตาราง (Create table) ให้พิมพ์ชื่อตารางลงไปในช่อง `Name` และกำหนดจำนวนของ columns ซึ่งก็คือ `attribute` เมื่อกำหนดเสร็จเรียบร้อยให้คลิกที่ปุ่ม `Go`   
 ![phpmyadmin4](https://github.com/mrolarik/simple-iot/blob/master/img/phpmyadmin-image/phpmyadmin-04.png)
 
-*    
+* จากนั้นจะปรากฎตัวอย่างดังหน้าจอต่อไปนี้    
 ![phpmyadmin5](https://github.com/mrolarik/simple-iot/blob/master/img/phpmyadmin-image/phpmyadmin-05.png)
 
-*    
+* หากต้องการที่จะเพิ่มข้อมูลให้สังเกตที่เมนูและเลือกที่ `Insert` เพื่อเพิ่มข้อมูลลงไปในตารางที่ได้สร้างขึ้น    
 ![phpmyadmin6](https://github.com/mrolarik/simple-iot/blob/master/img/phpmyadmin-image/phpmyadmin-06.png)
