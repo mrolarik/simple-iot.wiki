@@ -65,3 +65,28 @@ sudo apt-get install remmina remmina-plugin-rdp libfreerdp-plugins-standard
 
 
 ### การติดตั้งโปรแกรมและใช้งาน `rdesktop`
+
+* การติดตั้งโปรแกรม `rdesktop` ให้ติดตั้งที่เครื่อง Client สามารถทำได้โดย
+```
+$ sudo apt-get install rdesktop
+```
+
+* เมื่อติดตั้งเสร็จเรียบร้อยสามารถใช้งานโดยพิมพ์คำสั่ง ดังต่อไปนี้
+```
+$ rdesktop <ip address>
+``
+โดยที่ `<ip address>` หมายถึงหมายเลข ip address ของเครื่อง Server ที่ต้องการ remote desktop ไปใช้งาน 
+
+* จากนั้นจะปรากฎหน้าต่างให้พิมพ์ `username` และ `password` และให้คลิกทีปุ่่ม `ok`
+![rdesktop](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/rdesktop-01.png)  
+
+* โปรแกรม rdesktop จะเชื่อมต่อไปยังเครื่อง server
+![rdesktop server](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/rdesktop-02.png)
+
+* เมื่อเชื่อมต่อสำเร็จจะแสดงดังหน้าจอต่อไปนี้
+![rdesktop 1](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/rdesktop-03.png)  
+โดยที่หน้าจอจะไม่สามารถปรับเปลี่ยนขนาดให้เล็กลง หรือใหญ่ขึ้นได้ หากต้องการให้หน้าจอมีขนาดใหญ่ขึ้นสามารถกำหนดขนาดของ `window` ด้วยคำสั่งดังนี้
+```
+$ rdesktop -g 1280x800 <ip address> 
+```
+* จากตัวอย่างกำหนดให้ window มีขนาด 1280x800
