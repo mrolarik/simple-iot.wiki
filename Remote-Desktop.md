@@ -53,12 +53,15 @@ sudo apt-get install remmina remmina-plugin-rdp libfreerdp-plugins-standard
 * จากนั้นให้เปิดโปรแกรม `remmina` ที่เครื่อง Client โปรแกรม remmina จะปรากฎดังต่อไปนี้
 ![remmina](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/remmina-01.png)
   
-* จากโปรแกรม `remmina` ให้เลือกโปรโตคอล `rdp` และพิมพ์หมายเลข `ip address` ของเครื่อง `Server ที่ต้องการ `remote` และให้กดที่ปุ่ม `connect` จากนั้นจะปรากฎหน้าจอให้ `Login` เข้าสู่เครื่อง `Server`  
-![remmina login](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/remmina-02.png)
+* จากโปรแกรม `remmina` ให้เลือกโปรโตคอล `rdp` และพิมพ์หมายเลข `ip address` ของเครื่อง `Server ที่ต้องการ `remote` และให้กดที่ปุ่ม `connect` จากนั้นจะปรากฎหน้าจอให้ `Login` เข้าสู่เครื่อง `Server`    
+![remmina login](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/remmina-02.png)  
    
 * จากหน้าจอข้างต้น ให้พิมพ์ `username` และ `password` ของเครื่อง Server ที่ต้องการ `remote` และคลิกที่ปุ่ม `ok`
 * โปรแกรมจะเชื่อมต่อไปยังเครื่อง `server`
-![remmina3](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/remmina-03.png)
+![remmina3](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/remmina-03.png)  
   
-* เมื่อเชื่อมต่อเสร็จจะปรากฎหน้าจอโปรแกรม Linux โดยที่จะไม่เหมือนกับ `Linux` ที่ได้ติดตั้งลงไปบนเครื่อง `server` เนื่องจากใช้ kernel ที่แสดงผลคือ `xfce4` หน้าจอที่ปรากฎแสดงดังต่อไปนี้
-![remmina4](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/remmina-04.png)
+* เมื่อเชื่อมต่อเสร็จจะปรากฎหน้าจอโปรแกรม Linux โดยที่จะไม่เหมือนกับ `Linux` ที่ได้ติดตั้งลงไปบนเครื่อง `server` เนื่องจากใช้ kernel ที่แสดงผลคือ `xfce4` หน้าจอที่ปรากฎแสดงดังต่อไปนี้  
+![remmina4](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/remmina-04.png)  
+
+
+### การติดตั้งโปรแกรมและใช้งาน `rdesktop`
