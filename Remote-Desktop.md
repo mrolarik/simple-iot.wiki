@@ -86,6 +86,7 @@ $ rdesktop <ip address>
 
 * เมื่อเชื่อมต่อสำเร็จจะแสดงดังหน้าจอต่อไปนี้
 ![rdesktop 1](https://github.com/mrolarik/simple-iot/blob/master/img/remote-desktop-image/rdesktop-03.png)  
+
 โดยที่หน้าจอจะไม่สามารถปรับเปลี่ยนขนาดให้เล็กลง หรือใหญ่ขึ้นได้ หากต้องการให้หน้าจอมีขนาดใหญ่ขึ้นสามารถกำหนดขนาดของ `window` ด้วยคำสั่งดังนี้
 
 ```
