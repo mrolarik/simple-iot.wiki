@@ -74,7 +74,7 @@ $ sudo apt-get install rdesktop
 * เมื่อติดตั้งเสร็จเรียบร้อยสามารถใช้งานโดยพิมพ์คำสั่ง ดังต่อไปนี้
 ```
 $ rdesktop <ip address>
-``
+```
 
 โดยที่ `<ip address>` หมายถึงหมายเลข ip address ของเครื่อง Server ที่ต้องการ remote desktop ไปใช้งาน 
 
