@@ -31,6 +31,7 @@
 * [การควบคุม Raspberry Pi ผ่าน ssh](https://github.com/mrolarik/simple-iot/wiki/การควบคุม-Raspberry-Pi-ผ่าน-ssh)  
 * [การควบคุม Raspberry Pi ผ่านโปรแกรม MobaXterm](https://github.com/mrolarik/simple-iot/wiki/การควบคุม-Raspberry-Pi-ผ่านโปรแกรม-MobaXterm-บน-Windows)
 * [การควบคุม Raspberry Pi ผ่าน puTTY](https://github.com/mrolarik/simple-iot/wiki/การควบคุม-Raspberry-Pi-ผ่าน-puTTY)
+* [การ remote desktop](https://github.com/mrolarik/simple-iot/wiki/Remote-Desktop)
 
 ### File Transfer - การโอนย้ายไฟล์
 * [FileZilla Server](https://github.com/mrolarik/simple-iot/wiki/FileZilla-FTP-Server-in-Ubuntu-Linux)
