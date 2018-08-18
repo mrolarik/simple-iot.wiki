@@ -72,5 +72,6 @@
 * [สร้าง Application (APPID) เพื่อใช้กับอุปกรณ์ IoT](https://github.com/mrolarik/simple-iot/wiki/สร้าง-Application-(APPID)-เพื่อใช้กับอุปกรณ์-IoT)
 * [สร้าง Freeboards สำหรับแสดงผลแบบ dashboard](https://github.com/mrolarik/simple-iot/wiki/สร้าง-Freeboards-สำหรับแสดงผลแบบ-dashboard)
 * [การเขียนโปรแกรมภาษา Python เพื่อส่งข้อมูลไปยัง NETPIE](https://github.com/mrolarik/simple-iot/wiki/การเขียนโปรแกรมภาษา-Python-เพื่อส่งข้อมูลไปยัง-NETPIE)
+* [การสร้างบานหน้าต่าง (ADD PANE) เพื่อแสดงข้อมูล](https://github.com/mrolarik/simple-iot/wiki/การสร้างบานหน้าต่าง-(ADD-PANE)-เพื่อแสดงข้อมูล)
 
 http://www.pibakery.org/about.html  
