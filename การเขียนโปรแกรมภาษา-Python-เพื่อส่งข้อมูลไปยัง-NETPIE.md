@@ -1,5 +1,6 @@
 ## เขียนโปรแกรม Python เพื่อส่งข้อมูลไปยังเซิร์ฟเวอร์ของ NETPIE
 
+การเขียนโปรแกรมด้วยภาษา Python เพื่อส่งข้อมูลไปยัง NETPIE นั้นจะต้องติดตั้งไลบรารี่ (Library) ที่ชื่อว่า `Microgear` สามารถอ่านข้อมูลเพิ่มเติมได้จากลิงก์ [Microgear-python](https://github.com/netpieio/microgear-python)
 ### ติดตั้งโปรแกรม microgear
 
 ### ตัวอย่างโปรแกรม
