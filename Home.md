@@ -67,4 +67,9 @@
 * [การส่งข้อมูลจาก NodeMCU ไปยัง IoTtweet เพื่อแสดงใน dashboard](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลจาก-NodeMCU-ไปยัง-IoTtweet-เพื่อแสดงใน-dashboard) 
 * [การส่งข้อมูลจาก Raspberry Pi ไปยัง IoTtweet เพื่อแสดงใน dashboard](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลจาก-Raspberry-Pi-ไปยัง-IoTtweet) 
 
+### NETPIE Freeboards
+* [สมัครสมาชิกเพื่อใช้งาน NETPIE]()
+* [สร้าง Application (APPID) เพื่อใช้กับอุปกรณ์ IoT]()
+* [สร้าง Freeboards เพื่อสร้าง dashboard สำหรับแสดงผล]()
+
 http://www.pibakery.org/about.html  
