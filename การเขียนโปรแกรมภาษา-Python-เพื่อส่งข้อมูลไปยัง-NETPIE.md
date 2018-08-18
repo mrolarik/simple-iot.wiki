@@ -147,5 +147,3 @@ Now I am connected with netpie
 /SFM/gearname/smartFarm 32,84
 ```
 หากต้องการหยุดการทำงานของโปรแกรมให้กดปุ่ม `ctrl+c`
-
-## การสร้างบานหน้าต่าง (ADD PANE) เพื่อแสดงข้อมูล
