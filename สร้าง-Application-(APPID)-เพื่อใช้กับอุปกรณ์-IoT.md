@@ -27,5 +27,5 @@
 * เมื่อคลิกที่ปุ่ม `CREATE` จะปรากฎรายชื่อ `key` ในส่วนของ `APPLICATION KEY` โดยในตัวอย่างได้กำหนดชื่อของ APPLICATION KEY คือ `SFMKey`  
 ![key-03](https://github.com/mrolarik/simple-iot/blob/master/img/netpie-image/netpie-key-12.png)
 
-* ขั้นตอนต่อมาให้คลิกที่ `key` ที่เพิ่มสร้าง `SFMKey` ระบบจะแสดงรายชื่อของ `Key` และ `Secret` ซึ่งจะต้องคัดลอกข้อมูล `key` และ `secret` ไว้ใช้ในการสร้าง `Freeboards` ต่อไป    
+* ขั้นตอนต่อมาให้คลิกที่ `key` ชื่อ `SFMKey` ที่เพิ่งสร้าง ระบบจะแสดงรายชื่อของ `Key` และ `Secret` ซึ่งจะต้องคัดลอกข้อมูล `key` และ `secret` ไว้ใช้ในการสร้าง `Freeboards` ต่อไป    
 ![key-04](https://github.com/mrolarik/simple-iot/blob/master/img/netpie-image/netpie-key-13.png)
