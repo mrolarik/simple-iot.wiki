@@ -32,7 +32,41 @@ Successfully installed httplib2-0.9.2 microgear-1.1.3 oauth2-1.9.0.post1 paho-mq
 * โดยไลบรารี่ที่ถูกติดตั้งมาพร้อมกับ `microgear` ประกอบด้วย `paho-mqtt, httplib2, oauth2, requests, microgear`
 
 ### ตัวอย่างโปรแกรม
+ตัวอย่างของโปรแกรมที่ใช้สำหรับส่งข้อมูลไปยัง NETPIE สามารถเข้าไปดูได้จากลิงก์ `https://github.com/netpieio/microgear-python/blob/master/examples/basic.py`  
+![example](https://github.com/mrolarik/simple-iot/blob/master/img/netpie-image/netpie-microgear-example-01.png)  
 
+```
+import microgear.client as microgear
+import time
+import logging
+
+appid = <appid>
+gearkey = <gearkey>
+gearsecret =  <gearsecret>
+
+microgear.create(gearkey,gearsecret,appid,{'debugmode': True})
+
+def connection():
+    logging.info("Now I am connected with netpie")
+
+def subscription(topic,message):
+    logging.info(topic+" "+message)
+
+def disconnect():
+    logging.debug("disconnect is work")
+
+microgear.setalias("doraemon")
+microgear.on_connect = connection
+microgear.on_message = subscription
+microgear.on_disconnect = disconnect
+microgear.subscribe("/mails")
+microgear.connect(False)
+
+while True:
+	if(microgear.connected):
+		microgear.chat("doraemon","Hello world."+str(int(time.time())))
+time.sleep(3)
+```
 
 
 ### การรันโปรแกรมเพื่อส่งข้อมูลไปยังเซิร์ฟเวอร์ของ NETPIE
