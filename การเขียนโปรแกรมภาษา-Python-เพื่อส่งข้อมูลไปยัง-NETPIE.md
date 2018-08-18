@@ -1,7 +1,35 @@
 ## เขียนโปรแกรม Python เพื่อส่งข้อมูลไปยังเซิร์ฟเวอร์ของ NETPIE
 
-การเขียนโปรแกรมด้วยภาษา Python เพื่อส่งข้อมูลไปยัง NETPIE นั้นจะต้องติดตั้งไลบรารี่ (Library) ที่ชื่อว่า `Microgear` สามารถอ่านข้อมูลเพิ่มเติมได้จากลิงก์ [Microgear-python](https://github.com/netpieio/microgear-python)
-### ติดตั้งโปรแกรม microgear
+การเขียนโปรแกรมด้วยภาษา Python เพื่อส่งข้อมูลไปยัง NETPIE นั้นจะต้องติดตั้งไลบรารี่ (Library) ที่ชื่อว่า `Microgear` สามารถอ่านข้อมูลเพิ่มเติมได้จากลิงก์ [Microgear-python](https://github.com/netpieio/microgear-python) โดยวิธีการติดตั้งสามารถทำได้ดังนี้  
+
+### ติดตั้งโปรแกรม Microgear
+* สำหรับการติดตั้งไลบรารี่ของ `Microgear` สามารถทำได้โดยเปิด Terminal เพื่อพิมพ์คำสั่ง ดังต่อไปนี้
+```
+$ sudo pip install microgear
+```
+จากนั้นไลบรารี่จะถูกติดตั้งลงเครื่องคอมพิวเตอร์ มีผลลัพธ์การติดตั้งดังนี้
+```
+Collecting microgear
+  Downloading microgear-1.1.3.zip
+Collecting paho-mqtt (from microgear)
+  Downloading paho-mqtt-1.1.tar.gz (41kB)
+    100% |████████████████████████████████| 45kB 274kB/s 
+Collecting oauth2 (from microgear)
+  Downloading oauth2-1.9.0.post1-py2.py3-none-any.whl
+Collecting requests (from microgear)
+  Downloading requests-2.7.0-py2.py3-none-any.whl (470kB)
+    100% |████████████████████████████████| 471kB 231kB/s 
+Collecting httplib2 (from oauth2->microgear)
+  Downloading httplib2-0.9.2.tar.gz (205kB)
+    100% |████████████████████████████████| 208kB 332kB/s 
+Installing collected packages: paho-mqtt, httplib2, oauth2, requests, microgear
+  Running setup.py install for paho-mqtt
+  Running setup.py install for httplib2
+  Running setup.py install for microgear
+Successfully installed httplib2-0.9.2 microgear-1.1.3 oauth2-1.9.0.post1 paho-mqtt-1.1 requests-2.7.0
+```
+
+* โดยไลบรารี่ที่ถูกติดตั้งมาพร้อมกับ `microgear` ประกอบด้วย `paho-mqtt, httplib2, oauth2, requests, microgear`
 
 ### ตัวอย่างโปรแกรม
 
