@@ -70,6 +70,6 @@
 ### NETPIE Freeboards
 * [สมัครสมาชิกเพื่อใช้งาน NETPIE](https://github.com/mrolarik/simple-iot/wiki/สมัครสมาชิกเพื่อใช้งาน-NETPIE)
 * [สร้าง Application (APPID) เพื่อใช้กับอุปกรณ์ IoT](https://github.com/mrolarik/simple-iot/wiki/สร้าง-Application-(APPID)-เพื่อใช้กับอุปกรณ์-IoT)
-* [สร้าง Freeboards เพื่อสร้าง dashboard สำหรับแสดงผล]()
+* [สร้าง Freeboards เพื่อสร้าง dashboard สำหรับแสดงผล](https://github.com/mrolarik/simple-iot/wiki/สร้าง-Freeboards-เพื่อสร้าง-dashboard-สำหรับแสดงผล)
 
 http://www.pibakery.org/about.html  
