@@ -67,6 +67,14 @@ while True:
 		microgear.chat("doraemon","Hello world."+str(int(time.time())))
 time.sleep(3)
 ```
+* สิ่งที่สำคัญที่จะทำให้ NETPIE รับและแสดงผลข้อมูลในส่วนของ Freeboards ได้ถูกต้องคือ
+```
+appid = <appid>
+gearkey = <gearkey>
+gearsecret =  <gearsecret>
+```
+* โดย `appid, gearkey, gearsecret` ดูได้จากในส่วนของ `applications` โดยเปิดเว็บไซต์ NETPIE และเลือกที่เมนู `RESOURCES>APPLICATIONS` จากนั้นเลือก Application ที่ต้องการใช้งาน และคลิกที่ `key` ที่กำหนดไว้
+* สามารถอ่านรายละเอียดเพิ่มเติมได้จากลิงก์ [สร้าง Application (APPID) เพื่อใช้กับอุปกรณ์ IoT](https://github.com/mrolarik/simple-iot/wiki/สร้าง-Application-(APPID)-เพื่อใช้กับอุปกรณ์-IoT)
 
 
 ### การรันโปรแกรมเพื่อส่งข้อมูลไปยังเซิร์ฟเวอร์ของ NETPIE
