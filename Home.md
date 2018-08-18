@@ -71,6 +71,6 @@
 * [สมัครสมาชิกเพื่อใช้งาน NETPIE](https://github.com/mrolarik/simple-iot/wiki/สมัครสมาชิกเพื่อใช้งาน-NETPIE)
 * [สร้าง Application (APPID) เพื่อใช้กับอุปกรณ์ IoT](https://github.com/mrolarik/simple-iot/wiki/สร้าง-Application-(APPID)-เพื่อใช้กับอุปกรณ์-IoT)
 * [สร้าง Freeboards สำหรับแสดงผลแบบ dashboard](https://github.com/mrolarik/simple-iot/wiki/สร้าง-Freeboards-สำหรับแสดงผลแบบ-dashboard)
-* [การเขียนโปรแกรมภาษา Python เพื่อส่งข้อมูลไปยัง NETPIE]((https://github.com/mrolarik/simple-iot/wiki/การเขียนโปรแกรมภาษา-Python-เพื่อส่งข้อมูลไปยัง-NETPIE)
+* [การเขียนโปรแกรมภาษา Python เพื่อส่งข้อมูลไปยัง NETPIE](https://github.com/mrolarik/simple-iot/wiki/การเขียนโปรแกรมภาษา-Python-เพื่อส่งข้อมูลไปยัง-NETPIE)
 
 http://www.pibakery.org/about.html  
