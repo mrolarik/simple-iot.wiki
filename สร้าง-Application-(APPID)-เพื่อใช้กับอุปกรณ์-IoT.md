@@ -18,14 +18,14 @@
 
 ## สร้าง Appliaction Key 
 จากนั้นจะต้องสร้าง `APPLICATION KEY` เพื่อใช้เป็น `key` สำหรับตรวจสอบการรับส่งข้อมูลจากอุปกรณ์ IoT 
-* โดยในส่วนของ `APPLICATION KEY` ให้คลิกที่ปุ่ม `กากบาท` จากนั้นจะมีหน้าต่าง pop up ปรากฎขึ้น ให้พิมพ์ชื่อของ `application key` และเลือก `type` ของ key โดยให้เลือก `Device Key` สุดท้ายคลิกที่ปุ่ม `CREATE`  
+* โดยในส่วนของ `APPLICATION KEY` ให้คลิกที่ปุ่ม `กากบาท` จากนั้นจะมีหน้าต่าง pop up ปรากฎขึ้น  
 ![key-01](https://github.com/mrolarik/simple-iot/blob/master/img/netpie-image/netpie-key-10.png)
 
-* เมื่อคลิกที่ปุ่ม `CREATE` จะปรากฎรายชื่อ `key` ในส่วนของ `APPLICATION KEY` โดยในตัวอย่างได้ชื่อของ APPLICATION KEY คือ `SFMKey`  
+* เมื่อมีหน้าต่าง pop up ปรากฎให้พิมพ์ชื่อของ `application key` และเลือก `type` ของ key โดยให้เลือก `Device Key` สุดท้ายคลิกที่ปุ่ม `CREATE` 
 ![key-02](https://github.com/mrolarik/simple-iot/blob/master/img/netpie-image/netpie-key-11.png)
 
-* ขั้นตอนต่อมาให้คลิกที่ `key` ที่เพิ่มสร้าง `SFMKey` ระบบจะแสดงรายชื่อของ `Key` และ `Secret` ซึ่งจะต้องคัดลอกข้อมูล `key` และ `secret` ไว้ใช้ในการสร้าง `Freeboards` ต่อไป  
+* เมื่อคลิกที่ปุ่ม `CREATE` จะปรากฎรายชื่อ `key` ในส่วนของ `APPLICATION KEY` โดยในตัวอย่างได้ชื่อของ APPLICATION KEY คือ `SFMKey`  
 ![key-03](https://github.com/mrolarik/simple-iot/blob/master/img/netpie-image/netpie-key-12.png)
 
-*  
+* ขั้นตอนต่อมาให้คลิกที่ `key` ที่เพิ่มสร้าง `SFMKey` ระบบจะแสดงรายชื่อของ `Key` และ `Secret` ซึ่งจะต้องคัดลอกข้อมูล `key` และ `secret` ไว้ใช้ในการสร้าง `Freeboards` ต่อไป    
 ![key-04](https://github.com/mrolarik/simple-iot/blob/master/img/netpie-image/netpie-key-13.png)
