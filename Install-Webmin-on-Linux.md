@@ -75,25 +75,24 @@ Processing triggers for ureadahead (0.100.0-20) ...
 https://your_domain:10000
 ```
 โดย 
-* https ทำงานบน https
+* https (http secure) ทำงานบน http ที่มีความปลอดภัยเพิ่มขึ้น 
 * your_domain หมายถึงหมายเลข `ip address` ของเครื่องเซิร์ฟเวอร์ หรือชื่อ domain เช่น `it.msu.ac.th` 
-* :10000 port ที่ใช้ห้ตามด้วยชื่อพอร์ท (port) โดย webmin จะทำงานบนพอร์ท `10000`
+* 10000 port ที่ใช้ห้ตามด้วยชื่อพอร์ท (port) โดย webmin จะทำงานบนพอร์ท `10000`
 
-*   
+* จากตัวอย่างต่อไปนี้ใช้หมายเลข `ip address` ในการเข้าใช้งาน โดยพิมพ์ `https://10.33.1.118:10000`  
+* เมื่อเข้าไปยังหน้า `webmin` ครั้งแรกจะยังเข้าใช้งานไม่ได้เนื่องจากสิทธิ์การใช้งานเป็นแบบมีการรักษาความปลอดภัย `secure` ดังนั้น ให้กดที่ปุ่ม `Advanced` เพื่อเพิ่มสิทธิ์ (Valid Certificate) และการเข้ารหัส (Encrypt) ในการใช้งาน
 ![webmin-01](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-01.png)  
 
-*   
+* เมื่อคลิกที่ปุ่ม `Advanced` จะปรากฎหน้าจอดังต่อไปนี้ จากนั้นให้กดที่ปุ่ม `Add Exception...` เพื่อเพิ่มการรักษาความปลอดภัย `Security Exception` ในการเข้าใช้งาน   
 ![webmin-02](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-02.png)  
 
-
-*   
+* เมื่อคลิกที่ `Add Exception...` จะมีหน้าต่างปรากฎขึ้น ให้กดที่ปุ่ม `Confirm Security Exception` เพื่อยืนยันการใช้งานที่มีการรักษาความปลอดภัย
 ![webmin-03](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-03.png)  
 
-
-*   
+* เมื่อเข้าใช้งาน `webmin` ได้แล้วจะปรากฎหน้าจอให้กรอก `username` และ `password` โดยเป็น `username` และ `password` ของเครื่องเซิร์ฟเวอร์ที่ติดตั้ง `webmin` จากนั้นให้กดที่ปุ่ม `Sign in` เพื่อเข้าสู่โปรแกรม `webmin`  
 ![webmin-04](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-04.png)  
 
-*   
+* ตัวอย่างโปรแกรม `webmin`  
 ![webmin-05](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-05.png)  
 
 
