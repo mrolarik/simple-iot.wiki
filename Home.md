@@ -77,4 +77,7 @@
 * [การเขียนโปรแกรมภาษา Python เพื่อส่งข้อมูลไปยัง NETPIE](https://github.com/mrolarik/simple-iot/wiki/การเขียนโปรแกรมภาษา-Python-เพื่อส่งข้อมูลไปยัง-NETPIE)
 * [การสร้าง dashboard เพื่อแสดงข้อมูล](https://github.com/mrolarik/simple-iot/wiki/การสร้าง-dashboard-เพื่อแสดงข้อมูล)
 
+### การประยุกต์ใช้ NETPIE Freeboards ตรวจสอบการทำงานของ Server
+* [กก]()
+
 http://www.pibakery.org/about.html  
