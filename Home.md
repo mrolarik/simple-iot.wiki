@@ -78,6 +78,6 @@
 * [การสร้าง dashboard เพื่อแสดงข้อมูล](https://github.com/mrolarik/simple-iot/wiki/การสร้าง-dashboard-เพื่อแสดงข้อมูล)
 
 ### การประยุกต์ใช้ NETPIE Freeboards ตรวจสอบการทำงานของ Server
-* [กก]()
+* [ตัวอย่าง NETPIE Freeboard](https://github.com/mrolarik/simple-iot/wiki/ตัวอย่างหน้าจอ-NETPIE-Freeboard-ที่ให้ตรวจสอบการทำงานของ-Server)
 
 http://www.pibakery.org/about.html  
