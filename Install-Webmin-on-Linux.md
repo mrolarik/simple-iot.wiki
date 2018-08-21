@@ -78,9 +78,23 @@ https://your_domain:10000
 * https ทำงานบน https
 * your_domain หมายถึงหมายเลข `ip address` ของเครื่องเซิร์ฟเวอร์ หรือชื่อ domain เช่น `it.msu.ac.th` 
 * :10000 port ที่ใช้ห้ตามด้วยชื่อพอร์ท (port) โดย webmin จะทำงานบนพอร์ท `10000`
- 
+
+*   
+![webmin-01](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-01.png)  
+
+*   
+![webmin-02](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-02.png)  
 
 
+*   
+![webmin-03](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-03.png)  
+
+
+*   
+![webmin-04](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-04.png)  
+
+*   
+![webmin-05](https://github.com/mrolarik/simple-iot/blob/master/img/webmin-image/webmin-web-05.png)  
 
 
 ### รายละเอียดเพิ่มเติม
