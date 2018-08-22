@@ -344,28 +344,54 @@ $ ./cpu_usage.sh
 แสดงว่า ขณะนี้เครื่องคอมพิวเตอร์ที่ทดสอบใช้ทรัพยากร CPU จำนวน 52%
 
 ## การตรวจสอบ package ที่ไม่ update 
+การตรวจสอบ package ที่ไม่ update สามารถทำได้หลากหลายวิธี เช่น
+
 ```
 $ apt-get -s upgrade | grep upgraded
+```
+ผลลัพธ์ที่ได้
+```
 0 upgraded, 0 newly installed, 0 to remove and 2 not upgraded.
 ```
-หรือ
+จากตัวอย่าง แสดงให้เห็นว่ามี package ที่ไม่ได้ update อยู่จำนวน 2 package (2 not upgraded)
+
+
+* หรือใช้คำสั่งดังต่อไปนี้
 ```
 $ apt-get -s dist-upgrade | awk '/^Inst/ { print $2 }'
+```
+ผลลัพธ์ที่ได้
+```
 google-chrome-stable
 pigz
 docker-ce
 ```
-หรือ
+
+โดยวิธีนี้จะแสดงรายชื่อของ package ที่ไม่ update หากต้องการที่จะนับจำนวนของ package ให้ใช้คำสั่ง `wc -l` เข้ามาช่วย เช่น
+```
+$ apt-get -s dist-upgrade | awk '/^Inst/ { print $2 }' | wc -l
+```
+ผลลัพธ์ที่ได้คือ
+```
+3
+```
+
+* หรืออาจใช้คำสั่งดังต่อไปนี้
 ```
 $ apt list --upgradable
+```
+ผลลัพธ์ที่ได้คือ
+```
 Listing... Done
 docker-ce/artful 18.06.1~ce~3-0~ubuntu amd64 [upgradable from: 17.12.1~ce-0~ubuntu]
 google-chrome-stable/stable 68.0.3440.106-1 amd64 [upgradable from: 65.0.3325.162-1]
 ```
-หรือ
+แต่หากต้องการที่จะนับจำนวนสามารถใช้คำสั่งดังต่อไปนี้
 ```
 $ apt list --upgradable | wc -l
-
+```
+ผลลัพธ์คือ
+```
 WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
 
 3
