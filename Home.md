@@ -71,13 +71,17 @@
 * [การส่งข้อมูลจาก Raspberry Pi ไปยัง IoTtweet เพื่อแสดงใน dashboard](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลจาก-Raspberry-Pi-ไปยัง-IoTtweet) 
 
 ### NETPIE Freeboards
+
+#### สมัครสมาชิก NETPIE
 * [สมัครสมาชิกเพื่อใช้งาน NETPIE](https://github.com/mrolarik/simple-iot/wiki/สมัครสมาชิกเพื่อใช้งาน-NETPIE)
+
+#### เริ่มต้นใช้งาน NETPIE
 * [สร้าง Application (APPID) เพื่อใช้กับอุปกรณ์ IoT](https://github.com/mrolarik/simple-iot/wiki/สร้าง-Application-(APPID)-เพื่อใช้กับอุปกรณ์-IoT)
 * [สร้าง Freeboards สำหรับแสดงผลแบบ dashboard](https://github.com/mrolarik/simple-iot/wiki/สร้าง-Freeboards-สำหรับแสดงผลแบบ-dashboard)
 * [การเขียนโปรแกรมภาษา Python เพื่อส่งข้อมูลไปยัง NETPIE](https://github.com/mrolarik/simple-iot/wiki/การเขียนโปรแกรมภาษา-Python-เพื่อส่งข้อมูลไปยัง-NETPIE)
 * [การสร้าง dashboard เพื่อแสดงข้อมูล](https://github.com/mrolarik/simple-iot/wiki/การสร้าง-dashboard-เพื่อแสดงข้อมูล)
 
-### การประยุกต์ใช้ NETPIE Freeboards ตรวจสอบการทำงานของ Server
+#### การประยุกต์ใช้ NETPIE Freeboards ตรวจสอบการทำงานของ Server
 * [ตัวอย่าง NETPIE Freeboard](https://github.com/mrolarik/simple-iot/wiki/ตัวอย่างหน้าจอ-NETPIE-Freeboard-ที่ให้ตรวจสอบการทำงานของ-Server)
 * [คำสั่ง Linux ที่ใช้แสดงสถานะการทำงานของ Server](https://github.com/mrolarik/simple-iot/wiki/คำสั่ง-Linux-ที่ใช้ในการแสดงสถานะของเครื่อง-Server)
 
