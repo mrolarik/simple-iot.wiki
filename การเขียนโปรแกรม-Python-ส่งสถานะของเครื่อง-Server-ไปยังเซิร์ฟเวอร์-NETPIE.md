@@ -7,6 +7,7 @@
 จากบทความ [การเขียนโปรแกรม Python เพื่อตรวจสอบสถานะของเครื่อง Server](https://github.com/mrolarik/simple-iot/wiki/การเขียนโปรแกรม-Python-เพื่อตรวจสอบสถานะของเครื่อง-Server) เราได้เตรียมความพร้อมในการเขียนโปรแกรม Python เพื่อดึงข้อมูลสถานะของเครื่องเซิร์ฟเวอร์เป็นที่เรียบร้อย จากนั้นจะส่งข้อมูลสถานะเช่น `memory`, `running process` และ `uptime` ไปยังเซิร์ฟเวอร์ `NETPIE` ตัวอย่างของโปรแกรมภาษา Python ที่ใช้ส่งสถานะของ Server ไปยัง NETPIE แสดงดังต่อไปนี้
 
 ```
+#------------------netpie_server_status.py----------------------------
 import microgear.client as netpie
 import base64, zlib, time
 import random
@@ -82,4 +83,25 @@ while True:
 usage_cpu = subprocess.Popen('./cpu_usage.sh', stdout=subprocess.PIPE)
 output_usage_cpu = usage_cpu.stdout.read()
 ```
-โดยได้เรียกใช้ไฟล์ชื่อ `cpu_usage.sh` ดังนั้นสามารถดาวน์โหลดไฟล์ ได้จากลิงก์ต่อไปนี้ https://github.com/mrolarik/simple-iot/blob/master/program/cpu_usage.sh
+โดยในคำสั่งได้เรียกใช้ไฟล์ชื่อ `cpu_usage.sh` ดังนั้นสามารถดาวน์โหลดไฟล์ ได้จากลิงก์ต่อไปนี้ https://github.com/mrolarik/simple-iot/blob/master/program/cpu_usage.sh
+
+* จากนั้นให้เปิดโปรแกรม Terminal และพิมพ์คำสั่งต่อไปนี้เพื่อสั่งให้โปรแกรมทำงานและส่งข้อมูลสถานะของ Server ไปยัง NETPIE
+```
+$ python netpie_server_status.py
+```
+
+หากไม่มีข้อผิดพลาดใด ๆ โปรแกรมจะส่งข้อมูลดังต่อไปนี้ไปยัง NETPIE
+```
+/olarikRPi/gearname/smartFarm 0,15,3,226,14:38:35 up 17 days-14:07-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:38:39 up 17 days-14:07-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:38:43 up 17 days-14:07-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:38:47 up 17 days-14:07-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:38:51 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:38:55 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:38:59 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:39:03 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:39:07 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:39:11 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,224,14:39:15 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
+/olarikRPi/gearname/smartFarm 0,15,3,226,14:39:19 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
+```
