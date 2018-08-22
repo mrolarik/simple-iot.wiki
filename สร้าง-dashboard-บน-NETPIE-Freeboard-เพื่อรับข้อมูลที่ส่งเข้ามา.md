@@ -32,5 +32,23 @@ print(msg)
 * msg[4] คือ `uptime`
 
 
+## การสร้าง datasource ใน NETPIE
+ตัวอย่างการสร้าง dashboard อ่านเพิ่มเติมได้จากบทความ [การสร้าง dashboard เพื่อแสดงข้อมูล](https://github.com/mrolarik/simple-iot/wiki/การสร้าง-dashboard-เพื่อแสดงข้อมูล)
+
+ดังนั้น จากตัวอย่างให้เพิ่ม `Widget` และเลือก `Type` เป็น `gauge` ลงไปใน Freeboard และในส่วนของ `Value` ให้กำหนดตัวแปรดังนี้
+
+* `cpu usage` ให้กำหนดเป็น `datasources["RPi"]["/olarikRPi/gearname/smartFarm"].split(',')[0]`
+* `total memory` ให้กำหนดเป็น `datasources["RPi"]["/olarikRPi/gearname/smartFarm"].split(',')[1]`
+* `used memory` ให้กำหนดเป็น `datasources["RPi"]["/olarikRPi/gearname/smartFarm"].split(',')[2]`
+* `running process` ให้กำหนดเป็น `datasources["RPi"]["/olarikRPi/gearname/smartFarm"].split(',')[3]`
+* `uptime` ให้กำหนดเป็น `datasources["RPi"]["/olarikRPi/gearname/smartFarm"].split(',')[4].split(' ')[2]`
+
+และเพิ่มเติมในส่วนของ `uptime` เนื่องจากข้อมูลที่ส่งไปยัง NETPIE เป็นชุดข้อมูล เราสามารถที่จะแสดงในรูปแบบของ `HTML` ได้ดังนี้
+* ในส่วนของ`uptime` ให้เลือก Widget เป็น `HTML` และให้กำหนดเป็น `datasources["RPi"]["/olarikRPi/gearname/smartFarm"].split(',')[4]`
+
+
+
+
+/olarikRPi/gearname/smartFarm 0,15,3,226,14:39:19 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
 
 
