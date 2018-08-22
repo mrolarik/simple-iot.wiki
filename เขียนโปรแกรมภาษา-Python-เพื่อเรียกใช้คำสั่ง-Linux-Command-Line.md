@@ -1,3 +1,30 @@
+การเขียนโปรแกรมภาษา Python เพื่อเรียกใช้คำสั่ง Linux หรือ Linux Command Line จะต้อง `import` ไลบรารี่ชื่อ `subprocess` ดังนี้
+
+```
+import subprocess
+```
+
+จากนั้นจึงจะสามารถใช้คำสั่ง เช่น `call` หรือ 'Popen' เพื่อเรียกใช้คำสั่ง Linux ได้ เช่น
+```
+subprocess.Popen('ls')
+```
+
+ผลลัพธ์ที่ได้จากคำสั่ง แสดงดังนี้
+```
+>>> 17 Jul at 13_13.pdf	MATLAB				 snap
+Arduino			Music				 targetDirectory
+ArduinoCreateAgent-1.1	opencv-2.4.9			 Templates
+Desktop			phonelist.txt			 tensorflow
+Documents		Pictures			 Untitled 3.odp
+Downloads		Public				 Untitled.ipynb
+Dropbox			R				 Videos
+examples.desktop	rstudio-server-1.0.44-amd64.deb  VirtualBox VMs
+h2oflows		scikit_learn_data		 xdk_web_linux64_3987
+keras			seaborn-data
+```
+ผลลัพธ์ที่ได้คือแสดงรายชื่อไฟล์และโฟลเดอร์ทั้งหมด ซึ่งก็คือคำสั่ง `ls` ใน Linux command
+
+
 ```
 import subprocess
 
