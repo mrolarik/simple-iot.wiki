@@ -12,3 +12,7 @@
 
 
 ### uptime
+
+
+รายละเอียดเพิ่มเติม
+* https://github.com/Leo-G/DevopsWiki/wiki/How-Linux-CPU-Usage-Time-and-Percentage-is-calculated
