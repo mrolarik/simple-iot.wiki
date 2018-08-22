@@ -56,3 +56,7 @@ def running_process():
 
         run_process = running_process()
 ```
+
+
+### รายละเอียดเพิ่มเติม
+https://docs.python.org/3.4/library/subprocess.html?highlight=subprocess
