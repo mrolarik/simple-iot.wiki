@@ -255,8 +255,39 @@ $ ps aux | wc -l
 $ ps aux | wc -l
 ```
 
-
 ## การตรวจสอบจำนวนวันที่เปิดเครื่อง (uptime)
+คำสั่ง `uptime` เป็นการแสดงเวลาทั้งหมดในการเปิดเครื่องคอมพิวเตอร์ สามารถดูตัวเลือกของคำสั่ง uptime โดยพิมพ์คำสั่งดังต่อไปนี้
+```
+$ uptime --help
+
+Usage:
+ uptime [options]
+
+Options:
+ -p, --pretty   show uptime in pretty format
+ -h, --help     display this help and exit
+ -s, --since    system up since
+ -V, --version  output version information and exit
+
+For more details see uptime(1).
+```
+
+* สามารถพิมพ์คำสั่ง `uptime` เพื่อดูรายละเอียดทั้งหมด แสดงดังต่อไปนี้
+```
+$ uptime
+ 11:21:23 up 3 days, 15:07,  4 users,  load average: 0.33, 0.50, 0.46
+```
+* หากใช้ตัวเลือก `-p` หรือ `--pretty` จะทำให้ระบบแสดงรูปแบบที่สวยงามและเข้าใจง่ายขึ้น เช่น
+```
+$ uptime -p
+up 3 days, 15 hours, 8 minutes
+```
+หรือ
+```
+$ uptime --pretty
+up 3 days, 15 hours, 8 minutes
+```
+ผลลัพธ์ที่คือ แสดงให้เห็นว่าเครื่องคอมพิวเตอร์ที่ทดสอบได้เปิดทำงาน 3 วัน 15 ชั่วโมง 8 นาที
 
 
 
