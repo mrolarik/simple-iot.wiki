@@ -60,7 +60,32 @@ print(output)
 
 คำสั่ง `filter` จะทำหน้าที่ลบสมาชิกของ `list` ที่ว่าง และคำสั่ง print จะแสดงข้อมูลสมาชิกของ `output` ดังนั้น ผลลัพธ์ที่ได้คือมีจำนวนสมาชิกเท่ากับ `5` 
 
+### ตัวอย่างโปรแกรมที่สมบูรณ์
 
+```
+#----------------command_ls.py-------------------
+import subprocess
+
+output = subprocess.Popen('ls', shell=True, stdout=subprocess.PIPE)
+output = output.stdout.read()
+
+output = output.split("\n")
+output = filter(None, output)
+
+print("Number of file(s) and folder(s): ", len(output))
+print output
+```
+
+จากนั้นให้รันโปรแกรมด้วยคำสั่ง
+```
+$ python command_ls.py
+```
+
+ผลลัพธ์ที่ได้คือ
+```
+('Number of file(s) and folder(s): ', 5)
+['call_cpu.py', 'cpu.sh', 'cpu_usage.sh', 'netpie_cpu_usage.py', 'test.py']
+```
 
 
 
