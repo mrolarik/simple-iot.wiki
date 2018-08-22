@@ -343,6 +343,26 @@ $ ./cpu_usage.sh
 ```
 แสดงว่า ขณะนี้เครื่องคอมพิวเตอร์ที่ทดสอบใช้ทรัพยากร CPU จำนวน 52%
 
+## การตรวจสอบ package ที่ไม่ update 
+```
+$ apt-get -s upgrade | grep upgraded
+0 upgraded, 0 newly installed, 0 to remove and 2 not upgraded.
+```
+หรือ
+```
+$ apt-get -s dist-upgrade | awk '/^Inst/ { print $2 }'
+google-chrome-stable
+pigz
+docker-ce
+```
+หรือ
+```
+$ apt list --upgradable
+Listing... Done
+docker-ce/artful 18.06.1~ce~3-0~ubuntu amd64 [upgradable from: 17.12.1~ce-0~ubuntu]
+google-chrome-stable/stable 68.0.3440.106-1 amd64 [upgradable from: 65.0.3325.162-1]
+```
+
 
 รายละเอียดเพิ่มเติม
 * https://github.com/Leo-G/DevopsWiki/wiki/How-Linux-CPU-Usage-Time-and-Percentage-is-calculated
