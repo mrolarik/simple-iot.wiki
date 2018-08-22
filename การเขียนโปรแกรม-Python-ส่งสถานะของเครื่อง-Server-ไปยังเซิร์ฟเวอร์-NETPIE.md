@@ -92,6 +92,13 @@ $ python netpie_server_status.py
 
 หากไม่มีข้อผิดพลาดใด ๆ โปรแกรมจะส่งข้อมูลดังต่อไปนี้ไปยัง NETPIE
 ```
+19/08/2018 01:54:07 AM WARNING  Deprecated soon: Please consider using setalias()
+19/08/2018 01:54:07 AM INFO     Check stored token.
+19/08/2018 01:54:08 AM INFO     Connected with result code 0
+Now I am connected with netpie
+19/08/2018 01:54:08 AM INFO     Auto subscribe /SFM/gearname/smartFarm
+19/08/2018 01:54:08 AM INFO     Auto subscribe /SFM/mails
+19/08/2018 01:54:08 AM INFO     Auto subscribe /&id/uOyBbeWxp22nyGgE/#
 /olarikRPi/gearname/smartFarm 0,15,3,226,14:38:35 up 17 days-14:07-0 users-load average: 0.00-0.00-0.00
 /olarikRPi/gearname/smartFarm 0,15,3,224,14:38:39 up 17 days-14:07-0 users-load average: 0.00-0.00-0.00
 /olarikRPi/gearname/smartFarm 0,15,3,224,14:38:43 up 17 days-14:07-0 users-load average: 0.00-0.00-0.00
