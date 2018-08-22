@@ -362,6 +362,14 @@ Listing... Done
 docker-ce/artful 18.06.1~ce~3-0~ubuntu amd64 [upgradable from: 17.12.1~ce-0~ubuntu]
 google-chrome-stable/stable 68.0.3440.106-1 amd64 [upgradable from: 65.0.3325.162-1]
 ```
+หรือ
+```
+$ apt list --upgradable | wc -l
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+3
+```
 
 
 รายละเอียดเพิ่มเติม
