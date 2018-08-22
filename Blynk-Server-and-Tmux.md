@@ -2,7 +2,7 @@
 
 ดังนั้น กรณีที่อยู่หน้าเครื่อง Blynk Server เราสามารถที่จะ login เข้าไปแล้วสั่งให้ Blynk Server ทำงาน และก็ Lock หน้าจอ (`ctrl+alt+l`) โปรแกรม Blynk ก็ยังจะสามารถทำงานต่อไปได้จนกว่าจะสั่งให้ process นั้นหยุดการทำงาน แต่หากเราต้องใช้ `ssh` เพื่อ remote เข้าไปยัง Server เพื่อสั่งให้โปรแกรม Blynk ทำงาน และได้ logout ออกจากการ `ssh` ดังนั้น process ของโปรแกรม Blynk ก็จะถูกหยุดการทำงานโดยทันที ทำให้โปรแกรม Blynk ไม่สามารถที่จะรันได้ต่อไป  
   
-อ่านเพิ่มเติมเรื่อง [tmux](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)  
+อ่านรายละเอียดเรื่อง tmux เพิ่มเติมได้จากบทความเรื่อง [tmux](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)  
   
 
 ## ใช้ tmux เพื่อนรัน process ของโปรแกรม Blynk
