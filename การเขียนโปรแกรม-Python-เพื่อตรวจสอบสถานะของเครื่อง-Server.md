@@ -45,6 +45,52 @@ print(function_add(3,5))
 8
 ``` 
 
+## สร้างฟังก์ชันเพื่อใช้สำหรับการตรวจสอบสถานะของ Server
+ฟังก์ชันที่จะสร้างประกอบด้วย 4 ฟังก์ชันคือ 
+* `total_memory` เพื่อใช้แสดงหน่วยความจำทั้งหมด
+* `used_memory` เพื่อให้แสดงหน่วยความจำที่ถูกใช้ไป
+* `running_process` เพื่อแสดงจำนวนโพรเซสที่กำลังทำงาน
+* `up_time` เพื่อแสดงเวลาทั้งหมดที่เปิดเครื่องเซิร์ฟเวอร์
 
 
+### ฟังก์ชัน `total_memory`
 
+```
+def total_memory():
+    total_mem = subprocess.Popen("free -m | grep 'Mem' | awk '{print $2}'", shell=True, stdout=subprocess.PIPE)
+    total_mem = int(total_mem.stdout.read())/1024
+
+    return total_mem    
+```
+
+### ฟังก์ชัน `used_memory`
+
+```
+def used_memory():
+    used_mem = subprocess.Popen("free -m | grep Mem | awk '{print $3}'", shell=True, stdout=subprocess.PIPE)
+    used_mem = int(used_mem.stdout.read())/1024
+
+    return used_mem  
+```
+
+### ฟังก์ชัน `running_process`
+
+```
+def running_process():
+    run_process = subprocess.Popen("ps aux | wc -l", shell=True, stdout=subprocess.PIPE)
+    run_process = run_process.stdout.read()
+
+    return run_process 
+```
+
+### ฟังก์ชัน `up_time`
+
+```
+def up_time():
+    up_t = subprocess.Popen("uptime", shell=True, stdout=subprocess.PIPE)
+    up_t = up_t.stdout.read()
+    up_t = map(str.strip, up_t.split(','))
+    up_t = '-'.join(up_t)
+
+    return up_t
+```
