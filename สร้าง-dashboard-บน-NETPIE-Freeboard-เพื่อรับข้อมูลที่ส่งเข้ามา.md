@@ -46,9 +46,9 @@ print(msg)
 และเพิ่มเติมในส่วนของ `uptime` เนื่องจากข้อมูลที่ส่งไปยัง NETPIE เป็นชุดข้อมูล เราสามารถที่จะแสดงในรูปแบบของ `HTML` ได้ดังนี้
 * ในส่วนของ`uptime` ให้เลือก Widget เป็น `HTML` และให้กำหนดเป็น `datasources["RPi"]["/olarikRPi/gearname/smartFarm"].split(',')[4]`
 
+โดยที่ข้อความ `datasources["RPi"]` จะเปลี่ยนไปตามที่ได้กำหนดไว้ในขั้นตอนการสร้าง `application` และการกำหนดข้อความ `["/olarikRPi/gearname/smartFarm"]` จะเปลี่ยนแปลงตามที่กำหนดในโปรแกรม Python
 
 
 
-/olarikRPi/gearname/smartFarm 0,15,3,226,14:39:19 up 17 days-14:08-0 users-load average: 0.00-0.00-0.00
 
 
