@@ -85,5 +85,6 @@
 * [ตัวอย่าง NETPIE Freeboard](https://github.com/mrolarik/simple-iot/wiki/ตัวอย่างหน้าจอ-NETPIE-Freeboard-ที่ให้ตรวจสอบการทำงานของ-Server)
 * [คำสั่ง Linux ที่ใช้แสดงสถานะการทำงานของ Server](https://github.com/mrolarik/simple-iot/wiki/คำสั่ง-Linux-ที่ใช้ในการแสดงสถานะของเครื่อง-Server)
 * [เขียนโปรแกรม Python เพื่อเรียกใช้คำสั่ง Linux Command Line](https://github.com/mrolarik/simple-iot/wiki/เขียนโปรแกรมภาษา-Python-เพื่อเรียกใช้คำสั่ง-Linux-Command-Line)
+* [การเขียนโปรแกรม Python เพื่อตรวจสอบสถานะของเครื่อง Server](https://github.com/mrolarik/simple-iot/wiki/การเขียนโปรแกรม-Python-เพื่อตรวจสอบสถานะของเครื่อง-Server)
 
 http://www.pibakery.org/about.html  
