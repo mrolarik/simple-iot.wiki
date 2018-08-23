@@ -39,3 +39,5 @@
 
 * เมื่อกดที่ปุ่ม Continue จากนั้นจะกลับสู่หน้าจอหลักของโปรแกรม ขั้นตอนสุดท้ายคือคลิกที่ปุ่ม `Flash` เพื่อทำการ Flash หรือ Burn ระบบปฏิบัติการ Ubuntu Mate ลงบน SD Card 
 ![etcher-09](https://github.com/mrolarik/simple-iot/blob/master/img/etcher-image/etcher-09.png)  
+
+* เมื่อทำการ `Flash` เสร็จสิ้น สามารถนำ SD Card ที่ได้ไปเสียบที่เครื่อง Raspberry Pi เพื่อติดตั้งต่อไป
