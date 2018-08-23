@@ -10,3 +10,11 @@
 ![etcher-02](https://github.com/mrolarik/simple-iot/blob/master/img/etcher-image/etcher-02.png)
 
 ## การติดตั้งโปรแกรม Etcher
+
+* เมื่อดาวน์โหลดโปรแกรม `Etcher` เสร็จเรียบร้อยให้ดับเบิ้ลคลิกที่ไอคอนของโปรแกรม `Etcher` จากนั้นจะปรากฎหน้าต่างดังตัวอย่างต่อไปนี้ 
+![etcher-03](https://github.com/mrolarik/simple-iot/blob/master/img/etcher-image/etcher-03.png)
+* จากตัวอย่างหน้าจอข้างต้นให้คลิกและลากรูปของโปรแกรม `Etcher` ทางด้านซ้ายไปวางไว้ในไอคอนรูป `Applications` ด้านขวามือระบบจะทำการคัดลอกไฟล์โปรแกรมไปไว้ใน `Applications` 
+
+*  เมื่อคัดลอกไฟล์ไปไว้ใน `Applications` เป็นที่เรียบร้อยจากนั้นสามารถเปิด `Finder` และเข้าไปที่ `Applications` และค้นหาโปรแกรม `Etcher` หรือคลิกที่รูปแว่นขยาย `Spotlight Search` และพิมพ์ `Etcher` เพื่อค้นหาโปรแกรม จากนั้นระบบจะแสดงรายชื่อของโปรแกรม และให้กดปุ่ม `Enter` เพื่อเรียกใช้โปรแกรม
+![etcher-04](https://github.com/mrolarik/simple-iot/blob/master/img/etcher-image/etcher-04.png)
+
