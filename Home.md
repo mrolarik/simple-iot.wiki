@@ -22,7 +22,7 @@
 ## Raspberry Pi  
 ### Configuration
 * [ดาวน์โหลด Ubuntu ที่ใช้ติดตั้งลงใน SD Card](https://github.com/mrolarik/simple-iot/wiki/Ubuntu-builds-for-the-Raspberry-Pi)
-* [โปรแกรม applePi-Baker สำหรับใช้งานบน MacOs](https://github.com/mrolarik/simple-iot/wiki/applePi-Baker)
+* [โปรแกรม applePi-Baker สำหรับใช้ Flash & Burn ไฟล์อิมเมจระบบปฏิบัติการ (Os Image) ลงใน SD Card ทำงานบน MacOs](https://github.com/mrolarik/simple-iot/wiki/applePi-Baker)
 * [ติดตั้ง Ubuntu Mate ใน Raspberry Pi](https://github.com/mrolarik/simple-iot/wiki/Installing-Ubuntu-Mate-on-Raspberry-Pi)  
 * [กำหนดให้รันโปรแกรมอัตโนมัติเมื่อเปิด Linux](https://github.com/mrolarik/simple-iot/wiki/Automatically-run-a-program-on-Linux-startup)
 * [กำหนดให้ไม่ต้องปรากฎหน้า Login เมื่อเปิด Linux](https://github.com/mrolarik/simple-iot/wiki/Enable-automatic-Login)
