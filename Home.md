@@ -94,5 +94,6 @@
 #### การประยุกต์ใช้ Raspberry Pi เพื่อส่งข้อมูลอุณหภูมิและความชื้นที่ได้จากเซ็นเซอร์ DHT11 ไปยัง NETPIE
 * [การเขียนโปรแกรม Python เพื่อรับค่าจากเซ็นเซอร์ DHT11 เพื่อตรวจสอบอุณหภูมิและความชื้น](https://github.com/mrolarik/simple-iot/wiki/ควบคุมการทำงาน-dht11)
 * [การเขียนโปรแกรม Python เพื่อส่งข้อมูลจาก DHT11 ไปยัง NETPIE](https://github.com/mrolarik/simple-iot/wiki/การเขียนโปรแกรม-Python-เพื่อส่งข้อมูลจาก-DHT11-ไปยัง-NETPIE)
+* [การสร้าง dashboard บน NETPIE Freeboard เพื่อรับข้อมูลอุณหภูมิและความชื้น](https://github.com/mrolarik/simple-iot/wiki/การสร้าง-dashboard-บน-NETPIE-Freeboard-เพื่อรับข้อมูลอุณหภูมิและความชื้น)
 
 http://www.pibakery.org/about.html  
