@@ -11,6 +11,10 @@ $ python
 ```
 หากไม่พบ Error ใด ๆ แสดงว่าสามารถเรียกใช้ Library ของ Adafruit_DHT ได้
 
+## การเชื่อมต่อ DHT11 และ Raspberry Pi
+
+![dht11](https://www.electronicshub.org/wp-content/uploads/2018/02/Raspberry-Pi-DHT11-Humidity-Sensor-Interface-Circuit-Diagram.jpg)
+
 ## ตัวอย่างโปรแกรม DHT11
 
 ```
