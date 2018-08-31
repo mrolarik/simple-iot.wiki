@@ -37,3 +37,4 @@ while True:
 ### รายละเอียดเพิ่มเติม
 * [How to set up the DHT11 humidity sensor on the Raspberry Pi](http://www.circuitbasics.com/how-to-set-up-the-dht11-humidity-sensor-on-the-raspberry-pi/)
 * [Adafruit Python DHT Sensor Library](https://github.com/adafruit/Adafruit_Python_DHT)
+* [Raspberry Pi DHT11 Humidity and Temperature Sensor Interface](https://www.electronicshub.org/raspberry-pi-dht11-humidity-temperature-sensor-interface/)
