@@ -42,8 +42,4 @@ datasources["RPiTemp"]["/test/gearname/dht11"].split(',')[0]
   <a href="https://www.youtube.com/watch?v=kHzzgpSe6R4"><img src="https://img.youtube.com/vi/kHzzgpSe6R4/0.jpg" alt="Raspberry Pi"></a>
 </div>
 
-<div align="center">
-    <iframe width="620" height="315"
-        src="https://www.youtube.com/embed/OhlVBpEnjig">
-    </iframe>
-</div>
+suggest_embed("https://www.youtube.com/watch?v=kHzzgpSe6R4")
