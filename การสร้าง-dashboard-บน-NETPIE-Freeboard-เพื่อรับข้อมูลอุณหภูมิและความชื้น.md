@@ -37,3 +37,7 @@ datasources["RPiTemp"]["/test/gearname/dht11"].split(',')[0]
 
 * สุดท้ายแล้วให้เพิ่ม `PANE` เพื่อรับข้อมูลอุณหภูมิ (Temperature) ผลลัพธ์แสดงดังตัวอย่างต่อไปนี้  
 ![dht11-freeboard-010](https://github.com/mrolarik/simple-iot/blob/master/img/dht11-freeboard-image/dht11-freeboard-010.png)  
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=kHzzgpSe6R4"><img src="https://img.youtube.com/vi/kHzzgpSe6R4/0.jpg" alt="Raspberry Pi"></a>
+</div>
