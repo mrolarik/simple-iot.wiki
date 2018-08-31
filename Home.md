@@ -54,6 +54,7 @@
 * [ควบคุมการทำงานหลอด LED](https://github.com/mrolarik/simple-iot/wiki/ควบคุมการทำงานหลอด-LED)
 * [ควบคุมการทำงาน ultrasonic sensor](https://github.com/mrolarik/simple-iot/wiki/ควบคุมการทำงาน-Ultrasonic)
 * [ควบคุมการทำงาน PIR (passive infrared) sensor](https://github.com/mrolarik/simple-iot/wiki/ควบคุมการทำงาน-PIR-sensor)
+* [ควบคุมการทำงาน dht11](https://github.com/mrolarik/simple-iot/wiki/ควบคุมการทำงาน-dht11)
 * [การส่งข้อมูลระหว่าง client และ server ผ่าน socket](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อมูลระหว่าง-client-และ-server-ผ่าน-socket)
 * [การส่งข้อมูลระหว่าง Client และ Server ผ่าน MQTT Broker](https://github.com/mrolarik/simple-iot/wiki/MQTT-(Message-Queue-Telemetry-Transport))
 * [การส่งข้อความ LINE Notify](https://github.com/mrolarik/simple-iot/wiki/การส่งข้อความ-Line-Notify-ด้วยภาษา-Python)
