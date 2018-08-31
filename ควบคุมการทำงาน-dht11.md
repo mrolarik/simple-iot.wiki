@@ -1,8 +1,30 @@
+เซ็นเซอร์ DHT11 ทำหน้าที่ในการตรวจสอบ `อุณหภูมิ` โดยแสดงหน่วยเป็น `องศาเซลเซียล (c)` และตรวจสอบ `ความชื้น` โดยแสดงหน่วยเป็น `%` การใช้งานเซ็นเซอร์ DHT11 จะต้องติดตั้ง Library ที่ชื่อ Adafruit_DHT การติดตั้งสามารถทำได้ดังนี้
+
 ## ติดตั้ง Library จาก repository ของ PyPi
 ```
 $ sudo pip install Adafruit_DHT
 ```
+เมื่อติดตั้งเสร็จเรียบร้อยสามารถทดสอบการทำงานของ Library ดังนี้
+```
+$ python
+>>> import Adafruit_DHT
+```
+หากไม่พบ Error ใด ๆ แสดงว่าสามารถเรียกใช้ Library ของ Adafruit_DHT ได้
 
+## ตัวอย่างโปรแกรม DHT11
+
+```
+import sys
+import Adafruit_DHT
+import time
+
+while True:
+	humidity, temperature = Adafruit_DHT.read_retry(11,4)
+	print("Humidity: ", float(humidity), " Temperature: ", float(temperature))
+	time.sleep(2)
+```
+
+## การเชื่อมต่อสายระหว่าง DHT11 และ Raspberry Pi
 
 ![dht11-01](https://github.com/mrolarik/simple-iot/blob/master/img/dht11-image/rpi-dht11-01.jpg)
 
