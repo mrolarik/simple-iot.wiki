@@ -39,4 +39,4 @@ datasources["RPiTemp"]["/test/gearname/dht11"].split(',')[0]
 ![dht11-freeboard-010](https://github.com/mrolarik/simple-iot/blob/master/img/dht11-freeboard-image/dht11-freeboard-010.png)  
 
 ## วิดีโอแสดงการทำงาน
-[![RPi](https://www.youtube.com/watch?v=kHzzgpSe6R4/0.jpg)]
+[![RPi](https://www.youtube.com/watch?v=kHzzgpSe6R4/0.jpg)](https://www.youtube.com/watch?v=kHzzgpSe6R4)
