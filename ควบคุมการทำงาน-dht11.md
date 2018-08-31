@@ -22,6 +22,7 @@ $ python
 ## ตัวอย่างโปรแกรม DHT11
 
 ```
+#-------dht11.py-----------
 import sys
 import Adafruit_DHT
 import time
@@ -40,7 +41,25 @@ while True:
 
 ![dht11-03](https://github.com/mrolarik/simple-iot/blob/master/img/dht11-image/rpi-dht11-03.jpg)
 
+## ทดสอบการทำงานของโปรแกรม
+สามารถสั่งให้อุปกรณ์ Raspberry Pi ทำงานโดยใช้คำสั่งดังต่อไปนี้
+```
+$ python dht11.py
+```
 
+ผลลัพธ์ที่ได้จากโปรแกรม
+```
+('Humidity: ', 71.0, ' Temperature: ', 25.0)
+('Humidity: ', 72.0, ' Temperature: ', 26.0)
+('Humidity: ', 72.0, ' Temperature: ', 26.0)
+('Humidity: ', 71.0, ' Temperature: ', 25.0)
+('Humidity: ', 70.0, ' Temperature: ', 25.0)
+('Humidity: ', 70.0, ' Temperature: ', 25.0)
+('Humidity: ', 71.0, ' Temperature: ', 26.0)
+('Humidity: ', 70.0, ' Temperature: ', 26.0)
+('Humidity: ', 70.0, ' Temperature: ', 26.0)
+('Humidity: ', 70.0, ' Temperature: ', 26.0)
+```
 
 ### รายละเอียดเพิ่มเติม
 * [How to set up the DHT11 humidity sensor on the Raspberry Pi](http://www.circuitbasics.com/how-to-set-up-the-dht11-humidity-sensor-on-the-raspberry-pi/)
