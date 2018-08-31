@@ -12,11 +12,9 @@
 
 ```
 #----------dht11_netpie.py--------------
-import sys
 import Adafruit_DHT
-import time
-
 import microgear.client as microgear
+import sys
 import time
 import logging
 
