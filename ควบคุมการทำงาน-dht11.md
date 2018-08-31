@@ -12,6 +12,10 @@ $ python
 หากไม่พบ Error ใด ๆ แสดงว่าสามารถเรียกใช้ Library ของ Adafruit_DHT ได้
 
 ## การเชื่อมต่อ DHT11 และ Raspberry Pi
+เชื่อมต่อสายระหว่าง DHT11 ไปยัง Raspberry Pi
+* VCC --> 5V (Pin 2)
+* Data/Signal --> GPIO4 (Pin 7)
+* Ground/GND --> GND (Pin 39)
 
 ![dht11](https://www.electronicshub.org/wp-content/uploads/2018/02/Raspberry-Pi-DHT11-Humidity-Sensor-Interface-Circuit-Diagram.jpg)
 
