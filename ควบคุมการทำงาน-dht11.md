@@ -32,7 +32,7 @@ while True:
 	time.sleep(2)
 ```
 
-## การเชื่อมต่อสายระหว่าง DHT11 และ Raspberry Pi
+## ตัวอย่างการเชื่อมต่อสายระหว่าง DHT11 และ Raspberry Pi
 
 ![dht11-01](https://github.com/mrolarik/simple-iot/blob/master/img/dht11-image/rpi-dht11-01.jpg)
 
