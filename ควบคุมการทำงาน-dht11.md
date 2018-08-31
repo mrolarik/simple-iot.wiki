@@ -29,7 +29,7 @@ import time
 
 while True:
 	humidity, temperature = Adafruit_DHT.read_retry(11,4)
-	print("Humidity: ", float(humidity), " Temperature: ", float(temperature))
+	print("Humidity: ", humidity, " Temperature: ", temperature)
 	time.sleep(2)
 ```
 
