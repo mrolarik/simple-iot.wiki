@@ -91,4 +91,8 @@
 * [การเขียนโปรแกรม Python ส่งสถานะของเครื่อง Server ไปยังเซิร์ฟเวอร์ NETPIE](https://github.com/mrolarik/simple-iot/wiki/การเขียนโปรแกรม-Python-ส่งสถานะของเครื่อง-Server-ไปยังเซิร์ฟเวอร์-NETPIE)
 * [สร้าง dashboard บน NETPIE Freeboard เพื่อรับข้อมูลที่ส่งเข้ามา](https://github.com/mrolarik/simple-iot/wiki/สร้าง-dashboard-บน-NETPIE-Freeboard-เพื่อรับข้อมูลที่ส่งเข้ามา)
 
+#### การประยุกต์ใช้ Raspberry Pi เพื่อส่งข้อมูลอุณหภูมิและความชื้นไปยัง NETPIE
+* [การเขียนโปรแกรม Python เพื่อรับค่าจากเซ็นเซอร์ DHT11 เพื่อตรวจสอบอุณหภูมิและความชื้น](https://github.com/mrolarik/simple-iot/wiki/ควบคุมการทำงาน-dht11)
+* [การเขียนโปรแกรม Python เพื่อส่งข้อมูลจาก DHT11 ไปยัง NETPIE]()
+
 http://www.pibakery.org/about.html  
