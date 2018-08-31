@@ -1,4 +1,7 @@
-d
+## ติดตั้ง Library จาก repository ของ PyPi
+```
+$ sudo pip install Adafruit_DHT
+```
 
 
 ![dht11-01](https://github.com/mrolarik/simple-iot/blob/master/img/dht11-image/rpi-dht11-01.jpg)
