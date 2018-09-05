@@ -43,6 +43,7 @@
 * [Rsync - Remote sync](https://github.com/mrolarik/simple-iot/wiki/Rsync----Remote-sync)
 
 ### Utility
+* [cp - copy files and directories](https://github.com/mrolarik/simple-iot/wiki/cp---copy-file-and-directory)
 * [top - show current process running](https://github.com/mrolarik/simple-iot/wiki/Top---Show-Current-Running-Process)
 * [tree - แสดงรายการไดเร็กทรอรี่และไฟล์](https://github.com/mrolarik/simple-iot/wiki/tree)
 * [ping - การตรวจสอบสถานะของเครื่องปลายทาง](https://github.com/mrolarik/simple-iot/wiki/Ping)
