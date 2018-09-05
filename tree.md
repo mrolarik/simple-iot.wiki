@@ -163,4 +163,10 @@ usage: tree [-acdfghilnpqrstuvxACDFJQNSUX] [-H baseHREF] [-T title ]
   --            Options processing terminator.
 ```
 
+* ตัวอย่างของการตรวจสอบเวอร์ชันของโปรแกรม `tree` สามารถทำได้ดังนี้
+```
+$ tree --version
+tree v1.7.0 (c) 1996 - 2014 by Steve Baker, Thomas Moore, Francesc Rocher, Florian Sesser, Kyosuke Tokoro
+```
+
 
