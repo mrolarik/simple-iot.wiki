@@ -46,6 +46,7 @@
 * [tmux - terminal-multiplexer](https://github.com/mrolarik/simple-iot/wiki/tmux---terminal-multiplexer)
 * [Nano Editor](https://github.com/mrolarik/simple-iot/wiki/GNU-nano)
 * [top - show current process running](https://github.com/mrolarik/simple-iot/wiki/Top---Show-Current-Running-Process)
+* [ping - การตรวจสอบสถานะของเครื่องปลายทาง](https://github.com/mrolarik/simple-iot/wiki/Ping)
 * [สั่งให้โปรแกรมทำงานขณะที่เปิดเครื่อง Linux](https://github.com/mrolarik/simple-iot/wiki/Run-a-Program-at-Linux-Startup)
 * [สร้าง bash script](https://github.com/mrolarik/simple-iot/wiki/bash-script-(.sh))
 
